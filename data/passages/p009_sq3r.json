@@ -923,7 +923,12 @@
         "introSilenceSec": 1.5,
         "audited5pt": true
       },
-      "c300": null
+      "c300": {
+        "src": "media/audio/p009_sq3r_c300.m4a",
+        "title": "듀공북스님 × 미니미니 | SQ3R과 CSQ3R (코믹 300 · 시트콤 초토화)",
+        "verified": true,
+        "hasSignatureIntro": true
+      }
     }
   },
   "reportDeepQA": [

@@ -944,12 +944,17 @@
     "youtubeChannel": "독서탐험대",
     "youtubeConceptId": "",
     "youtubeQaId": "",
-    "audioSrc": "",
+    "audioSrc": "media/audio/p028_lichtenstein_c100.m4a",
     "audioTitle": "듀공북스님 × 미니미니 | 로이 리히텐슈타인",
     "comicImages": [],
     "infographicImages": [],
     "audioVersions": {
-      "c100": null,
+      "c100": {
+        "src": "media/audio/p028_lichtenstein_c100.m4a",
+        "title": "듀공북스님 × 미니미니 | 로이 리히텐슈타인 (코믹 100 · 기본 유쾌)",
+        "verified": true,
+        "hasSignatureIntro": true
+      },
       "c200": null,
       "c300": null
     }

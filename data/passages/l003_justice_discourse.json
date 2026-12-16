@@ -617,13 +617,18 @@
     "youtubeChannel": "독서탐험대",
     "youtubeConceptId": "",
     "youtubeQaId": "",
-    "audioSrc": "",
+    "audioSrc": "media/audio/l003_justice_discourse_c200.m4a",
     "audioTitle": "듀공북스님 × 미니미니 | 정의에 대한 철학적 담론",
     "comicImages": [],
     "infographicImages": [],
     "audioVersions": {
       "c100": null,
-      "c200": null,
+      "c200": {
+        "src": "media/audio/l003_justice_discourse_c200.m4a",
+        "title": "듀공북스님 × 미니미니 | 정의에 대한 철학적 담론 (코믹 200 · 푼수 폭발)",
+        "verified": true,
+        "hasSignatureIntro": true
+      },
       "c300": null
     }
   },
