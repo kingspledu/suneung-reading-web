@@ -632,14 +632,19 @@
     "youtubeChannel": "독서탐험대",
     "youtubeConceptId": "",
     "youtubeQaId": "",
-    "audioSrc": "",
+    "audioSrc": "media/audio/l004_affordance_design_c300.m4a",
     "audioTitle": "듀공북스님 × 미니미니 | 행동 유도성 디자인",
     "comicImages": [],
     "infographicImages": [],
     "audioVersions": {
       "c100": null,
       "c200": null,
-      "c300": null
+      "c300": {
+        "src": "media/audio/l004_affordance_design_c300.m4a",
+        "title": "듀공북스님 × 미니미니 | 행동 유도성 디자인 (코믹 300 · 시트콤 초토화)",
+        "verified": true,
+        "hasSignatureIntro": true
+      }
     }
   },
   "reportDeepQA": [
