@@ -1,0 +1,19 @@
+{
+  "passageId": "p009_sq3r",
+  "title": "01-1 독서의 전략 (SQ3R과 CSQ3R) — 노트북 LM 한국 웹툰",
+  "textbookRef": "2027 EBS 수능특강 독서 p.9~11",
+  "editions": [
+    {
+      "id": "landscape_5p",
+      "name": "가로형 5쪽 완성본 (기억 증발 막는 똑똑한 독서 치트키)",
+      "format": "Landscape (2688×1512)",
+      "pages": [
+        { "num": 1, "image": "media/webtoon/p009_sq3r/nlm_p1.webp", "title": "1쪽 · 글이 머릿속에서 증발하는 이유 & 1단계 S(훑어보기)" },
+        { "num": 2, "image": "media/webtoon/p009_sq3r/nlm_p2.webp", "title": "2쪽 · 2단계 Q(질문하기) & 3단계 R1(읽기) + 土臺 한자 어원" },
+        { "num": 3, "image": "media/webtoon/p009_sq3r/nlm_p3.webp", "title": "3쪽 · 4단계 R2(확인하기) 팩폭 & 5단계 R3(재검토하기)" },
+        { "num": 4, "image": "media/webtoon/p009_sq3r/nlm_p4.webp", "title": "4쪽 · 업그레이드 CSQ3R(시각 바꾸기) & 단계 간 유연성" },
+        { "num": 5, "image": "media/webtoon/p009_sq3r/nlm_p5.webp", "title": "5쪽 · CSQ3R 치킨 메뉴판 정복 & 3인 치킨 파티 엔딩!" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>노트북 LM 만화 뷰어 & 다운로더 · 듀공북스님 × 미니미니 | 2027 EBS 수능특강 독서</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+  <style>
+    :root {
+      --bg: #0c0f17;
+      --surface: #141926;
+      --surface-2: #1c2436;
+      --border: #2a354d;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #f97316;
+      --purple: #c084fc;
+      --gold: #fbbf24;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    .topbar {
+      position: sticky; top: 0; z-index: 30;
+      background: rgba(12, 15, 23, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 18px;
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 6px 12px; border-radius: 999px;
+      background: var(--surface-2); border: 1px solid var(--border);
+      color: var(--text); text-decoration: none;
+      font-size: 12.5px; font-weight: 700; cursor: pointer;
+    }
+    .pill:hover { border-color: var(--gold); color: #fff; }
+    .pill.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .pill.zip { background: rgba(192, 132, 252, 0.16); border-color: var(--purple); color: #f3e8ff; }
+    .pill.active { background: var(--gold); border-color: var(--gold); color: #0c0f17; }
+
+    .hero {
+      max-width: 1120px; margin: 22px auto 14px; padding: 0 18px;
+    }
+    .hero h1 { margin: 0 0 6px; font-size: 22px; font-weight: 900; }
+    .hero-sub { font-size: 13.5px; color: var(--muted); }
+
+    .edition-bar {
+      max-width: 1120px; margin: 14px auto 18px; padding: 0 18px;
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 10px; flex-wrap: wrap;
+    }
+    .edition-tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+    .view-tools { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+    /* Scroll Mode */
+    .scroll-gallery {
+      max-width: 1040px; margin: 0 auto 60px; padding: 0 16px;
+      display: flex; flex-direction: column; gap: 22px;
+    }
+    .comic-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 16px 40px rgba(0,0,0,0.45);
+    }
+    .comic-card-head {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 10px; padding: 10px 14px;
+      background: var(--surface-2);
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+    .comic-card-title { font-size: 13.5px; font-weight: 800; color: #fff; }
+    .comic-card-img-wrap {
+      background: #07090e;
+      display: flex; justify-content: center;
+      padding: 8px;
+    }
+    .comic-card img {
+      max-width: 100%; height: auto; display: block;
+      border-radius: 8px;
+      cursor: zoom-in;
+    }
+
+    /* Single Page Mode */
+    .single-stage {
+      display: none;
+      max-width: 1160px; margin: 0 auto 60px; padding: 0 16px;
+      text-align: center;
+    }
+    .single-stage.active { display: block; }
+    .scroll-gallery.hidden { display: none; }
+    .single-nav {
+      display: flex; align-items: center; justify-content: center; gap: 12px;
+      margin-bottom: 14px; flex-wrap: wrap;
+    }
+    .single-img-box {
+      background: #07090e;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 12px;
+      overflow: auto;
+      max-height: 78vh;
+    }
+    .single-img-box img {
+      max-width: 100%; height: auto; border-radius: 8px;
+      transition: transform 0.15s ease;
+      transform-origin: top center;
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed; inset: 0; z-index: 90;
+      background: rgba(5, 8, 15, 0.94);
+      display: none; flex-direction: column;
+      align-items: center; justify-content: center;
+      padding: 18px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 96vw; max-height: 84vh;
+      object-fit: contain; border-radius: 10px;
+    }
+    .lb-bar {
+      margin-top: 12px; display: flex; gap: 10px; align-items: center;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <a class="pill" href="webtoon.html">🎬 16:9 대사별 웹툰 리더</a>
+      <a class="pill" href="comic300.html">🎙️ 코믹 300</a>
+      <a class="pill" href="characters.html">🎭 캐릭터 시트</a>
+      <a class="pill" href="index.html">📘 학습홈</a>
+    </div>
+    <div class="view-tools">
+      <button class="pill active" id="btnScrollMode" type="button">📜 세로 정주행</button>
+      <button class="pill" id="btnSingleMode" type="button">🖼️ 1쪽씩 보기</button>
+      <button class="pill zip" id="btnDownloadZip" type="button">📦 현재 에디션 전체 ZIP 다운로드</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1 id="comicTitle">노트북 LM 한국 웹툰 뷰어</h1>
+    <div class="hero-sub" id="comicSub">로딩 중...</div>
+  </section>
+
+  <section class="edition-bar">
+    <div class="edition-tabs" id="editionTabs"></div>
+    <div class="hero-sub" id="editionMeta"></div>
+  </section>
+
+  <main class="scroll-gallery" id="scrollGallery"></main>
+
+  <section class="single-stage" id="singleStage">
+    <div class="single-nav">
+      <button class="pill" id="btnPrev" type="button">‹ 이전 쪽</button>
+      <span id="singleCounter" style="font-weight:800;color:var(--gold);">1 / 1</span>
+      <button class="pill" id="btnNext" type="button">다음 쪽 ›</button>
+      <button class="pill" id="btnZoomOut" type="button">축소 -</button>
+      <button class="pill" id="btnZoomReset" type="button">100%</button>
+      <button class="pill" id="btnZoomIn" type="button">확대 +</button>
+      <a class="pill primary" id="btnSingleDownload" download>⬇ 이 페이지 다운로드</a>
+    </div>
+    <div class="single-img-box">
+      <img id="singleImg" src="" alt="만화 페이지" />
+    </div>
+  </section>
+
+  <div class="lightbox" id="lightbox">
+    <img id="lbImg" src="" alt="원본 보기" />
+    <div class="lb-bar">
+      <a class="pill primary" id="lbDownload" download>⬇ 원본 다운로드</a>
+      <button class="pill" id="lbClose" type="button">닫기 ✕</button>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const pid = new URLSearchParams(location.search).get('id') || 'p009_sq3r';
+      let data = null;
+      let curEdIdx = 0;
+      let curPageIdx = 0;
+      let zoomPct = 100;
+
+      const editionTabs = document.getElementById('editionTabs');
+      const editionMeta = document.getElementById('editionMeta');
+      const scrollGallery = document.getElementById('scrollGallery');
+      const singleStage = document.getElementById('singleStage');
+      const singleImg = document.getElementById('singleImg');
+      const singleCounter = document.getElementById('singleCounter');
+      const btnSingleDownload = document.getElementById('btnSingleDownload');
+      const lightbox = document.getElementById('lightbox');
+      const lbImg = document.getElementById('lbImg');
+      const lbDownload = document.getElementById('lbDownload');
+
+      function getEd() { return data.editions[curEdIdx]; }
+
+      function renderEdition() {
+        const ed = getEd();
+        editionMeta.textContent = `${ed.format} · 총 ${ed.pages.length}쪽`;
+        editionTabs.querySelectorAll('button').forEach((b, i) => b.classList.toggle('active', i === curEdIdx));
+
+        scrollGallery.innerHTML = ed.pages.map((p, i) => {
+          const fname = `${pid}_${ed.id}_p${String(p.num).padStart(2, '0')}.webp`;
+          return `
+            <article class="comic-card">
+              <div class="comic-card-head">
+                <div class="comic-card-title">${p.title}</div>
+                <div style="display:flex;gap:6px;">
+                  <button class="pill" type="button" data-zoom-idx="${i}">🔍 크게 보기</button>
+                  <a class="pill primary" href="${p.image}" download="${fname}">⬇ 다운로드</a>
+                </div>
+              </div>
+              <div class="comic-card-img-wrap">
+                <img src="${p.image}" alt="${p.title}" loading="lazy" data-zoom-idx="${i}" />
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        scrollGallery.querySelectorAll('[data-zoom-idx]').forEach(el => {
+          el.addEventListener('click', () => {
+            const p = ed.pages[Number(el.dataset.zoomIdx)];
+            const fname = `${pid}_${ed.id}_p${String(p.num).padStart(2, '0')}.webp`;
+            lbImg.src = p.image;
+            lbDownload.href = p.image;
+            lbDownload.download = fname;
+            lightbox.classList.add('open');
+          });
+        });
+
+        curPageIdx = 0;
+        renderSinglePage();
+      }
+
+      function renderSinglePage() {
+        const ed = getEd();
+        if (!ed || !ed.pages.length) return;
+        curPageIdx = Math.max(0, Math.min(ed.pages.length - 1, curPageIdx));
+        const p = ed.pages[curPageIdx];
+        singleImg.src = p.image;
+        singleCounter.textContent = `${curPageIdx + 1} / ${ed.pages.length} · ${p.title}`;
+        btnSingleDownload.href = p.image;
+        btnSingleDownload.download = `${pid}_${ed.id}_p${String(p.num).padStart(2, '0')}.webp`;
+        singleImg.style.width = zoomPct + '%';
+        document.getElementById('btnZoomReset').textContent = zoomPct + '%';
+      }
+
+      document.getElementById('btnScrollMode').addEventListener('click', () => {
+        scrollGallery.classList.remove('hidden');
+        singleStage.classList.remove('active');
+        document.getElementById('btnScrollMode').classList.add('active');
+        document.getElementById('btnSingleMode').classList.remove('active');
+      });
+      document.getElementById('btnSingleMode').addEventListener('click', () => {
+        scrollGallery.classList.add('hidden');
+        singleStage.classList.add('active');
+        document.getElementById('btnSingleMode').classList.add('active');
+        document.getElementById('btnScrollMode').classList.remove('active');
+        renderSinglePage();
+      });
+      document.getElementById('btnPrev').addEventListener('click', () => { curPageIdx--; renderSinglePage(); });
+      document.getElementById('btnNext').addEventListener('click', () => { curPageIdx++; renderSinglePage(); });
+      document.getElementById('btnZoomIn').addEventListener('click', () => { zoomPct = Math.min(250, zoomPct + 25); renderSinglePage(); });
+      document.getElementById('btnZoomOut').addEventListener('click', () => { zoomPct = Math.max(50, zoomPct - 25); renderSinglePage(); });
+      document.getElementById('btnZoomReset').addEventListener('click', () => { zoomPct = 100; renderSinglePage(); });
+      document.getElementById('lbClose').addEventListener('click', () => lightbox.classList.remove('open'));
+      lightbox.addEventListener('click', (e) => { if (e.target === lightbox) lightbox.classList.remove('open'); });
+
+      // ZIP batch download
+      document.getElementById('btnDownloadZip').addEventListener('click', async () => {
+        const btn = document.getElementById('btnDownloadZip');
+        const ed = getEd();
+        if (!window.JSZip) { alert('ZIP 라이브러리 로딩 중입니다. 잠시 후 다시 눌러주세요.'); return; }
+        btn.disabled = true;
+        btn.textContent = '⏳ ZIP 생성 중...';
+        try {
+          const zip = new JSZip();
+          for (const p of ed.pages) {
+            const resp = await fetch(p.image);
+            const blob = await resp.blob();
+            zip.file(`${pid}_${ed.id}_p${String(p.num).padStart(2, '0')}.webp`, blob);
+          }
+          const content = await zip.generateAsync({ type: 'blob' });
+          const url = URL.createObjectURL(content);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = `${pid}_${ed.id}_webtoon.zip`;
+          a.click();
+          setTimeout(() => URL.revokeObjectURL(url), 5000);
+        } catch (err) {
+          alert('ZIP 다운로드 오류: ' + err.message);
+        } finally {
+          btn.disabled = false;
+          btn.textContent = '📦 현재 에디션 전체 ZIP 다운로드';
+        }
+      });
+
+      async function init() {
+        const resp = await fetch(`data/nlm_comic/${pid}.json`);
+        data = await resp.json();
+        document.getElementById('comicTitle').textContent = data.title;
+        document.getElementById('comicSub').textContent = `${data.textbookRef} · 듀공북스님(머리 위 선글라스) × 미니미니 × 걸그룹 센터 친구`;
+        editionTabs.innerHTML = data.editions.map((ed, i) =>
+          `<button class="pill ${i === 0 ? 'active' : ''}" type="button" data-ed="${i}">${ed.name}</button>`
+        ).join('');
+        editionTabs.querySelectorAll('button').forEach(b => {
+          b.addEventListener('click', () => {
+            curEdIdx = Number(b.dataset.ed);
+            renderEdition();
+          });
+        });
+        renderEdition();
+      }
+      init();
+    })();
+  </script>
+</body>
+</html>

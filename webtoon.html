@@ -473,6 +473,7 @@
 
   <header class="topbar" id="topbar">
     <div class="brand-group">
+      <a class="nav-pill" href="nlm_comic.html" style="border-color:#c084fc;color:#e9d5ff;">📚 LM 만화 뷰어·다운로드</a>
       <a class="nav-pill" href="comic300.html">🎙️ 코믹 300</a>
       <a class="nav-pill" href="characters.html">🎭 캐릭터</a>
       <a class="nav-pill" href="index.html">📘 학습홈</a>
@@ -595,7 +596,7 @@
 
       let webtoonData = null;
       let subData = null;
-      let viewMode = 'nlm'; // 'nlm' (5-page NotebookLM comic) | 'flow' (12-cut Flow)
+      let viewMode = 'flow'; // 'flow' (80-cut 16:9 dialogue-synced default) | 'nlm' (NotebookLM comic)
       const btnModeToggle = document.getElementById('btnModeToggle');
       function getActivePanels() {
         if (!webtoonData) return [];
@@ -973,10 +974,10 @@
       }
 
       btnModeToggle.addEventListener('click', () => {
-        viewMode = viewMode === 'nlm' ? 'flow' : 'nlm';
+        viewMode = viewMode === 'flow' ? 'nlm' : 'flow';
         const nlmLen = (webtoonData.nlmComicPages || []).length;
         const flowLen = (webtoonData.panels || []).length;
-        btnModeToggle.textContent = viewMode === 'nlm' ? `📚 노트북LM 만화 (${nlmLen}쪽)` : `🎬 Flow 웹툰 (${flowLen}컷)`;
+        btnModeToggle.textContent = viewMode === 'flow' ? `🎬 16:9 대사별 (${flowLen}컷)` : `📚 노트북LM 만화 (${nlmLen}쪽)`;
         renderThumbsAndSync();
       });
 
@@ -992,13 +993,11 @@
         audio.src = webtoonData.audioPath;
         audio.load();
 
-        // Enable mode toggle if NotebookLM comic pages exist
+        // Default to 16:9 80-cut dialogue-synced Flow mode; allow toggling to NotebookLM comic
+        viewMode = 'flow';
         if (Array.isArray(webtoonData.nlmComicPages) && webtoonData.nlmComicPages.length) {
-          viewMode = 'nlm';
           btnModeToggle.style.display = 'inline-flex';
-          btnModeToggle.textContent = `📚 노트북LM 만화 (${webtoonData.nlmComicPages.length}쪽)`;
-        } else {
-          viewMode = 'flow';
+          btnModeToggle.textContent = `🎬 16:9 대사별 (${(webtoonData.panels || []).length}컷)`;
         }
 
         // Collect vocab from passage + extraVocab
