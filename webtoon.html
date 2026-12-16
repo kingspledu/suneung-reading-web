@@ -953,6 +953,7 @@
         document.getElementById('epTitle').textContent = webtoonData.title;
         document.getElementById('epRef').textContent = `${webtoonData.textbookRef} · 가로모드 웹툰 리더`;
         audio.src = webtoonData.audioPath;
+        audio.load();
 
         // Collect vocab from passage + extraVocab
         if (passResp && passResp.ok) {
