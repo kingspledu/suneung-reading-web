@@ -225,9 +225,19 @@
       opacity: 0.45;
       cursor: default;
     }
-    .ep-left { display: flex; flex-direction: column; gap: 3px; }
+    .ep-left { display: flex; flex-direction: column; gap: 4px; }
+    .ep-top-meta { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
     .ep-code { font-size: 12px; font-weight: 700; color: var(--muted); }
     .ep-item.playing .ep-code { color: var(--accent); }
+    .ep-source {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: #93c5fd;
+      background: rgba(59, 130, 246, 0.14);
+      border: 1px solid rgba(59, 130, 246, 0.25);
+      padding: 1px 7px;
+      border-radius: 6px;
+    }
     .ep-name { font-size: 15px; font-weight: 700; }
     .ep-badge {
       flex-shrink: 0;
@@ -323,15 +333,32 @@
     let showAll = false;
     let currentSpeed = 1;
 
+    function cleanPages(p) {
+      if (!p) return '';
+      return p.replace(/\b0+(\d)/g, '$1').trim();
+    }
+
+    function formatSourceLabel(item) {
+      const isLinked = String(item.id || '').startsWith('l');
+      const tb = cleanPages(item.textbookPages);
+      const gd = cleanPages((item.guidePages || '').replace(/^수능특강\s*/, ''));
+      if (isLinked) {
+        return `2027학년도 EBS 수능특강 독서 ${gd || ('사용설명서 ' + tb)}`;
+      }
+      return `2027학년도 EBS 수능특강 독서 ${tb}` + (gd ? ` (${gd})` : '');
+    }
+
     async function init() {
       const idxRes = await fetch('./data/index.json');
       const idx = await idxRes.json();
 
       const allPromises = [];
       for (const u of idx.units) {
-        const unitEntry = { title: u.title, items: [] };
+        const unitLabel = u.title || [u.part, u.chapter].filter(Boolean).join(' · ');
+        const unitEntry = { title: unitLabel, items: [] };
         unitsData.push(unitEntry);
         for (const item of u.items) {
+          const sourceLabel = formatSourceLabel(item);
           allPromises.push(
             fetch('./' + item.file)
               .then(r => r.json())
@@ -342,6 +369,7 @@
                   id: d.id,
                   code: d.code,
                   title: d.title,
+                  sourceLabel,
                   c300: c300 && c300.src ? c300 : null,
                 };
               })
@@ -350,6 +378,7 @@
                 id: item.id,
                 code: item.code,
                 title: item.title,
+                sourceLabel,
                 c300: null,
               }))
           );
@@ -387,7 +416,7 @@
       if (readyIdx < 0 || readyIdx >= readyEpisodes.length) return;
       currentReadyIdx = readyIdx;
       const ep = readyEpisodes[readyIdx];
-      nowCode.textContent = `${ep.code} · 코믹 300`;
+      nowCode.textContent = `${ep.code} · ${ep.sourceLabel}`;
       nowTitle.textContent = ep.title;
       nowSub.textContent = ep.c300.title || `듀공북스님 × 미니미니 | ${ep.title} (코믹 300 · 시트콤 초토화)`;
       audioEl.src = './' + ep.c300.src;
@@ -418,7 +447,10 @@
           btn.disabled = !isReady;
           btn.innerHTML = `
             <div class="ep-left">
-              <span class="ep-code">${ep.code}</span>
+              <div class="ep-top-meta">
+                <span class="ep-code">${ep.code}</span>
+                <span class="ep-source">${ep.sourceLabel}</span>
+              </div>
               <span class="ep-name">${ep.title}</span>
             </div>
             <span class="ep-badge ${isPlaying ? 'now' : isReady ? 'ready' : ''}">
