@@ -27,11 +27,22 @@
       "face": "Stunningly pretty idol-level Korean teen beauty with sparkling big eyes, lively mischievous energetic sitcom expressions (초미녀 + 왈가닥 코믹 표정)",
       "outfit": "Stylish trendy Korean high-schooler casual fashion: cream-and-coral cropped knit cardigan layered over white fitted tee, pleated dark-navy mini skirt (or trendy wide-leg light-wash denim), stylish clean sneakers, cute hair clip (스타일리시한 고1 캐주얼 룩)",
       "promptAnchor": "16-year-old Korean high school freshman girl 'Minimini', 163cm slim build, stunningly pretty face with big sparkling eyes and lively comedic tomboyish energy, long glossy straight black hair, wearing stylish trendy Korean teen fashion (cream-and-coral cropped knit cardigan over white tee, dark pleated skirt, clean trendy sneakers)"
+    },
+    {
+      "id": "sofa_friend",
+      "name": "딸 친구 (걸그룹 센터)",
+      "role": "고1 · 미니미니 절친 · 거실 소파 고정석 초미녀 걸그룹 센터",
+      "heightCm": 167,
+      "build": "167cm, slender graceful K-pop girl-group center proportions (완벽한 아이돌 센터 비율)",
+      "hair": "Long silky ash-brown wavy hair with subtle face-framing layers and glossy highlights (윤기 나는 애쉬 브라운 롱 웨이브 — 미니미니 흑발 생머리와 확실히 구분)",
+      "face": "Dazzling top-tier K-pop girl-group center visual, luminous sparkling almond eyes, refined nose, radiant effortless idol smile and poised amused sitcom reactions (초미녀 걸그룹 센터 비주얼)",
+      "outfit": "Chic K-pop idol off-duty teen fashion: pastel lavender-and-ivory cropped tweed cardigan jacket over white top, light-wash high-waist straight denim jeans, delicate silver necklace, sleek white sneakers (세련된 K-팝 걸그룹 사복 룩)",
+      "promptAnchor": "16-year-old Korean high school girl (Minimini's best friend who sits on the living room sofa), 167cm slender idol proportions, breathtaking K-pop girl-group center visual with luminous eyes and radiant poised beauty, long silky ash-brown wavy hair (clearly distinct from Minimini's straight black hair), wearing chic pastel lavender cropped tweed cardigan over white top, light-wash denim jeans, and white sneakers"
     }
   ],
   "heightComparison": {
-    "summary": "듀공북스님(177cm, 등치 있고 넓은 어깨) vs 미니미니(163cm, 슬림한 고1 여고생) — 약 14cm 키 차이와 확실한 체격 대비",
-    "promptAnchor": "Clear height and build contrast: Dugongbooks (177cm tall, broad-shouldered sturdy dad) stands noticeably taller (~14cm) and broader beside Minimini (163cm slim stylish high school girl)"
+    "summary": "듀공북스님(177cm, 듬직한 등치) vs 딸 친구(167cm, 늘씬한 걸그룹 센터) vs 미니미니(163cm, 발랄한 고1 딸) — 3인 확실한 체격·헤어·의상 대비",
+    "promptAnchor": "Clear 3-character contrast: Dugongbooks (177cm broad-shouldered dad with 3mm two-block man bun in black tee), Sofa Friend (167cm dazzling K-pop girl-group center with long ash-brown wavy hair in pastel lavender cropped tweed cardigan), and Minimini (163cm lively high school girl with straight black hair in cream-and-coral cardigan)"
   },
   "settingBible": {
     "primary": "따뜻하고 세련된 한국 아파트 거실 (패브릭 소파, 우드 거실 테이블, 2027 수능특강 독서 교재, 노트북, 커피 머그, 치킨/간식, 뒷면 책장)",

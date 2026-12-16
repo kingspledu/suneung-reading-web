@@ -68,6 +68,7 @@
     }
     .char-card.dad { border-top: 3px solid var(--blue); }
     .char-card.dau { border-top: 3px solid var(--accent); }
+    .char-card.frd { border-top: 3px solid #c084fc; }
     .char-head {
       display: flex; align-items: baseline; justify-content: space-between;
       margin-bottom: 10px; gap: 8px;
@@ -145,7 +146,17 @@
     </section>
 
     <section class="section">
-      <div class="sec-title">📏 4. 키 비교(177cm vs 163cm) &amp; 거실 시트콤 투샷 라인업</div>
+      <div class="sec-title">🌟 4. 딸 친구 (초미녀 걸그룹 센터 · 소파 고정석) 단독 4컷 턴어라운드 시트</div>
+      <div class="sheet-grid" id="friendGrid"></div>
+    </section>
+
+    <section class="section">
+      <div class="sec-title">🛋️ 5. 3인 키 비교(177cm vs 167cm vs 163cm) &amp; 거실 소파 시트콤 라인업</div>
+      <div class="sheet-grid" id="trioGrid"></div>
+    </section>
+
+    <section class="section">
+      <div class="sec-title">📏 6. 부녀 투샷 키 비교(177cm vs 163cm) &amp; 거실 대담 라인업</div>
       <div class="sheet-grid" id="lineupGrid"></div>
     </section>
   </div>
@@ -173,10 +184,13 @@
       const res = await fetch('./data/character_bible.json');
       const b = await res.json();
 
-      document.getElementById('bibleGrid').innerHTML = b.characters.map(c => `
-        <div class="char-card ${c.id === 'dugongbooks' ? 'dad' : 'dau'}">
+      document.getElementById('bibleGrid').innerHTML = b.characters.map(c => {
+        const cls = c.id === 'dugongbooks' ? 'dad' : (c.id === 'sofa_friend' ? 'frd' : 'dau');
+        const icon = c.id === 'dugongbooks' ? '🧔' : (c.id === 'sofa_friend' ? '🌟' : '👧');
+        return `
+        <div class="char-card ${cls}">
           <div class="char-head">
-            <span class="char-name">${c.id === 'dugongbooks' ? '🧔' : '👧'} ${c.name}</span>
+            <span class="char-name">${icon} ${c.name}</span>
             <span class="char-height">${c.heightCm}cm</span>
           </div>
           <ul class="spec-list">
@@ -187,7 +201,8 @@
             <li><strong>의상</strong>${c.outfit}</li>
           </ul>
         </div>
-      `).join('');
+      `;
+      }).join('');
 
       document.getElementById('settingBox').innerHTML = `
         <div><strong>🎨 화풍 앵커:</strong> ${b.artStyle.name} — <code>${b.artStyle.promptAnchor}</code></div>
@@ -207,6 +222,18 @@
         '② 왈가닥 폭소·에너지 폭발 포즈',
         '③ 배고픔·멍때림 푼수 리액션',
         '④ 수능특강 책 쥐어뜯는 코믹 표정'
+      ]);
+      renderSheetSlots('friendGrid', 'friend', [
+        '① 정면 전신 (167cm 걸그룹 센터 비율·라벤더 트위드)',
+        '② 거실 소파 우아한 독서 포즈 (아이돌 센터 아우라)',
+        '③ 클로즈업 미소 (애쉬 브라운 웨이브·시트콤 리액션)',
+        '④ 소파 아이스 음료 쿨한 리액션'
+      ]);
+      renderSheetSlots('trioGrid', 'trio', [
+        '① 3인 키·체격 비교 (177cm vs 167cm vs 163cm)',
+        '② 소파 공부 타임 (필기하는 센터 친구 vs 뻗은 미니미니)',
+        '③ 미니미니 엉뚱 오답 × 센터 친구 빵 터짐 × 아빠 뒷목',
+        '④ 치킨 + 수능특강 3인 브이 엔딩 케미'
       ]);
       renderSheetSlots('lineupGrid', 'lineup', [
         '① 177cm vs 163cm 전신 키·체격 비교',
