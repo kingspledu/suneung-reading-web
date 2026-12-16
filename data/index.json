@@ -1,0 +1,405 @@
+{
+  "title": "2027학년도 EBS 수능특강 국어영역 독서",
+  "subtitle": "문장별 정독 Q&A · 배경지식 · 만점 구조도 · 스튜디오 올인원 학습 웹 (1~101쪽)",
+  "version": "1.0-pages-1-101",
+  "units": [
+    {
+      "unitId": "part1-ch1",
+      "part": "1부 교과서 개념 학습",
+      "chapter": "1강 독서의 본질",
+      "items": [
+        {
+          "id": "p009_sq3r",
+          "code": "개념 학습 01-①",
+          "title": "SQ3R과 CSQ3R",
+          "textbookPages": "009~010쪽",
+          "guidePages": "수능특강 사용설명서 8~9쪽",
+          "answerPages": "정답과 해설 2쪽",
+          "file": "data/passages/p009_sq3r.json",
+          "hasBackgroundWorksheet": true,
+          "hasStructureWorksheet": true
+        },
+        {
+          "id": "p011_logic_husserl",
+          "code": "개념 학습 01-②",
+          "title": "형식 논리학과 후설의 선험적 논리학",
+          "textbookPages": "011~012쪽",
+          "guidePages": "수능특강 사용설명서 10~12쪽",
+          "answerPages": "정답과 해설 2~3쪽",
+          "file": "data/passages/p011_logic_husserl.json",
+          "hasBackgroundWorksheet": true,
+          "hasStructureWorksheet": true
+        },
+        {
+          "id": "p013_fiction_walton",
+          "code": "개념 학습 01-③",
+          "title": "허구 이야기와 믿는 체하기 놀이, 불완전 명제 이론",
+          "textbookPages": "013~015쪽",
+          "guidePages": "수능특강 사용설명서 13~16쪽",
+          "answerPages": "정답과 해설 3~4쪽",
+          "file": "data/passages/p013_fiction_walton.json",
+          "hasBackgroundWorksheet": true,
+          "hasStructureWorksheet": true
+        },
+        {
+          "id": "l001_theater",
+          "code": "엮어 읽기 01",
+          "title": "만남의 예술로서 연극이 지닌 특성",
+          "textbookPages": "17쪽",
+          "guidePages": "수능특강 사용설명서 17쪽",
+          "answerPages": "",
+          "file": "data/passages/l001_theater.json",
+          "hasBackgroundWorksheet": false,
+          "hasStructureWorksheet": false
+        }
+      ]
+    },
+    {
+      "unitId": "part1-ch2",
+      "part": "1부 교과서 개념 학습",
+      "chapter": "2강 독서의 방법",
+      "items": [
+        {
+          "id": "p017_current_density",
+          "code": "개념 학습 02-①",
+          "title": "전류 밀도의 개념과 특징",
+          "textbookPages": "017~019쪽",
+          "guidePages": "수능특강 사용설명서 18~20쪽",
+          "answerPages": "정답과 해설 4~5쪽",
+          "file": "data/passages/p017_current_density.json",
+          "hasBackgroundWorksheet": true,
+          "hasStructureWorksheet": true
+        },
+        {
+          "id": "p021_consumption_theory",
+          "code": "개념 학습 02-②",
+          "title": "소비 이론",
+          "textbookPages": "021~023쪽",
+          "guidePages": "수능특강 사용설명서 21~24쪽",
+          "answerPages": "정답과 해설 5~6쪽",
+          "file": "data/passages/p021_consumption_theory.json",
+          "hasBackgroundWorksheet": true,
+          "hasStructureWorksheet": true
+        },
+        {
+          "id": "l002_income_sub_effect",
+          "code": "엮어 읽기 02",
+          "title": "소득 효과와 대체 효과로 결정되는 상품 소비량과 노동 공급량",
+          "textbookPages": "24~25쪽",
+          "guidePages": "수능특강 사용설명서 24~25쪽",
+          "answerPages": "",
+          "file": "data/passages/l002_income_sub_effect.json",
+          "hasBackgroundWorksheet": false,
+          "hasStructureWorksheet": false
+        },
+        {
+          "id": "p025_rawls_macintyre",
+          "code": "개념 학습 02-③",
+          "title": "롤스와 매킨타이어의 정의관",
+          "textbookPages": "025~026쪽",
+          "guidePages": "수능특강 사용설명서 26~28쪽",
+          "answerPages": "정답과 해설 6~7쪽",
+          "file": "data/passages/p025_rawls_macintyre.json",
+          "hasBackgroundWorksheet": true,
+          "hasStructureWorksheet": true
+        },
+        {
+          "id": "l003_justice_discourse",
+          "code": "엮어 읽기 03",
+          "title": "정의에 대한 철학적 담론",
+          "textbookPages": "29쪽",
+          "guidePages": "수능특강 사용설명서 29쪽",
+          "answerPages": "",
+          "file": "data/passages/l003_justice_discourse.json",
+          "hasBackgroundWorksheet": false,
+          "hasStructureWorksheet": false
+        },
+        {
+          "id": "p028_lichtenstein",
+          "code": "개념 학습 02-④",
+          "title": "로이 리히텐슈타인",
+          "textbookPages": "028~029쪽",
+          "guidePages": "수능특강 사용설명서 30~32쪽",
+          "answerPages": "정답과 해설 7~8쪽",
+          "file": "data/passages/p028_lichtenstein.json",
+          "hasBackgroundWorksheet": true,
+          "hasStructureWorksheet": true
+        },
+        {
+          "id": "p031_alveoli_surfactant",
+          "code": "개념 학습 02-⑤",
+          "title": "폐포의 표면 장력과 계면 활성제",
+          "textbookPages": "031~033쪽",
+          "guidePages": "수능특강 사용설명서 33~35쪽",
+          "answerPages": "정답과 해설 8쪽",
+          "file": "data/passages/p031_alveoli_surfactant.json",
+          "hasBackgroundWorksheet": true,
+          "hasStructureWorksheet": true
+        }
+      ]
+    },
+    {
+      "unitId": "part1-ch3",
+      "part": "1부 교과서 개념 학습",
+      "chapter": "3강 독서의 분야",
+      "items": [
+        {
+          "id": "p036_inclusive_design",
+          "code": "개념 학습 03-①",
+          "title": "인클루시브 디자인",
+          "textbookPages": "036~037쪽",
+          "guidePages": "수능특강 사용설명서 36~38쪽",
+          "answerPages": "정답과 해설 9쪽",
+          "file": "data/passages/p036_inclusive_design.json",
+          "hasBackgroundWorksheet": true,
+          "hasStructureWorksheet": true
+        },
+        {
+          "id": "l004_affordance_design",
+          "code": "엮어 읽기 04",
+          "title": "행동 유도성 디자인",
+          "textbookPages": "39쪽",
+          "guidePages": "수능특강 사용설명서 39쪽",
+          "answerPages": "",
+          "file": "data/passages/l004_affordance_design.json",
+          "hasBackgroundWorksheet": false,
+          "hasStructureWorksheet": false
+        },
+        {
+          "id": "p038_hyeongpyeong",
+          "code": "개념 학습 03-②",
+          "title": "차별을 극복하기 위한 형평 운동",
+          "textbookPages": "038~040쪽",
+          "guidePages": "수능특강 사용설명서 40~42쪽",
+          "answerPages": "정답과 해설 9~10쪽",
+          "file": "data/passages/p038_hyeongpyeong.json",
+          "hasBackgroundWorksheet": true,
+          "hasStructureWorksheet": true
+        },
+        {
+          "id": "p041_virtual_memory",
+          "code": "개념 학습 03-③",
+          "title": "가상 메모리",
+          "textbookPages": "041~044쪽",
+          "guidePages": "수능특강 사용설명서 43~46쪽",
+          "answerPages": "정답과 해설 10~12쪽",
+          "file": "data/passages/p041_virtual_memory.json",
+          "hasBackgroundWorksheet": true,
+          "hasStructureWorksheet": true
+        },
+        {
+          "id": "l005_relational_db",
+          "code": "엮어 읽기 05",
+          "title": "관계형 데이터베이스와 릴레이션",
+          "textbookPages": "47~48쪽",
+          "guidePages": "수능특강 사용설명서 47~48쪽",
+          "answerPages": "",
+          "file": "data/passages/l005_relational_db.json",
+          "hasBackgroundWorksheet": false,
+          "hasStructureWorksheet": false
+        }
+      ]
+    },
+    {
+      "unitId": "part1-ch4",
+      "part": "1부 교과서 개념 학습",
+      "chapter": "4강 독서의 태도",
+      "items": [
+        {
+          "id": "p046_digital_reading",
+          "code": "개념 학습 04-①",
+          "title": "디지털 읽기",
+          "textbookPages": "046~047쪽",
+          "guidePages": "수능특강 사용설명서 49~50쪽",
+          "answerPages": "정답과 해설 12~13쪽",
+          "file": "data/passages/p046_digital_reading.json",
+          "hasBackgroundWorksheet": true,
+          "hasStructureWorksheet": true
+        },
+        {
+          "id": "l006_eye_tracking",
+          "code": "엮어 읽기 06",
+          "title": "독서 이론, 눈동자 움직임 분석 방법",
+          "textbookPages": "51쪽",
+          "guidePages": "수능특강 사용설명서 51쪽",
+          "answerPages": "",
+          "file": "data/passages/l006_eye_tracking.json",
+          "hasBackgroundWorksheet": false,
+          "hasStructureWorksheet": false
+        },
+        {
+          "id": "p048_complexity_econ",
+          "code": "개념 학습 04-②",
+          "title": "복잡계 경제학",
+          "textbookPages": "048~049쪽",
+          "guidePages": "수능특강 사용설명서 52~54쪽",
+          "answerPages": "정답과 해설 13~14쪽",
+          "file": "data/passages/p048_complexity_econ.json",
+          "hasBackgroundWorksheet": true,
+          "hasStructureWorksheet": true
+        },
+        {
+          "id": "l007_great_depression",
+          "code": "엮어 읽기 07",
+          "title": "대공황의 원인과 경제 정책",
+          "textbookPages": "54~55쪽",
+          "guidePages": "수능특강 사용설명서 54~55쪽",
+          "answerPages": "",
+          "file": "data/passages/l007_great_depression.json",
+          "hasBackgroundWorksheet": false,
+          "hasStructureWorksheet": false
+        }
+      ]
+    },
+    {
+      "unitId": "part2-humanities",
+      "part": "2부 적용 학습",
+      "chapter": "인문·예술 (01~10 + 엮어 읽기)",
+      "items": [
+        {
+          "id": "p054_heidegger",
+          "code": "인문·예술 01",
+          "title": "하이데거의 존재론",
+          "textbookPages": "054~057쪽",
+          "guidePages": "수능특강 사용설명서 58~61쪽",
+          "answerPages": "정답과 해설 15~16쪽",
+          "file": "data/passages/p054_heidegger.json",
+          "hasBackgroundWorksheet": true,
+          "hasStructureWorksheet": true
+        },
+        {
+          "id": "p058_minimalism_music",
+          "code": "인문·예술 02",
+          "title": "미니멀리즘 음악",
+          "textbookPages": "058~061쪽",
+          "guidePages": "수능특강 사용설명서 62~65쪽",
+          "answerPages": "정답과 해설 16~18쪽",
+          "file": "data/passages/p058_minimalism_music.json",
+          "hasBackgroundWorksheet": true,
+          "hasStructureWorksheet": true
+        },
+        {
+          "id": "l201_schoenberg",
+          "code": "인문·예술 엮어 읽기 01",
+          "title": "쇤베르크 음악의 범조성과 그에 대한 비판",
+          "textbookPages": "65~66쪽",
+          "guidePages": "수능특강 사용설명서 65~66쪽",
+          "answerPages": "",
+          "file": "data/passages/l201_schoenberg.json",
+          "hasBackgroundWorksheet": false,
+          "hasStructureWorksheet": false
+        },
+        {
+          "id": "p062_natural_law",
+          "code": "인문·예술 03",
+          "title": "자연법의 역사와 현대적 재구성: 마리탱과 메스너를 중심으로",
+          "textbookPages": "062~065쪽",
+          "guidePages": "수능특강 사용설명서 67~70쪽",
+          "answerPages": "정답과 해설 18~20쪽",
+          "file": "data/passages/p062_natural_law.json",
+          "hasBackgroundWorksheet": true,
+          "hasStructureWorksheet": true
+        },
+        {
+          "id": "l202_grotius",
+          "code": "인문·예술 엮어 읽기 02",
+          "title": "그로티우스의 자연법",
+          "textbookPages": "71쪽",
+          "guidePages": "수능특강 사용설명서 71쪽",
+          "answerPages": "",
+          "file": "data/passages/l202_grotius.json",
+          "hasBackgroundWorksheet": false,
+          "hasStructureWorksheet": false
+        },
+        {
+          "id": "p066_art_expression",
+          "code": "인문·예술 04",
+          "title": "예술과 표현의 관계",
+          "textbookPages": "066~069쪽",
+          "guidePages": "수능특강 사용설명서 72~75쪽",
+          "answerPages": "정답과 해설 20~22쪽",
+          "file": "data/passages/p066_art_expression.json",
+          "hasBackgroundWorksheet": true,
+          "hasStructureWorksheet": true
+        },
+        {
+          "id": "p070_aristotle_tragedy",
+          "code": "인문·예술 05",
+          "title": "아리스토텔레스의 비극론",
+          "textbookPages": "070~074쪽",
+          "guidePages": "수능특강 사용설명서 76~79쪽",
+          "answerPages": "정답과 해설 22~24쪽",
+          "file": "data/passages/p070_aristotle_tragedy.json",
+          "hasBackgroundWorksheet": true,
+          "hasStructureWorksheet": true
+        },
+        {
+          "id": "p075_frege_russell",
+          "code": "인문·예술 06",
+          "title": "동일성 명제 관련 문제에 대한 프레게와 러셀의 이론",
+          "textbookPages": "075~078쪽",
+          "guidePages": "수능특강 사용설명서 80~83쪽",
+          "answerPages": "정답과 해설 24~26쪽",
+          "file": "data/passages/p075_frege_russell.json",
+          "hasBackgroundWorksheet": true,
+          "hasStructureWorksheet": true
+        },
+        {
+          "id": "p079_zhangzai_zhuxi",
+          "code": "인문·예술 07",
+          "title": "장재, 정이와 주희의 철학",
+          "textbookPages": "079~082쪽",
+          "guidePages": "수능특강 사용설명서 84~87쪽",
+          "answerPages": "정답과 해설 26~27쪽",
+          "file": "data/passages/p079_zhangzai_zhuxi.json",
+          "hasBackgroundWorksheet": true,
+          "hasStructureWorksheet": true
+        },
+        {
+          "id": "p083_barthes_myth",
+          "code": "인문·예술 08",
+          "title": "롤랑 바르트의 신화론",
+          "textbookPages": "083~087쪽",
+          "guidePages": "수능특강 사용설명서 88~91쪽",
+          "answerPages": "정답과 해설 27~29쪽",
+          "file": "data/passages/p083_barthes_myth.json",
+          "hasBackgroundWorksheet": true,
+          "hasStructureWorksheet": true
+        },
+        {
+          "id": "l203_adorno",
+          "code": "인문·예술 엮어 읽기 03",
+          "title": "아도르노의 미학 이론과 아도르노의 미학 이론에 대한 비판",
+          "textbookPages": "91~92쪽",
+          "guidePages": "수능특강 사용설명서 91~92쪽",
+          "answerPages": "사용설명서 엮어 읽기 수록 지문",
+          "file": "data/passages/l203_adorno.json",
+          "hasBackgroundWorksheet": false,
+          "hasStructureWorksheet": false
+        },
+        {
+          "id": "p088_speciesism",
+          "code": "인문·예술 09",
+          "title": "종 차별주의와 종 중첩 논증",
+          "textbookPages": "088~092쪽",
+          "guidePages": "수능특강 사용설명서 93~96쪽",
+          "answerPages": "정답과 해설 29~31쪽",
+          "file": "data/passages/p088_speciesism.json",
+          "hasBackgroundWorksheet": true,
+          "hasStructureWorksheet": true
+        },
+        {
+          "id": "p093_hume_miracles",
+          "code": "인문·예술 10",
+          "title": "기적적 사건에 대한 흄의 견해",
+          "textbookPages": "093~095쪽",
+          "guidePages": "수능특강 사용설명서 97~100쪽",
+          "answerPages": "정답과 해설 31~32쪽",
+          "file": "data/passages/p093_hume_miracles.json",
+          "hasBackgroundWorksheet": true,
+          "hasStructureWorksheet": true
+        }
+      ]
+    }
+  ]
+}

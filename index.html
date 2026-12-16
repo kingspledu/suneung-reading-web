@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2027 수능특강 국어영역 독서 · 한 페이지 정독 Q&amp;A</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="font-md">
+  <!-- Minimal Sticky 1-Row Top Bar -->
+  <header class="topbar no-print">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <span class="brand-pill">2027 수특 독서</span>
+        <select id="passageSelect" class="passage-select" aria-label="지문 선택"></select>
+      </div>
+
+      <nav class="jump-nav" aria-label="섹션 바로가기">
+        <a href="#sec-sentences">본문 Q&amp;A</a>
+        <a href="#sec-background">배경지식</a>
+        <a href="#sec-structure">만점 구조도</a>
+        <a href="#sec-questions">문항 해설</a>
+      </nav>
+
+      <div class="topbar-right">
+        <div class="font-controls" role="group" aria-label="글자 크기">
+          <button class="seg-btn" data-font="font-sm">보통</button>
+          <button class="seg-btn active" data-font="font-md">크게</button>
+          <button class="seg-btn" data-font="font-lg">강의용</button>
+        </div>
+        <button class="toggle-answers-btn" id="toggleAllAnswersBtn">정답 모두 가리기</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Single Vertical Document Container -->
+  <main class="doc-container" id="docContainer">
+    <div class="loading-box">지문을 불러오는 중...</div>
+  </main>
+
+  <!-- Full-screen Overlay Host for Interactive Studio Modules -->
+  <div class="studio-overlay hidden no-print" id="studioOverlay"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
