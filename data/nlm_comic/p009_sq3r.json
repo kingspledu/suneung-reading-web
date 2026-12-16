@@ -5,7 +5,7 @@
   "editions": [
     {
       "id": "portrait_all",
-      "name": "🔥 세로형 장편 전체 합본 (24쪽)",
+      "name": "🔥 세로형 장편 전체 합본 (48쪽)",
       "format": "Portrait Long (1512×2688)",
       "pages": [
         {
@@ -127,6 +127,126 @@
           "num": 24,
           "image": "media/nlm_comic/p009_sq3r/part2_p12.webp",
           "title": "Part 2 · 12쪽 — Q·R1·R2 기억 고정 공식 정리!"
+        },
+        {
+          "num": 25,
+          "image": "media/nlm_comic/p009_sq3r/part3_p01.webp",
+          "title": "Part 3 · 1쪽 — R2에 쓰러진 미니미니 & R3 재검토 시작"
+        },
+        {
+          "num": 26,
+          "image": "media/nlm_comic/p009_sq3r/part3_p02.webp",
+          "title": "Part 3 · 2쪽 — 재검토(Review): 글의 논리 평가·비판"
+        },
+        {
+          "num": 27,
+          "image": "media/nlm_comic/p009_sq3r/part3_p03.webp",
+          "title": "Part 3 · 3쪽 — 악플러 빙의 노트북 폭풍 타이핑?!"
+        },
+        {
+          "num": 28,
+          "image": "media/nlm_comic/p009_sq3r/part3_p04.webp",
+          "title": "Part 3 · 4쪽 — 논리적 비판 vs 악플 & 밥 타령"
+        },
+        {
+          "num": 29,
+          "image": "media/nlm_comic/p009_sq3r/part3_p05.webp",
+          "title": "Part 3 · 5쪽 — 업그레이드 CSQ3R 등장! C는 비타민 C?!"
+        },
+        {
+          "num": 30,
+          "image": "media/nlm_comic/p009_sq3r/part3_p06.webp",
+          "title": "Part 3 · 6쪽 — C는 '시각 바꾸기' → 눈 사팔뜨기 개그!"
+        },
+        {
+          "num": 31,
+          "image": "media/nlm_comic/p009_sq3r/part3_p07.webp",
+          "title": "Part 3 · 7쪽 — 베레모·안경 쓰고 베스트셀러 작가 빙의!"
+        },
+        {
+          "num": 32,
+          "image": "media/nlm_comic/p009_sq3r/part3_p08.webp",
+          "title": "Part 3 · 8쪽 — 떡볶이의 역사: 고추장 소스 침샘 폭발!"
+        },
+        {
+          "num": 33,
+          "image": "media/nlm_comic/p009_sq3r/part3_p09.webp",
+          "title": "Part 3 · 9쪽 — 작가 관점 전환 시연에 아빠 대박수!"
+        },
+        {
+          "num": 34,
+          "image": "media/nlm_comic/p009_sq3r/part3_p10.webp",
+          "title": "Part 3 · 10쪽 — 꼭 순서대로 가야 해? 막히면 어떡해?"
+        },
+        {
+          "num": 35,
+          "image": "media/nlm_comic/p009_sq3r/part3_p11.webp",
+          "title": "Part 3 · 11쪽 — 톱니바퀴 부수는 CSQ3R의 핵심 '유연성'"
+        },
+        {
+          "num": 36,
+          "image": "media/nlm_comic/p009_sq3r/part3_p12.webp",
+          "title": "Part 3 · 12쪽 — 미니미니 다리 찢기 유연성 피날레!"
+        },
+        {
+          "num": 37,
+          "image": "media/nlm_comic/p009_sq3r/part4_p01.webp",
+          "title": "Part 4 · 1쪽 — 순서에 얽매이지 않는 유연한 CSQ3R"
+        },
+        {
+          "num": 38,
+          "image": "media/nlm_comic/p009_sq3r/part4_p02.webp",
+          "title": "Part 4 · 2쪽 — 밥 먹다 냉장고 반찬 꺼내기 비유!"
+        },
+        {
+          "num": 39,
+          "image": "media/nlm_comic/p009_sq3r/part4_p03.webp",
+          "title": "Part 4 · 3쪽 — 배경지식·토론·감상문 쓰기 병행"
+        },
+        {
+          "num": 40,
+          "image": "media/nlm_comic/p009_sq3r/part4_p04.webp",
+          "title": "Part 4 · 4쪽 — SRUN 독서 전략 & 거실 허들 넘기!"
+        },
+        {
+          "num": 41,
+          "image": "media/nlm_comic/p009_sq3r/part4_p05.webp",
+          "title": "Part 4 · 5쪽 — 해석적·비판적 읽기와 통합적 독서"
+        },
+        {
+          "num": 42,
+          "image": "media/nlm_comic/p009_sq3r/part4_p06.webp",
+          "title": "Part 4 · 6쪽 — 지향 & 통합 → 친구 이름 & 통통한 핫도그?!"
+        },
+        {
+          "num": 43,
+          "image": "media/nlm_comic/p009_sq3r/part4_p07.webp",
+          "title": "Part 4 · 7쪽 — 지향·통합 한자 어원 & 한자 공부 절망"
+        },
+        {
+          "num": 44,
+          "image": "media/nlm_comic/p009_sq3r/part4_p08.webp",
+          "title": "Part 4 · 8쪽 — 능동적 읽기와 긍정적 독서 인식"
+        },
+        {
+          "num": 45,
+          "image": "media/nlm_comic/p009_sq3r/part4_p09.webp",
+          "title": "Part 4 · 9쪽 — 일상 속 가짜 뉴스에도 전략 적용!"
+        },
+        {
+          "num": 46,
+          "image": "media/nlm_comic/p009_sq3r/part4_p10.webp",
+          "title": "Part 4 · 10쪽 — 배달 앱 CSQ3R: 양념 vs 후라이드"
+        },
+        {
+          "num": 47,
+          "image": "media/nlm_comic/p009_sq3r/part4_p11.webp",
+          "title": "Part 4 · 11쪽 — 치킨집 사장님 시각으로 주문 재검토!"
+        },
+        {
+          "num": 48,
+          "image": "media/nlm_comic/p009_sq3r/part4_p12.webp",
+          "title": "Part 4 · 12쪽 — 아빠 카드 찬스 & 능동적 독서 완결!"
         }
       ]
     },
@@ -261,6 +381,140 @@
           "num": 12,
           "image": "media/nlm_comic/p009_sq3r/part2_p12.webp",
           "title": "Part 2 · 12쪽 — Q·R1·R2 기억 고정 공식 정리!"
+        }
+      ]
+    },
+    {
+      "id": "portrait_part3",
+      "name": "📱 세로형 장편 Part 3 (재검토·배달리뷰·CSQ3R) · 12쪽",
+      "format": "Portrait Long (1512×2688)",
+      "pages": [
+        {
+          "num": 1,
+          "image": "media/nlm_comic/p009_sq3r/part3_p01.webp",
+          "title": "Part 3 · 1쪽 — R2에 쓰러진 미니미니 & R3 재검토 시작"
+        },
+        {
+          "num": 2,
+          "image": "media/nlm_comic/p009_sq3r/part3_p02.webp",
+          "title": "Part 3 · 2쪽 — 재검토(Review): 글의 논리 평가·비판"
+        },
+        {
+          "num": 3,
+          "image": "media/nlm_comic/p009_sq3r/part3_p03.webp",
+          "title": "Part 3 · 3쪽 — 악플러 빙의 노트북 폭풍 타이핑?!"
+        },
+        {
+          "num": 4,
+          "image": "media/nlm_comic/p009_sq3r/part3_p04.webp",
+          "title": "Part 3 · 4쪽 — 논리적 비판 vs 악플 & 밥 타령"
+        },
+        {
+          "num": 5,
+          "image": "media/nlm_comic/p009_sq3r/part3_p05.webp",
+          "title": "Part 3 · 5쪽 — 업그레이드 CSQ3R 등장! C는 비타민 C?!"
+        },
+        {
+          "num": 6,
+          "image": "media/nlm_comic/p009_sq3r/part3_p06.webp",
+          "title": "Part 3 · 6쪽 — C는 '시각 바꾸기' → 눈 사팔뜨기 개그!"
+        },
+        {
+          "num": 7,
+          "image": "media/nlm_comic/p009_sq3r/part3_p07.webp",
+          "title": "Part 3 · 7쪽 — 베레모·안경 쓰고 베스트셀러 작가 빙의!"
+        },
+        {
+          "num": 8,
+          "image": "media/nlm_comic/p009_sq3r/part3_p08.webp",
+          "title": "Part 3 · 8쪽 — 떡볶이의 역사: 고추장 소스 침샘 폭발!"
+        },
+        {
+          "num": 9,
+          "image": "media/nlm_comic/p009_sq3r/part3_p09.webp",
+          "title": "Part 3 · 9쪽 — 작가 관점 전환 시연에 아빠 대박수!"
+        },
+        {
+          "num": 10,
+          "image": "media/nlm_comic/p009_sq3r/part3_p10.webp",
+          "title": "Part 3 · 10쪽 — 꼭 순서대로 가야 해? 막히면 어떡해?"
+        },
+        {
+          "num": 11,
+          "image": "media/nlm_comic/p009_sq3r/part3_p11.webp",
+          "title": "Part 3 · 11쪽 — 톱니바퀴 부수는 CSQ3R의 핵심 '유연성'"
+        },
+        {
+          "num": 12,
+          "image": "media/nlm_comic/p009_sq3r/part3_p12.webp",
+          "title": "Part 3 · 12쪽 — 미니미니 다리 찢기 유연성 피날레!"
+        }
+      ]
+    },
+    {
+      "id": "portrait_part4",
+      "name": "📱 세로형 장편 Part 4 (유연성·치킨 메뉴판·엔딩) · 12쪽",
+      "format": "Portrait Long (1512×2688)",
+      "pages": [
+        {
+          "num": 1,
+          "image": "media/nlm_comic/p009_sq3r/part4_p01.webp",
+          "title": "Part 4 · 1쪽 — 순서에 얽매이지 않는 유연한 CSQ3R"
+        },
+        {
+          "num": 2,
+          "image": "media/nlm_comic/p009_sq3r/part4_p02.webp",
+          "title": "Part 4 · 2쪽 — 밥 먹다 냉장고 반찬 꺼내기 비유!"
+        },
+        {
+          "num": 3,
+          "image": "media/nlm_comic/p009_sq3r/part4_p03.webp",
+          "title": "Part 4 · 3쪽 — 배경지식·토론·감상문 쓰기 병행"
+        },
+        {
+          "num": 4,
+          "image": "media/nlm_comic/p009_sq3r/part4_p04.webp",
+          "title": "Part 4 · 4쪽 — SRUN 독서 전략 & 거실 허들 넘기!"
+        },
+        {
+          "num": 5,
+          "image": "media/nlm_comic/p009_sq3r/part4_p05.webp",
+          "title": "Part 4 · 5쪽 — 해석적·비판적 읽기와 통합적 독서"
+        },
+        {
+          "num": 6,
+          "image": "media/nlm_comic/p009_sq3r/part4_p06.webp",
+          "title": "Part 4 · 6쪽 — 지향 & 통합 → 친구 이름 & 통통한 핫도그?!"
+        },
+        {
+          "num": 7,
+          "image": "media/nlm_comic/p009_sq3r/part4_p07.webp",
+          "title": "Part 4 · 7쪽 — 지향·통합 한자 어원 & 한자 공부 절망"
+        },
+        {
+          "num": 8,
+          "image": "media/nlm_comic/p009_sq3r/part4_p08.webp",
+          "title": "Part 4 · 8쪽 — 능동적 읽기와 긍정적 독서 인식"
+        },
+        {
+          "num": 9,
+          "image": "media/nlm_comic/p009_sq3r/part4_p09.webp",
+          "title": "Part 4 · 9쪽 — 일상 속 가짜 뉴스에도 전략 적용!"
+        },
+        {
+          "num": 10,
+          "image": "media/nlm_comic/p009_sq3r/part4_p10.webp",
+          "title": "Part 4 · 10쪽 — 배달 앱 CSQ3R: 양념 vs 후라이드"
+        },
+        {
+          "num": 11,
+          "image": "media/nlm_comic/p009_sq3r/part4_p11.webp",
+          "title": "Part 4 · 11쪽 — 치킨집 사장님 시각으로 주문 재검토!"
+        },
+        {
+          "num": 12,
+          "image": "media/nlm_comic/p009_sq3r/part4_p12.webp",
+          "title": "Part 4 · 12쪽 — 아빠 카드 찬스 & 능동적 독서 완결!"
         }
       ]
     },
