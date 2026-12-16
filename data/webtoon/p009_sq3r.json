@@ -1,0 +1,156 @@
+{
+  "passageId": "p009_sq3r",
+  "title": "01-1 독서의 전략 (SQ3R과 CSQ3R)",
+  "textbookRef": "2027 EBS 수능특강 독서 p.9~11",
+  "audioPath": "media/podcasts/comic300/p009_sq3r_c300.m4a",
+  "subtitlePath": "data/subtitles/p009_sq3r_c300.json",
+  "artStyle": "화려한 한국 컬러 웹툰 스타일 (Nano Banana 3 · 0% 워터마크)",
+  "panels": [
+    {
+      "index": 1,
+      "image": "media/webtoon/p009_sq3r/s1_1.png",
+      "startSec": 0.0,
+      "endSec": 73.9,
+      "title": "1컷 · 수능특강 던지기 & 시그니처 오프닝",
+      "caption": "듀공북스~! 미니미니~! 비문학 읽기 싫다며 소파에 뻗은 고1 딸과 듬직한 아빠의 대담 시작!"
+    },
+    {
+      "index": 2,
+      "image": "media/webtoon/p009_sq3r/s1_2.png",
+      "startSec": 74.0,
+      "endSec": 117.7,
+      "title": "2컷 · 방어 기제 → 방어 지짐이?!",
+      "caption": "아빠의 '방어 기제' 설명을 찰떡같이(?) '방어 지짐이'로 알아들은 미니미니!"
+    },
+    {
+      "index": 3,
+      "image": "media/webtoon/p009_sq3r/s1_3.png",
+      "startSec": 117.8,
+      "endSec": 165.0,
+      "title": "3컷 · SQ3R? 신상 로봇청소기?!",
+      "caption": "SQ3R 독서 전략을 새로 나온 로봇청소기 모델명으로 오해하는 왈가닥 딸!"
+    },
+    {
+      "index": 4,
+      "image": "media/webtoon/p009_sq3r/s1_4.png",
+      "startSec": 165.1,
+      "endSec": 206.5,
+      "title": "4컷 · 훑어보기(Survey) & 엉뚱한 상상",
+      "caption": "제목과 소제목만 먼저 개관(훑어보기)하며 상상의 나래를 펼치는 시간!"
+    },
+    {
+      "index": 5,
+      "image": "media/webtoon/p009_sq3r/s2_1.png",
+      "startSec": 206.6,
+      "endSec": 275.0,
+      "title": "5컷 · 토마토 대파볶음 공복 투정",
+      "caption": "집중하려는 찰나 음식 얘기 나오자마자 소파에서 침 고인다며 투정 부리는 미니미니!"
+    },
+    {
+      "index": 6,
+      "image": "media/webtoon/p009_sq3r/s2_2.png",
+      "startSec": 275.1,
+      "endSec": 339.3,
+      "title": "6컷 · 팔짱 끼고 허세 뿜뿜",
+      "caption": "질문하기(Q)와 자세히 읽기(R)쯤은 식은 죽 먹기라며 자신감 폭발!"
+    },
+    {
+      "index": 7,
+      "image": "media/webtoon/p009_sq3r/s2_3.png",
+      "startSec": 339.4,
+      "endSec": 358.9,
+      "title": "7컷 · 아빠의 정곡 팩폭에 털썩!",
+      "caption": "듀공북스님의 다정하지만 뼈 때리는 팩폭 한 방에 그대로 무너진 딸!"
+    },
+    {
+      "index": 8,
+      "image": "media/webtoon/p009_sq3r/s2_4.png",
+      "startSec": 359.0,
+      "endSec": 377.9,
+      "title": "8컷 · 배달 앱 별점 5개 리뷰의 달인",
+      "caption": "복습(Review)은 어렵지만 배달 앱 별점 5개 리뷰만큼은 프로급이라는 미니미니!"
+    },
+    {
+      "index": 9,
+      "image": "media/webtoon/p009_sq3r/s3_1.png",
+      "startSec": 378.0,
+      "endSec": 465.0,
+      "title": "9컷 · 비판적 읽기 & 악플러 빙의?!",
+      "caption": "글을 비판적으로 읽으라는 말에 탐정 겸 악플러 눈빛으로 변신! 이제 CSQ3R 등장!"
+    },
+    {
+      "index": 10,
+      "image": "media/webtoon/p009_sq3r/s3_2.png",
+      "startSec": 465.1,
+      "endSec": 633.9,
+      "title": "10컷 · 맥락(C) + 5단계 핵심 정리",
+      "caption": "머릿속 개념이 둥둥 떠오르는 딸에게 5단계 독서 전략과 비판적·추론적 읽기를 차분히 정리하는 아빠!"
+    },
+    {
+      "index": 11,
+      "image": "media/webtoon/p009_sq3r/s3_3.png",
+      "startSec": 634.0,
+      "endSec": 690.0,
+      "title": "11컷 · CSQ3R로 치킨 메뉴판 정복!",
+      "caption": "배운 전략을 당장 치킨 메뉴판 훑어보기에 써먹겠다고 선언하는 미니미니!"
+    },
+    {
+      "index": 12,
+      "image": "media/webtoon/p009_sq3r/s3_4.png",
+      "startSec": 690.1,
+      "endSec": 718.0,
+      "title": "12컷 · 시트콤 엔딩 하이파이브!",
+      "caption": "오늘도 반반 치킨과 함께 완벽하게 끝난 듀공북스님 × 미니미니의 독서 대담!"
+    }
+  ],
+  "extraVocab": [
+    {
+      "word": "SQ3R",
+      "hanja": "Survey · Question · Read · Recite · Review",
+      "hanjaOrigin": "훑어보기(S) → 질문하기(Q) → 자세히 읽기(R1) → 되새기기(R2) → 복습하기(R3)",
+      "meaning": "독해력과 기억력을 높이기 위해 5단계로 체계화한 대표적인 능동적 독서 전략."
+    },
+    {
+      "word": "CSQ3R",
+      "hanja": "Context + SQ3R",
+      "hanjaOrigin": "Context(맥락: 글이 쓰인 배경·필자 의도·사회적 상황) + SQ3R",
+      "meaning": "기존 SQ3R 앞에 '맥락(C) 파악'을 더해 비판적·추론적 읽기를 강화한 독서 전략."
+    },
+    {
+      "word": "방어 기제",
+      "hanja": "防禦機制",
+      "hanjaOrigin": "防(막을 방) + 禦(막을 어) + 機(틀 기) + 制(절제할 제)",
+      "meaning": "불안이나 스트레스를 느낄 때 자아가 스스로를 보호하기 위해 무의식적으로 작동시키는 심리적 반응."
+    },
+    {
+      "word": "비판적",
+      "hanja": "批判的",
+      "hanjaOrigin": "批(비평할 비) + 判(판단할 판) + 的(관혁 적)",
+      "meaning": "대상을 맹목적으로 수용하지 않고, 타당성·공정성·근거를 논리적으로 따져 평가하는 태도."
+    },
+    {
+      "word": "추론적",
+      "hanja": "推論的",
+      "hanjaOrigin": "推(밀 추/미루어 생각할 추) + 論(논할 론) + 的(관혁 적)",
+      "meaning": "글에 직접 드러나지 않은 숨은 의도나 생략된 내용을 근거를 바탕으로 미루어 짐작하는 것."
+    },
+    {
+      "word": "맥락",
+      "hanja": "脈絡",
+      "hanjaOrigin": "脈(줄기 맥) + 絡(이을 락)",
+      "meaning": "글이나 사건이 놓여 있는 앞뒤의 연결 관계와 사회적·역사적·상황적 배경."
+    },
+    {
+      "word": "개관",
+      "hanja": "槪觀",
+      "hanjaOrigin": "槪(대강 개) + 觀(볼 관)",
+      "meaning": "전체의 윤곽과 구성을 대강 훑어 살펴봄. SQ3R의 1단계(Survey)에 해당."
+    },
+    {
+      "word": "방지",
+      "hanja": "防止",
+      "hanjaOrigin": "防(막을 방) + 止(그칠 지)",
+      "meaning": "어떤 바람직하지 않은 일이나 현상이 일어나지 못하게 미리 막음."
+    }
+  ]
+}
