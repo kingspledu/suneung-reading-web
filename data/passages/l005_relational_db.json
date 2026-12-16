@@ -848,14 +848,19 @@
     "youtubeChannel": "독서탐험대",
     "youtubeConceptId": "",
     "youtubeQaId": "",
-    "audioSrc": "",
+    "audioSrc": "media/audio/l005_relational_db_c300.m4a",
     "audioTitle": "듀공북스님 × 미니미니 | 관계형 데이터베이스와 릴레이션",
     "comicImages": [],
     "infographicImages": [],
     "audioVersions": {
       "c100": null,
       "c200": null,
-      "c300": null
+      "c300": {
+        "src": "media/audio/l005_relational_db_c300.m4a",
+        "title": "듀공북스님 × 미니미니 | 관계형 데이터베이스와 릴레이션 (코믹 300 · 시트콤 초토화)",
+        "verified": true,
+        "hasSignatureIntro": true
+      }
     }
   },
   "reportDeepQA": [
