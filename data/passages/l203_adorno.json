@@ -664,14 +664,19 @@
     "youtubeChannel": "독서탐험대",
     "youtubeConceptId": "",
     "youtubeQaId": "",
-    "audioSrc": "",
+    "audioSrc": "media/audio/l203_adorno_c300.m4a",
     "audioTitle": "듀공북스님 × 미니미니 | 아도르노의 미학 이론과 아도르노의 미학 이론에 대한 비판",
     "comicImages": [],
     "infographicImages": [],
     "audioVersions": {
       "c100": null,
       "c200": null,
-      "c300": null
+      "c300": {
+        "src": "media/audio/l203_adorno_c300.m4a",
+        "title": "듀공북스님 × 미니미니 | 아도르노의 미학 이론과 아도르노의 미학 이론에 대한 비판 (코믹 300 · 시트콤 초토화)",
+        "verified": true,
+        "hasSignatureIntro": true
+      }
     }
   },
   "reportDeepQA": [
