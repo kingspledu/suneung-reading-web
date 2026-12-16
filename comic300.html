@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>듀공북스님 × 미니미니 · 코믹 300 전용 팟캐스트</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #181c26;
+      --surface-2: #212636;
+      --border: #2c3347;
+      --text: #f3f5fa;
+      --muted: #9aa4bf;
+      --accent: #ff6b4a;
+      --accent-soft: rgba(255, 107, 74, 0.16);
+      --ok: #34d399;
+      --ok-soft: rgba(52, 211, 153, 0.14);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      min-height: 100vh;
+      padding-bottom: 48px;
+    }
+    .wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 20px 16px;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .badge-300 {
+      background: linear-gradient(135deg, #ff6b4a, #ff9f43);
+      color: #fff;
+      font-weight: 800;
+      font-size: 13px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      letter-spacing: -0.01em;
+    }
+    h1 {
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .sub-link {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 13px;
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 8px;
+      transition: all .15s;
+    }
+    .sub-link:hover { color: var(--text); border-color: var(--accent); }
+
+    /* Sticky Player Card */
+    .player-card {
+      position: sticky;
+      top: 10px;
+      z-index: 20;
+      background: linear-gradient(180deg, #1d2230, #161a24);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px 20px;
+      box-shadow: 0 16px 40px rgba(0,0,0,0.45);
+      margin-bottom: 22px;
+    }
+    .now-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    .now-code {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .now-title {
+      font-size: 18px;
+      font-weight: 800;
+      margin-top: 6px;
+      letter-spacing: -0.02em;
+    }
+    .now-sub {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    audio {
+      width: 100%;
+      margin: 14px 0 12px;
+      height: 44px;
+      border-radius: 10px;
+    }
+    .controls-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .btn-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .ctrl-btn {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 7px 11px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all .15s;
+      font-family: inherit;
+    }
+    .ctrl-btn:hover { border-color: var(--accent); background: #293044; }
+    .ctrl-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .ctrl-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+    .auto-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      color: var(--muted);
+      cursor: pointer;
+      user-select: none;
+    }
+    .auto-label input { accent-color: var(--accent); width: 15px; height: 15px; }
+
+    /* Toolbar */
+    .list-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .stats-pill {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ok);
+      background: var(--ok-soft);
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+    .filter-tabs {
+      display: flex;
+      gap: 6px;
+    }
+
+    /* Episode list */
+    .unit-block { margin-bottom: 20px; }
+    .unit-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      margin: 0 0 8px 4px;
+    }
+    .ep-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .ep-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 13px 15px;
+      cursor: pointer;
+      text-align: left;
+      width: 100%;
+      color: var(--text);
+      font-family: inherit;
+      transition: all .15s;
+    }
+    .ep-item:hover:not(:disabled) {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+      background: #1d2230;
+    }
+    .ep-item.playing {
+      border-color: var(--accent);
+      background: linear-gradient(90deg, rgba(255,107,74,0.16), rgba(24,28,38,0.95));
+    }
+    .ep-item:disabled {
+      opacity: 0.45;
+      cursor: default;
+    }
+    .ep-left { display: flex; flex-direction: column; gap: 3px; }
+    .ep-code { font-size: 12px; font-weight: 700; color: var(--muted); }
+    .ep-item.playing .ep-code { color: var(--accent); }
+    .ep-name { font-size: 15px; font-weight: 700; }
+    .ep-badge {
+      flex-shrink: 0;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--surface-2);
+      color: var(--muted);
+    }
+    .ep-badge.ready { background: var(--ok-soft); color: var(--ok); }
+    .ep-badge.now { background: var(--accent); color: #fff; }
+    .hint-bar {
+      margin-top: 10px;
+      font-size: 12px;
+      color: var(--muted);
+      text-align: right;
+    }
+    @media (max-width: 600px) {
+      h1 { font-size: 18px; }
+      .now-title { font-size: 16px; }
+      .player-card { padding: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="header">
+      <div class="brand">
+        <span class="badge-300">🤣🤣🤣 코믹 300 전용</span>
+        <h1>듀공북스님 × 미니미니 팟캐스트</h1>
+      </div>
+      <a class="sub-link" href="./index.html">← 전체 정독 Q&amp;A 페이지로</a>
+    </header>
+
+    <section class="player-card" id="playerCard">
+      <div class="now-meta">
+        <span class="now-code" id="nowCode">로딩 중...</span>
+        <label class="auto-label">
+          <input type="checkbox" id="autoNextCheck" checked />
+          연속 자동 재생
+        </label>
+      </div>
+      <div class="now-title" id="nowTitle">코믹 300 에피소드를 불러오는 중...</div>
+      <div class="now-sub" id="nowSub">시그니쳐 인트로(듀공북스~! 미니미니~!) + 시트콤 초토화 부녀 대담</div>
+
+      <audio id="audioEl" controls preload="metadata"></audio>
+
+      <div class="controls-row">
+        <div class="btn-group">
+          <button class="ctrl-btn" id="prevBtn">⏮ 이전</button>
+          <button class="ctrl-btn" id="rew15Btn">-15초</button>
+          <button class="ctrl-btn" id="rew5Btn">-5초</button>
+          <button class="ctrl-btn" id="fwd5Btn">+5초</button>
+          <button class="ctrl-btn" id="fwd15Btn">+15초</button>
+          <button class="ctrl-btn" id="nextBtn">다음 ⏭</button>
+        </div>
+        <div class="btn-group" id="speedGroup">
+          <button class="ctrl-btn" data-speed="0.8">0.8x</button>
+          <button class="ctrl-btn active" data-speed="1">1.0x</button>
+          <button class="ctrl-btn" data-speed="1.25">1.25x</button>
+          <button class="ctrl-btn" data-speed="1.5">1.5x</button>
+          <button class="ctrl-btn" data-speed="1.75">1.75x</button>
+          <button class="ctrl-btn" data-speed="2">2.0x</button>
+        </div>
+      </div>
+      <div class="hint-bar">단축키: ← / → (±5초 이동) · Space (재생/일시정지)</div>
+    </section>
+
+    <div class="list-toolbar">
+      <span class="stats-pill" id="statsPill">불러오는 중...</span>
+      <div class="filter-tabs">
+        <button class="ctrl-btn active" id="filterReadyBtn">공개 완료만 보기</button>
+        <button class="ctrl-btn" id="filterAllBtn">전체 33개 지문 보기</button>
+      </div>
+    </div>
+
+    <main id="episodeContainer"></main>
+  </div>
+
+  <script>
+    const audioEl = document.getElementById('audioEl');
+    const nowCode = document.getElementById('nowCode');
+    const nowTitle = document.getElementById('nowTitle');
+    const nowSub = document.getElementById('nowSub');
+    const statsPill = document.getElementById('statsPill');
+    const epContainer = document.getElementById('episodeContainer');
+    const autoNextCheck = document.getElementById('autoNextCheck');
+
+    let unitsData = [];
+    let readyEpisodes = [];
+    let currentReadyIdx = -1;
+    let showAll = false;
+    let currentSpeed = 1;
+
+    async function init() {
+      const idxRes = await fetch('./data/index.json');
+      const idx = await idxRes.json();
+
+      const allPromises = [];
+      for (const u of idx.units) {
+        const unitEntry = { title: u.title, items: [] };
+        unitsData.push(unitEntry);
+        for (const item of u.items) {
+          allPromises.push(
+            fetch('./' + item.file)
+              .then(r => r.json())
+              .then(d => {
+                const c300 = d.media && d.media.audioVersions && d.media.audioVersions.c300;
+                return {
+                  unitEntry,
+                  id: d.id,
+                  code: d.code,
+                  title: d.title,
+                  c300: c300 && c300.src ? c300 : null,
+                };
+              })
+              .catch(() => ({
+                unitEntry,
+                id: item.id,
+                code: item.code,
+                title: item.title,
+                c300: null,
+              }))
+          );
+        }
+      }
+
+      const loaded = await Promise.all(allPromises);
+      // Preserve index.json order
+      const byId = new Map(loaded.map(x => [x.id, x]));
+      readyEpisodes = [];
+      unitsData.forEach((u, ui) => {
+        for (const item of idx.units[ui].items) {
+          const ep = byId.get(item.id);
+          u.items.push(ep);
+          if (ep && ep.c300) {
+            ep.readyIdx = readyEpisodes.length;
+            readyEpisodes.push(ep);
+          }
+        }
+      });
+
+      const totalCount = loaded.length;
+      statsPill.textContent = `코믹 300 공개 완료: ${readyEpisodes.length} / ${totalCount}편`;
+
+      renderList();
+      if (readyEpisodes.length > 0) {
+        selectEpisode(0, false);
+      } else {
+        nowCode.textContent = '대기 중';
+        nowTitle.textContent = '아직 공개된 코믹 300 에피소드가 없습니다.';
+      }
+    }
+
+    function selectEpisode(readyIdx, autoPlay = true) {
+      if (readyIdx < 0 || readyIdx >= readyEpisodes.length) return;
+      currentReadyIdx = readyIdx;
+      const ep = readyEpisodes[readyIdx];
+      nowCode.textContent = `${ep.code} · 코믹 300`;
+      nowTitle.textContent = ep.title;
+      nowSub.textContent = ep.c300.title || `듀공북스님 × 미니미니 | ${ep.title} (코믹 300 · 시트콤 초토화)`;
+      audioEl.src = './' + ep.c300.src;
+      audioEl.playbackRate = currentSpeed;
+      if (autoPlay) {
+        audioEl.play().catch(() => {});
+      }
+      document.getElementById('prevBtn').disabled = currentReadyIdx <= 0;
+      document.getElementById('nextBtn').disabled = currentReadyIdx >= readyEpisodes.length - 1;
+      renderList();
+    }
+
+    function renderList() {
+      epContainer.innerHTML = '';
+      for (const u of unitsData) {
+        const items = showAll ? u.items : u.items.filter(x => x.c300);
+        if (items.length === 0) continue;
+        const sec = document.createElement('section');
+        sec.className = 'unit-block';
+        sec.innerHTML = `<div class="unit-title">${u.title}</div><div class="ep-list"></div>`;
+        const list = sec.querySelector('.ep-list');
+
+        for (const ep of items) {
+          const btn = document.createElement('button');
+          const isReady = !!ep.c300;
+          const isPlaying = isReady && ep.readyIdx === currentReadyIdx;
+          btn.className = 'ep-item' + (isPlaying ? ' playing' : '');
+          btn.disabled = !isReady;
+          btn.innerHTML = `
+            <div class="ep-left">
+              <span class="ep-code">${ep.code}</span>
+              <span class="ep-name">${ep.title}</span>
+            </div>
+            <span class="ep-badge ${isPlaying ? 'now' : isReady ? 'ready' : ''}">
+              ${isPlaying ? '▶ 재생 중' : isReady ? '코믹 300 듣기' : '제작 대기'}
+            </span>
+          `;
+          if (isReady) {
+            btn.addEventListener('click', () => selectEpisode(ep.readyIdx, true));
+          }
+          list.appendChild(btn);
+        }
+        epContainer.appendChild(sec);
+      }
+    }
+
+    function skip(sec) {
+      if (!audioEl.src) return;
+      const target = Math.max(0, Math.min(audioEl.duration || audioEl.currentTime + sec, audioEl.currentTime + sec));
+      audioEl.currentTime = target;
+    }
+
+    document.getElementById('rew15Btn').addEventListener('click', () => skip(-15));
+    document.getElementById('rew5Btn').addEventListener('click', () => skip(-5));
+    document.getElementById('fwd5Btn').addEventListener('click', () => skip(5));
+    document.getElementById('fwd15Btn').addEventListener('click', () => skip(15));
+    document.getElementById('prevBtn').addEventListener('click', () => selectEpisode(currentReadyIdx - 1, true));
+    document.getElementById('nextBtn').addEventListener('click', () => selectEpisode(currentReadyIdx + 1, true));
+
+    document.getElementById('speedGroup').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-speed]');
+      if (!btn) return;
+      currentSpeed = parseFloat(btn.dataset.speed);
+      audioEl.playbackRate = currentSpeed;
+      document.querySelectorAll('#speedGroup .ctrl-btn').forEach(b => b.classList.toggle('active', b === btn));
+    });
+
+    audioEl.addEventListener('ended', () => {
+      if (autoNextCheck.checked && currentReadyIdx + 1 < readyEpisodes.length) {
+        selectEpisode(currentReadyIdx + 1, true);
+      }
+    });
+
+    document.getElementById('filterReadyBtn').addEventListener('click', (e) => {
+      showAll = false;
+      e.target.classList.add('active');
+      document.getElementById('filterAllBtn').classList.remove('active');
+      renderList();
+    });
+    document.getElementById('filterAllBtn').addEventListener('click', (e) => {
+      showAll = true;
+      e.target.classList.add('active');
+      document.getElementById('filterReadyBtn').classList.remove('active');
+      renderList();
+    });
+
+    window.addEventListener('keydown', (e) => {
+      if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+      if (e.key === 'ArrowLeft') { e.preventDefault(); skip(-5); }
+      else if (e.key === 'ArrowRight') { e.preventDefault(); skip(5); }
+      else if (e.code === 'Space') {
+        e.preventDefault();
+        if (audioEl.paused) audioEl.play().catch(() => {});
+        else audioEl.pause();
+      }
+    });
+
+    init();
+  </script>
+</body>
+</html>
