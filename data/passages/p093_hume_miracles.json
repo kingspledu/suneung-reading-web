@@ -1372,14 +1372,19 @@
     "youtubeChannel": "독서탐험대",
     "youtubeConceptId": "",
     "youtubeQaId": "",
-    "audioSrc": "",
+    "audioSrc": "media/audio/p093_hume_miracles_c300.m4a",
     "audioTitle": "듀공북스님 × 미니미니 | 기적적 사건에 대한 흄의 견해",
     "comicImages": [],
     "infographicImages": [],
     "audioVersions": {
       "c100": null,
       "c200": null,
-      "c300": null
+      "c300": {
+        "src": "media/audio/p093_hume_miracles_c300.m4a",
+        "title": "듀공북스님 × 미니미니 | 기적적 사건에 대한 흄의 견해 (코믹 300 · 시트콤 초토화)",
+        "verified": true,
+        "hasSignatureIntro": true
+      }
     }
   },
   "reportDeepQA": [
