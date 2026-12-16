@@ -12,10 +12,10 @@
       "role": "40대 한국인 아빠 · 영어강사 / 프로그래머",
       "heightCm": 177,
       "build": "177cm, broad-shouldered sturdy masculine build (듬직하고 등치 있는 체격)",
-      "hair": "Korean two-block man bun hairstyle with crisp 3mm shaved/faded sides and back, longer dark-black top hair neatly tied back into a man bun (옆머리 3mm 투블럭 맨번)",
-      "face": "Early 40s handsome intellectual Korean dad, warm sharp eyes, gentle confident smile or exasperated sitcom reaction, clean-shaven jawline",
-      "outfit": "Clean fitted black crewneck t-shirt (or sleek black hoodie), classic medium-blue denim jeans, polished brown leather loafers (검정 라운드티/후드티 + 청바지 + 갈색 로퍼)",
-      "promptAnchor": "Early-40s handsome Korean dad 'Dugongbooks', 177cm tall broad-shouldered sturdy build, sharp two-block man bun hairstyle with 3mm closely shaved sides and dark hair tied in a neat back bun, wearing a crisp black crewneck t-shirt (or black hoodie), classic blue jeans, and brown leather loafers"
+      "hair": "Korean two-block man bun hairstyle with crisp 3mm shaved/faded sides and back, longer dark-black top hair neatly tied back into a man bun, with stylish dark sunglasses pushed up resting on top of his head like a headband (옆머리 3mm 투블럭 맨번 + 선글라스를 머리띠처럼 머리 위에 올려 쓴 스타일)",
+      "face": "Early 40s handsome intellectual Korean dad, warm sharp eyes clearly visible (sunglasses resting on top of head, NEVER over eyes), gentle confident smile or exasperated sitcom reaction, clean-shaven jawline",
+      "outfit": "Clean fitted black crewneck t-shirt (or sleek black hoodie), classic medium-blue denim jeans, polished brown leather loafers, dark sunglasses perched on top of his head like a headband (검정 라운드티/후드티 + 청바지 + 갈색 로퍼 + 머리 위 선글라스)",
+      "promptAnchor": "Early-40s handsome Korean dad 'Dugongbooks', 177cm tall broad-shouldered sturdy build, sharp two-block man bun hairstyle with 3mm closely shaved sides and dark hair tied in a neat back bun, ALWAYS wearing stylish dark sunglasses pushed up resting on top of his head like a headband (never covering his eyes), wearing a crisp black crewneck t-shirt (or black hoodie), classic blue jeans, and brown leather loafers"
     },
     {
       "id": "minimini",
@@ -41,8 +41,8 @@
     }
   ],
   "heightComparison": {
-    "summary": "듀공북스님(177cm, 듬직한 등치) vs 딸 친구(167cm, 늘씬한 걸그룹 센터) vs 미니미니(163cm, 발랄한 고1 딸) — 3인 확실한 체격·헤어·의상 대비",
-    "promptAnchor": "Clear 3-character contrast: Dugongbooks (177cm broad-shouldered dad with 3mm two-block man bun in black tee), Sofa Friend (167cm dazzling K-pop girl-group center with long ash-brown wavy hair in pastel lavender cropped tweed cardigan), and Minimini (163cm lively high school girl with straight black hair in cream-and-coral cardigan)"
+    "summary": "듀공북스님(177cm, 듬직한 등치 · 머리 위 선글라스) vs 딸 친구(167cm, 늘씬한 걸그룹 센터) vs 미니미니(163cm, 발랄한 고1 딸) — 3인 확실한 체격·헤어·의상 대비",
+    "promptAnchor": "Clear 3-character contrast: Dugongbooks (177cm broad-shouldered dad with 3mm two-block man bun and stylish dark sunglasses perched on top of his head like a headband, wearing black tee, blue jeans, brown loafers), Sofa Friend (167cm dazzling K-pop girl-group center with long ash-brown wavy hair in pastel lavender cropped tweed cardigan), and Minimini (163cm lively high school girl with straight black hair in cream-and-coral cardigan)"
   },
   "settingBible": {
     "primary": "따뜻하고 세련된 한국 아파트 거실 (패브릭 소파, 우드 거실 테이블, 2027 수능특강 독서 교재, 노트북, 커피 머그, 치킨/간식, 뒷면 책장)",
