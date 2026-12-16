@@ -1529,14 +1529,19 @@
     "youtubeChannel": "독서탐험대",
     "youtubeConceptId": "",
     "youtubeQaId": "",
-    "audioSrc": "",
+    "audioSrc": "media/audio/p066_art_expression_c300.m4a",
     "audioTitle": "듀공북스님 × 미니미니 | 예술과 표현의 관계",
     "comicImages": [],
     "infographicImages": [],
     "audioVersions": {
       "c100": null,
       "c200": null,
-      "c300": null
+      "c300": {
+        "src": "media/audio/p066_art_expression_c300.m4a",
+        "title": "듀공북스님 × 미니미니 | 예술과 표현의 관계 (코믹 300 · 시트콤 초토화)",
+        "verified": true,
+        "hasSignatureIntro": true
+      }
     }
   },
   "reportDeepQA": [
