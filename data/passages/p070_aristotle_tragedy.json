@@ -975,14 +975,19 @@
     "youtubeChannel": "독서탐험대",
     "youtubeConceptId": "",
     "youtubeQaId": "",
-    "audioSrc": "",
+    "audioSrc": "media/audio/p070_aristotle_tragedy_c300.m4a",
     "audioTitle": "듀공북스님 × 미니미니 | 아리스토텔레스의 비극론",
     "comicImages": [],
     "infographicImages": [],
     "audioVersions": {
       "c100": null,
       "c200": null,
-      "c300": null
+      "c300": {
+        "src": "media/audio/p070_aristotle_tragedy_c300.m4a",
+        "title": "듀공북스님 × 미니미니 | 아리스토텔레스의 비극론 (코믹 300 · 시트콤 초토화)",
+        "verified": true,
+        "hasSignatureIntro": true
+      }
     }
   },
   "reportDeepQA": [
