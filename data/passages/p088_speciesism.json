@@ -1334,14 +1334,19 @@
     "youtubeChannel": "독서탐험대",
     "youtubeConceptId": "",
     "youtubeQaId": "",
-    "audioSrc": "",
+    "audioSrc": "media/audio/p088_speciesism_c300.m4a",
     "audioTitle": "듀공북스님 × 미니미니 | 종 차별주의와 종 중첩 논증",
     "comicImages": [],
     "infographicImages": [],
     "audioVersions": {
       "c100": null,
       "c200": null,
-      "c300": null
+      "c300": {
+        "src": "media/audio/p088_speciesism_c300.m4a",
+        "title": "듀공북스님 × 미니미니 | 종 차별주의와 종 중첩 논증 (코믹 300 · 시트콤 초토화)",
+        "verified": true,
+        "hasSignatureIntro": true
+      }
     }
   },
   "reportDeepQA": [
