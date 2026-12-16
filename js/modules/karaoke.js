@@ -223,7 +223,7 @@ export function createKaraokeController(mountEl, audioEl, opts = {}) {
   ensureStyles();
   const theme = opts.theme || 'dark';
   let subData = null;
-  let mode = 'focus'; // 'focus' | 'full' | 'off'
+  let mode = 'off'; // 'off' (default opt-in) | 'focus' | 'full'
   let rafId = null;
   let activeSegIdx = -1;
   let userScrollUntil = 0;
@@ -232,14 +232,14 @@ export function createKaraokeController(mountEl, audioEl, opts = {}) {
   mountEl.innerHTML = `
     <div class="kr-box ${theme === 'light' ? 'kr-light' : ''}">
       <div class="kr-bar">
-        <span class="kr-bar-title">🎤 노래방 싱크 자막 <span class="kr-status" style="font-weight:500;color:var(--kr-muted);font-size:11.5px;"></span></span>
+        <span class="kr-bar-title">🎤 노래방 자막 <span class="kr-status" style="font-weight:500;color:var(--kr-muted);font-size:11.5px;"></span></span>
         <div class="kr-bar-actions">
-          <button class="kr-btn active" data-kr-mode="focus">크게 보기</button>
+          <button class="kr-btn" data-kr-mode="focus">크게 보기</button>
           <button class="kr-btn" data-kr-mode="full">전체 대본</button>
-          <button class="kr-btn" data-kr-mode="off">숨기기</button>
+          <button class="kr-btn active" data-kr-mode="off">꺼짐</button>
         </div>
       </div>
-      <div class="kr-focus"></div>
+      <div class="kr-focus kr-hidden"></div>
       <div class="kr-scroll kr-hidden"></div>
     </div>
   `;

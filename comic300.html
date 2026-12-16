@@ -79,9 +79,49 @@
       background: linear-gradient(180deg, #1d2230, #161a24);
       border: 1px solid var(--border);
       border-radius: 18px;
-      padding: 18px 20px;
+      padding: 16px 18px;
       box-shadow: 0 16px 40px rgba(0,0,0,0.45);
       margin-bottom: 22px;
+      transition: padding .2s ease;
+    }
+    .player-card.collapsed {
+      padding: 10px 14px;
+    }
+    .player-card.collapsed .player-body {
+      display: none;
+    }
+    .player-card.collapsed .now-meta {
+      margin-bottom: 0;
+    }
+    .player-mini-title {
+      display: none;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 340px;
+    }
+    .player-card.collapsed .player-mini-title {
+      display: inline-block;
+    }
+    .player-card.collapsed .now-code {
+      display: none;
+    }
+    .mini-play-btn {
+      display: none;
+    }
+    .player-card.collapsed .mini-play-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .now-meta-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
     }
     .now-meta {
       display: flex;
@@ -275,37 +315,46 @@
 
     <section class="player-card" id="playerCard">
       <div class="now-meta">
-        <span class="now-code" id="nowCode">로딩 중...</span>
-        <label class="auto-label">
-          <input type="checkbox" id="autoNextCheck" checked />
-          연속 자동 재생
-        </label>
-      </div>
-      <div class="now-title" id="nowTitle">코믹 300 에피소드를 불러오는 중...</div>
-      <div class="now-sub" id="nowSub">시그니쳐 인트로(듀공북스~! 미니미니~!) + 시트콤 초토화 부녀 대담</div>
-
-      <audio id="audioEl" controls preload="metadata"></audio>
-
-      <div class="controls-row">
-        <div class="btn-group">
-          <button class="ctrl-btn" id="prevBtn">⏮ 이전</button>
-          <button class="ctrl-btn" id="rew15Btn">-15초</button>
-          <button class="ctrl-btn" id="rew5Btn">-5초</button>
-          <button class="ctrl-btn" id="fwd5Btn">+5초</button>
-          <button class="ctrl-btn" id="fwd15Btn">+15초</button>
-          <button class="ctrl-btn" id="nextBtn">다음 ⏭</button>
+        <div style="display:flex;align-items:center;gap:8px;min-width:0;">
+          <span class="now-code" id="nowCode">로딩 중...</span>
+          <span class="player-mini-title" id="miniTitle">로딩 중...</span>
         </div>
-        <div class="btn-group" id="speedGroup">
-          <button class="ctrl-btn" data-speed="0.8">0.8x</button>
-          <button class="ctrl-btn active" data-speed="1">1.0x</button>
-          <button class="ctrl-btn" data-speed="1.25">1.25x</button>
-          <button class="ctrl-btn" data-speed="1.5">1.5x</button>
-          <button class="ctrl-btn" data-speed="1.75">1.75x</button>
-          <button class="ctrl-btn" data-speed="2">2.0x</button>
+        <div class="now-meta-right">
+          <button class="ctrl-btn mini-play-btn" id="miniPlayBtn">▶ 재생</button>
+          <label class="auto-label">
+            <input type="checkbox" id="autoNextCheck" checked />
+            연속 재생
+          </label>
+          <button class="ctrl-btn" id="collapsePlayerBtn" style="padding:5px 10px;font-size:12px;">▲ 플레이어 접기</button>
         </div>
       </div>
-      <div class="hint-bar">단축키: ← / → (±5초 이동) · Space (재생/일시정지)</div>
-      <div id="karaokeMount"></div>
+      <div class="player-body" id="playerBody">
+        <div class="now-title" id="nowTitle">코믹 300 에피소드를 불러오는 중...</div>
+        <div class="now-sub" id="nowSub">시그니쳐 인트로(듀공북스~! 미니미니~!) + 시트콤 초토화 부녀 대담</div>
+
+        <audio id="audioEl" controls preload="metadata"></audio>
+
+        <div class="controls-row">
+          <div class="btn-group">
+            <button class="ctrl-btn" id="prevBtn">⏮ 이전</button>
+            <button class="ctrl-btn" id="rew15Btn">-15초</button>
+            <button class="ctrl-btn" id="rew5Btn">-5초</button>
+            <button class="ctrl-btn" id="fwd5Btn">+5초</button>
+            <button class="ctrl-btn" id="fwd15Btn">+15초</button>
+            <button class="ctrl-btn" id="nextBtn">다음 ⏭</button>
+          </div>
+          <div class="btn-group" id="speedGroup">
+            <button class="ctrl-btn" data-speed="0.8">0.8x</button>
+            <button class="ctrl-btn active" data-speed="1">1.0x</button>
+            <button class="ctrl-btn" data-speed="1.25">1.25x</button>
+            <button class="ctrl-btn" data-speed="1.5">1.5x</button>
+            <button class="ctrl-btn" data-speed="1.75">1.75x</button>
+            <button class="ctrl-btn" data-speed="2">2.0x</button>
+          </div>
+        </div>
+        <div class="hint-bar">단축키: ← / → (±5초 이동) · Space (재생/일시정지)</div>
+        <div id="karaokeMount"></div>
+      </div>
     </section>
 
     <div class="list-toolbar">
@@ -422,6 +471,7 @@
       const ep = readyEpisodes[readyIdx];
       nowCode.textContent = `${ep.code} · ${ep.sourceLabel}`;
       nowTitle.textContent = ep.title;
+      document.getElementById('miniTitle').textContent = `${ep.code} · ${ep.title}`;
       nowSub.textContent = ep.c300.title || `듀공북스님 × 미니미니 | ${ep.title} (코믹 300 · 시트콤 초토화)`;
       audioEl.src = './' + ep.c300.src;
       audioEl.playbackRate = currentSpeed;
@@ -491,6 +541,24 @@
       audioEl.playbackRate = currentSpeed;
       document.querySelectorAll('#speedGroup .ctrl-btn').forEach(b => b.classList.toggle('active', b === btn));
     });
+
+    const playerCard = document.getElementById('playerCard');
+    const collapseBtn = document.getElementById('collapsePlayerBtn');
+    const miniPlayBtn = document.getElementById('miniPlayBtn');
+
+    collapseBtn.addEventListener('click', () => {
+      const isCollapsed = playerCard.classList.toggle('collapsed');
+      collapseBtn.textContent = isCollapsed ? '▼ 플레이어 펼치기' : '▲ 플레이어 접기';
+    });
+    miniPlayBtn.addEventListener('click', () => {
+      if (audioEl.paused) audioEl.play().catch(() => {});
+      else audioEl.pause();
+    });
+    const syncMiniPlay = () => {
+      miniPlayBtn.textContent = audioEl.paused ? '▶ 재생' : '⏸ 일시정지';
+    };
+    audioEl.addEventListener('play', syncMiniPlay);
+    audioEl.addEventListener('pause', syncMiniPlay);
 
     audioEl.addEventListener('ended', () => {
       if (autoNextCheck.checked && currentReadyIdx + 1 < readyEpisodes.length) {
