@@ -4,15 +4,296 @@
   "textbookRef": "2027 EBS 수능특강 독서 p.9~11",
   "editions": [
     {
+      "id": "portrait_all",
+      "name": "🔥 세로형 장편 전체 합본 (24쪽)",
+      "format": "Portrait Long (1512×2688)",
+      "pages": [
+        {
+          "num": 1,
+          "image": "media/nlm_comic/p009_sq3r/part1_p01.webp",
+          "title": "Part 1 · 1쪽 — 거실 시트콤 오프닝"
+        },
+        {
+          "num": 2,
+          "image": "media/nlm_comic/p009_sq3r/part1_p02.webp",
+          "title": "Part 1 · 2쪽 — 수능특강 책 내동댕이!"
+        },
+        {
+          "num": 3,
+          "image": "media/nlm_comic/p009_sq3r/part1_p03.webp",
+          "title": "Part 1 · 3쪽 — 남은 건 '배고프다' 하나뿐"
+        },
+        {
+          "num": 4,
+          "image": "media/nlm_comic/p009_sq3r/part1_p04.webp",
+          "title": "Part 1 · 4쪽 — 뇌 파업 & 글자 증발 하소연"
+        },
+        {
+          "num": 5,
+          "image": "media/nlm_comic/p009_sq3r/part1_p05.webp",
+          "title": "Part 1 · 5쪽 — 뇌의 방어 기제와 에너지 절약"
+        },
+        {
+          "num": 6,
+          "image": "media/nlm_comic/p009_sq3r/part1_p06.webp",
+          "title": "Part 1 · 6쪽 — 방지 → 방어 지짐이 & 과속방지턱?!"
+        },
+        {
+          "num": 7,
+          "image": "media/nlm_comic/p009_sq3r/part1_p07.webp",
+          "title": "Part 1 · 7쪽 — 방지(防止) 한자 뜻 & 빵 터진 친구"
+        },
+        {
+          "num": 8,
+          "image": "media/nlm_comic/p009_sq3r/part1_p08.webp",
+          "title": "Part 1 · 8쪽 — SQ3R? 로봇청소기 & 수학 공식?!"
+        },
+        {
+          "num": 9,
+          "image": "media/nlm_comic/p009_sq3r/part1_p09.webp",
+          "title": "Part 1 · 9쪽 — 1단계 S: 훑어보기 밑그림 그리기"
+        },
+        {
+          "num": 10,
+          "image": "media/nlm_comic/p009_sq3r/part1_p10.webp",
+          "title": "Part 1 · 10쪽 — 제목·소제목·도표로 개관하기"
+        },
+        {
+          "num": 11,
+          "image": "media/nlm_comic/p009_sq3r/part1_p11.webp",
+          "title": "Part 1 · 11쪽 — 개관 → 강아지 뽀삐 관상 & 영화관 개관식?!"
+        },
+        {
+          "num": 12,
+          "image": "media/nlm_comic/p009_sq3r/part1_p12.webp",
+          "title": "Part 1 · 12쪽 — 핵심 단서로 밑그림 완성!"
+        },
+        {
+          "num": 13,
+          "image": "media/nlm_comic/p009_sq3r/part2_p01.webp",
+          "title": "Part 2 · 1쪽 — 1단계 개관: 지식의 뼈대 세우기"
+        },
+        {
+          "num": 14,
+          "image": "media/nlm_comic/p009_sq3r/part2_p02.webp",
+          "title": "Part 2 · 2쪽 — 2단계 Q: 질문하기와 호기심"
+        },
+        {
+          "num": 15,
+          "image": "media/nlm_comic/p009_sq3r/part2_p03.webp",
+          "title": "Part 2 · 3쪽 — 토대 → 토마토 대파볶음?!"
+        },
+        {
+          "num": 16,
+          "image": "media/nlm_comic/p009_sq3r/part2_p04.webp",
+          "title": "Part 2 · 4쪽 — 토대(土臺) 한자 뜻 & 야식 뱃살 토대"
+        },
+        {
+          "num": 17,
+          "image": "media/nlm_comic/p009_sq3r/part2_p05.webp",
+          "title": "Part 2 · 5쪽 — 본격 3R 단계 돌입!"
+        },
+        {
+          "num": 18,
+          "image": "media/nlm_comic/p009_sq3r/part2_p06.webp",
+          "title": "Part 2 · 6쪽 — 첫 번째 R(읽기): 개념어와 본문 정보"
+        },
+        {
+          "num": 19,
+          "image": "media/nlm_comic/p009_sq3r/part2_p07.webp",
+          "title": "Part 2 · 7쪽 — 개념어 → '개념 없다' 오해 대폭소!"
+        },
+        {
+          "num": 20,
+          "image": "media/nlm_comic/p009_sq3r/part2_p08.webp",
+          "title": "Part 2 · 8쪽 — 개념어 한자 뜻 & 두 번째 R 예고"
+        },
+        {
+          "num": 21,
+          "image": "media/nlm_comic/p009_sq3r/part2_p09.webp",
+          "title": "Part 2 · 9쪽 — 치명적인 두 번째 R: 확인하기(Recite)"
+        },
+        {
+          "num": 22,
+          "image": "media/nlm_comic/p009_sq3r/part2_p10.webp",
+          "title": "Part 2 · 10쪽 — 방금 읽은 글을 다 잊어버린 이유"
+        },
+        {
+          "num": 23,
+          "image": "media/nlm_comic/p009_sq3r/part2_p11.webp",
+          "title": "Part 2 · 11쪽 — '한옥의 가치' 지문 팩폭 직격탄!"
+        },
+        {
+          "num": 24,
+          "image": "media/nlm_comic/p009_sq3r/part2_p12.webp",
+          "title": "Part 2 · 12쪽 — Q·R1·R2 기억 고정 공식 정리!"
+        }
+      ]
+    },
+    {
+      "id": "portrait_part1",
+      "name": "📱 세로형 장편 Part 1 (오프닝·방어기제·훑어보기) · 12쪽",
+      "format": "Portrait Long (1512×2688)",
+      "pages": [
+        {
+          "num": 1,
+          "image": "media/nlm_comic/p009_sq3r/part1_p01.webp",
+          "title": "Part 1 · 1쪽 — 거실 시트콤 오프닝"
+        },
+        {
+          "num": 2,
+          "image": "media/nlm_comic/p009_sq3r/part1_p02.webp",
+          "title": "Part 1 · 2쪽 — 수능특강 책 내동댕이!"
+        },
+        {
+          "num": 3,
+          "image": "media/nlm_comic/p009_sq3r/part1_p03.webp",
+          "title": "Part 1 · 3쪽 — 남은 건 '배고프다' 하나뿐"
+        },
+        {
+          "num": 4,
+          "image": "media/nlm_comic/p009_sq3r/part1_p04.webp",
+          "title": "Part 1 · 4쪽 — 뇌 파업 & 글자 증발 하소연"
+        },
+        {
+          "num": 5,
+          "image": "media/nlm_comic/p009_sq3r/part1_p05.webp",
+          "title": "Part 1 · 5쪽 — 뇌의 방어 기제와 에너지 절약"
+        },
+        {
+          "num": 6,
+          "image": "media/nlm_comic/p009_sq3r/part1_p06.webp",
+          "title": "Part 1 · 6쪽 — 방지 → 방어 지짐이 & 과속방지턱?!"
+        },
+        {
+          "num": 7,
+          "image": "media/nlm_comic/p009_sq3r/part1_p07.webp",
+          "title": "Part 1 · 7쪽 — 방지(防止) 한자 뜻 & 빵 터진 친구"
+        },
+        {
+          "num": 8,
+          "image": "media/nlm_comic/p009_sq3r/part1_p08.webp",
+          "title": "Part 1 · 8쪽 — SQ3R? 로봇청소기 & 수학 공식?!"
+        },
+        {
+          "num": 9,
+          "image": "media/nlm_comic/p009_sq3r/part1_p09.webp",
+          "title": "Part 1 · 9쪽 — 1단계 S: 훑어보기 밑그림 그리기"
+        },
+        {
+          "num": 10,
+          "image": "media/nlm_comic/p009_sq3r/part1_p10.webp",
+          "title": "Part 1 · 10쪽 — 제목·소제목·도표로 개관하기"
+        },
+        {
+          "num": 11,
+          "image": "media/nlm_comic/p009_sq3r/part1_p11.webp",
+          "title": "Part 1 · 11쪽 — 개관 → 강아지 뽀삐 관상 & 영화관 개관식?!"
+        },
+        {
+          "num": 12,
+          "image": "media/nlm_comic/p009_sq3r/part1_p12.webp",
+          "title": "Part 1 · 12쪽 — 핵심 단서로 밑그림 완성!"
+        }
+      ]
+    },
+    {
+      "id": "portrait_part2",
+      "name": "📱 세로형 장편 Part 2 (질문·토대·읽기·확인 팩폭) · 12쪽",
+      "format": "Portrait Long (1512×2688)",
+      "pages": [
+        {
+          "num": 1,
+          "image": "media/nlm_comic/p009_sq3r/part2_p01.webp",
+          "title": "Part 2 · 1쪽 — 1단계 개관: 지식의 뼈대 세우기"
+        },
+        {
+          "num": 2,
+          "image": "media/nlm_comic/p009_sq3r/part2_p02.webp",
+          "title": "Part 2 · 2쪽 — 2단계 Q: 질문하기와 호기심"
+        },
+        {
+          "num": 3,
+          "image": "media/nlm_comic/p009_sq3r/part2_p03.webp",
+          "title": "Part 2 · 3쪽 — 토대 → 토마토 대파볶음?!"
+        },
+        {
+          "num": 4,
+          "image": "media/nlm_comic/p009_sq3r/part2_p04.webp",
+          "title": "Part 2 · 4쪽 — 토대(土臺) 한자 뜻 & 야식 뱃살 토대"
+        },
+        {
+          "num": 5,
+          "image": "media/nlm_comic/p009_sq3r/part2_p05.webp",
+          "title": "Part 2 · 5쪽 — 본격 3R 단계 돌입!"
+        },
+        {
+          "num": 6,
+          "image": "media/nlm_comic/p009_sq3r/part2_p06.webp",
+          "title": "Part 2 · 6쪽 — 첫 번째 R(읽기): 개념어와 본문 정보"
+        },
+        {
+          "num": 7,
+          "image": "media/nlm_comic/p009_sq3r/part2_p07.webp",
+          "title": "Part 2 · 7쪽 — 개념어 → '개념 없다' 오해 대폭소!"
+        },
+        {
+          "num": 8,
+          "image": "media/nlm_comic/p009_sq3r/part2_p08.webp",
+          "title": "Part 2 · 8쪽 — 개념어 한자 뜻 & 두 번째 R 예고"
+        },
+        {
+          "num": 9,
+          "image": "media/nlm_comic/p009_sq3r/part2_p09.webp",
+          "title": "Part 2 · 9쪽 — 치명적인 두 번째 R: 확인하기(Recite)"
+        },
+        {
+          "num": 10,
+          "image": "media/nlm_comic/p009_sq3r/part2_p10.webp",
+          "title": "Part 2 · 10쪽 — 방금 읽은 글을 다 잊어버린 이유"
+        },
+        {
+          "num": 11,
+          "image": "media/nlm_comic/p009_sq3r/part2_p11.webp",
+          "title": "Part 2 · 11쪽 — '한옥의 가치' 지문 팩폭 직격탄!"
+        },
+        {
+          "num": 12,
+          "image": "media/nlm_comic/p009_sq3r/part2_p12.webp",
+          "title": "Part 2 · 12쪽 — Q·R1·R2 기억 고정 공식 정리!"
+        }
+      ]
+    },
+    {
       "id": "landscape_5p",
       "name": "가로형 5쪽 완성본 (기억 증발 막는 똑똑한 독서 치트키)",
       "format": "Landscape (2688×1512)",
       "pages": [
-        { "num": 1, "image": "media/webtoon/p009_sq3r/nlm_p1.webp", "title": "1쪽 · 글이 머릿속에서 증발하는 이유 & 1단계 S(훑어보기)" },
-        { "num": 2, "image": "media/webtoon/p009_sq3r/nlm_p2.webp", "title": "2쪽 · 2단계 Q(질문하기) & 3단계 R1(읽기) + 土臺 한자 어원" },
-        { "num": 3, "image": "media/webtoon/p009_sq3r/nlm_p3.webp", "title": "3쪽 · 4단계 R2(확인하기) 팩폭 & 5단계 R3(재검토하기)" },
-        { "num": 4, "image": "media/webtoon/p009_sq3r/nlm_p4.webp", "title": "4쪽 · 업그레이드 CSQ3R(시각 바꾸기) & 단계 간 유연성" },
-        { "num": 5, "image": "media/webtoon/p009_sq3r/nlm_p5.webp", "title": "5쪽 · CSQ3R 치킨 메뉴판 정복 & 3인 치킨 파티 엔딩!" }
+        {
+          "num": 1,
+          "image": "media/webtoon/p009_sq3r/nlm_p1.webp",
+          "title": "1쪽 · 글이 머릿속에서 증발하는 이유 & 1단계 S(훑어보기)"
+        },
+        {
+          "num": 2,
+          "image": "media/webtoon/p009_sq3r/nlm_p2.webp",
+          "title": "2쪽 · 2단계 Q(질문하기) & 3단계 R1(읽기) + 土臺 한자 어원"
+        },
+        {
+          "num": 3,
+          "image": "media/webtoon/p009_sq3r/nlm_p3.webp",
+          "title": "3쪽 · 4단계 R2(확인하기) 팩폭 & 5단계 R3(재검토하기)"
+        },
+        {
+          "num": 4,
+          "image": "media/webtoon/p009_sq3r/nlm_p4.webp",
+          "title": "4쪽 · 업그레이드 CSQ3R(시각 바꾸기) & 단계 간 유연성"
+        },
+        {
+          "num": 5,
+          "image": "media/webtoon/p009_sq3r/nlm_p5.webp",
+          "title": "5쪽 · CSQ3R 치킨 메뉴판 정복 & 3인 치킨 파티 엔딩!"
+        }
       ]
     }
   ]
