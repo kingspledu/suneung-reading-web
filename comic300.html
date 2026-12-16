@@ -305,6 +305,7 @@
         </div>
       </div>
       <div class="hint-bar">단축키: ← / → (±5초 이동) · Space (재생/일시정지)</div>
+      <div id="karaokeMount"></div>
     </section>
 
     <div class="list-toolbar">
@@ -318,8 +319,11 @@
     <main id="episodeContainer"></main>
   </div>
 
-  <script>
+  <script type="module">
+    import { createKaraokeController } from './js/modules/karaoke.js';
+
     const audioEl = document.getElementById('audioEl');
+    const karaoke = createKaraokeController(document.getElementById('karaokeMount'), audioEl, { theme: 'dark' });
     const nowCode = document.getElementById('nowCode');
     const nowTitle = document.getElementById('nowTitle');
     const nowSub = document.getElementById('nowSub');
@@ -421,6 +425,7 @@
       nowSub.textContent = ep.c300.title || `듀공북스님 × 미니미니 | ${ep.title} (코믹 300 · 시트콤 초토화)`;
       audioEl.src = './' + ep.c300.src;
       audioEl.playbackRate = currentSpeed;
+      karaoke.load(ep.id, 'c300');
       if (autoPlay) {
         audioEl.play().catch(() => {});
       }

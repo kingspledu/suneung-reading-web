@@ -1,3 +1,5 @@
+import { createKaraokeController } from './karaoke.js';
+
 function escapeHtml(str) {
   return String(str)
     .replaceAll('&', '&amp;')
@@ -119,10 +121,11 @@ export function openPodcastModal(passage, allPassagesMeta, mountEl, onClose, onS
     c300: (m.audioVersions && m.audioVersions.c300) || null,
   };
 
-  let activeVer = versions.c100 ? 'c100' : versions.c200 ? 'c200' : versions.c300 ? 'c300' : 'c100';
+  let activeVer = versions.c300 ? 'c300' : versions.c100 ? 'c100' : versions.c200 ? 'c200' : 'c300';
   let localOverrideSrc = '';
   let speed = 1.0;
   let autoContinue = true;
+  let karaokeCtrl = null;
 
   function onKeySkip(e) {
     const audioEl = document.getElementById('podAudioEl');
@@ -139,6 +142,7 @@ export function openPodcastModal(passage, allPassagesMeta, mountEl, onClose, onS
 
   function closeClean() {
     window.removeEventListener('keydown', onKeySkip);
+    if (karaokeCtrl) { karaokeCtrl.destroy(); karaokeCtrl = null; }
     onClose();
   }
 
@@ -190,7 +194,8 @@ export function openPodcastModal(passage, allPassagesMeta, mountEl, onClose, onS
                        .map((sp) => `<button class="sm-btn ${speed === sp ? 'primary' : ''}" data-speed="${sp}">${sp}x</button>`)
                        .join('')}
                    </div>
-                   <div style="font-size:12px;color:#64748b;margin-top:8px;">키보드 단축키: ← (-5초) / → (+5초)</div>`
+                   <div style="font-size:12px;color:#64748b;margin-top:8px;">키보드 단축키: ← (-5초) / → (+5초)</div>
+                   <div id="podKaraokeMount"></div>`
                 : `<div class="media-placeholder" style="margin-top:16px;">
                     <p><strong>${escapeHtml(COMIC_VERSIONS.find((x) => x.key === activeVer)?.label || '')}</strong> 오디오가 아직 생성 중이거나 대기 중입니다.</p>
                     <label class="sm-btn primary" style="display:inline-block;margin-top:12px;cursor:pointer;">
@@ -237,8 +242,14 @@ export function openPodcastModal(passage, allPassagesMeta, mountEl, onClose, onS
       }
     });
 
+    if (karaokeCtrl) { karaokeCtrl.destroy(); karaokeCtrl = null; }
     const audioEl = document.getElementById('podAudioEl');
     if (audioEl) {
+      const kMount = document.getElementById('podKaraokeMount');
+      if (kMount && !localOverrideSrc) {
+        karaokeCtrl = createKaraokeController(kMount, audioEl, { theme: 'light' });
+        karaokeCtrl.load(passage.id, activeVer);
+      }
       audioEl.playbackRate = speed;
       audioEl.addEventListener('ended', () => {
         if (autoContinue && nextItem) {
