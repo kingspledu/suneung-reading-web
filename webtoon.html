@@ -483,6 +483,7 @@
     </div>
 
     <div class="controls-group">
+      <button class="nav-pill active" id="btnModeToggle" type="button" style="display:none;">📚 노트북LM 만화 (5쪽)</button>
       <label class="font-ctrl" title="본문 글자 크기 (14pt ~ 70pt)">
         <span>글자</span>
         <input type="range" id="fontSlider" min="14" max="70" step="1" value="18" />
@@ -594,6 +595,15 @@
 
       let webtoonData = null;
       let subData = null;
+      let viewMode = 'nlm'; // 'nlm' (5-page NotebookLM comic) | 'flow' (12-cut Flow)
+      const btnModeToggle = document.getElementById('btnModeToggle');
+      function getActivePanels() {
+        if (!webtoonData) return [];
+        if (viewMode === 'nlm' && Array.isArray(webtoonData.nlmComicPages) && webtoonData.nlmComicPages.length) {
+          return webtoonData.nlmComicPages;
+        }
+        return webtoonData.panels || [];
+      }
       let vocabMap = new Map();
       let vocabRegex = null;
       let currentPanelIdx = 0;
@@ -721,12 +731,12 @@
 
       // Show panel
       function showPanel(idx, resetZoom = true) {
-        if (!webtoonData || !webtoonData.panels.length) return;
-        const panels = webtoonData.panels;
+        const panels = getActivePanels();
+        if (!panels.length) return;
         currentPanelIdx = Math.max(0, Math.min(panels.length - 1, idx));
         const p = panels[currentPanelIdx];
         stageImg.src = p.image;
-        sceneBadge.textContent = `${p.index} / ${panels.length} 컷`;
+        sceneBadge.textContent = `${p.index} / ${panels.length} ${viewMode === 'nlm' ? '쪽' : '컷'}`;
         sceneTitle.textContent = p.title;
         sceneDesc.textContent = p.caption || '';
         if (resetZoom) setZoom(1);
@@ -784,8 +794,8 @@
       }
 
       function findPanelForTime(t) {
-        if (!webtoonData) return 0;
-        const ps = webtoonData.panels;
+        const ps = getActivePanels();
+        if (!ps.length) return 0;
         for (let i = ps.length - 1; i >= 0; i--) {
           if (t >= ps[i].startSec) return i;
         }
@@ -794,7 +804,7 @@
 
       function renderDialogue() {
         const segs = subData.segments || [];
-        const panels = webtoonData.panels || [];
+        const panels = getActivePanels();
         let lastPanelInserted = -1;
         const frag = document.createDocumentFragment();
 
@@ -943,6 +953,33 @@
         btnAutoSync.textContent = autoSync ? '🔄 컷 자동동기화 ON' : '🔄 컷 자동동기화 OFF';
       });
 
+      function renderThumbsAndSync() {
+        const panels = getActivePanels();
+        sceneStrip.innerHTML = '';
+        panels.forEach((p, i) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'thumb-btn' + (i === 0 ? ' active' : '');
+          btn.title = p.title;
+          btn.innerHTML = `<img src="${p.image}" alt="${escapeHtml(p.title)}" loading="lazy" /><span class="thumb-num">${p.index}</span>`;
+          btn.addEventListener('click', () => {
+            showPanel(i);
+            audio.currentTime = p.startSec;
+          });
+          sceneStrip.appendChild(btn);
+        });
+        showPanel(findPanelForTime(audio.currentTime || 0));
+        if (subData) renderDialogue();
+      }
+
+      btnModeToggle.addEventListener('click', () => {
+        viewMode = viewMode === 'nlm' ? 'flow' : 'nlm';
+        const nlmLen = (webtoonData.nlmComicPages || []).length;
+        const flowLen = (webtoonData.panels || []).length;
+        btnModeToggle.textContent = viewMode === 'nlm' ? `📚 노트북LM 만화 (${nlmLen}쪽)` : `🎬 Flow 웹툰 (${flowLen}컷)`;
+        renderThumbsAndSync();
+      });
+
       // Boot
       async function init() {
         const [wtResp, passResp] = await Promise.all([
@@ -954,6 +991,15 @@
         document.getElementById('epRef').textContent = `${webtoonData.textbookRef} · 가로모드 웹툰 리더`;
         audio.src = webtoonData.audioPath;
         audio.load();
+
+        // Enable mode toggle if NotebookLM comic pages exist
+        if (Array.isArray(webtoonData.nlmComicPages) && webtoonData.nlmComicPages.length) {
+          viewMode = 'nlm';
+          btnModeToggle.style.display = 'inline-flex';
+          btnModeToggle.textContent = `📚 노트북LM 만화 (${webtoonData.nlmComicPages.length}쪽)`;
+        } else {
+          viewMode = 'flow';
+        }
 
         // Collect vocab from passage + extraVocab
         if (passResp && passResp.ok) {
@@ -975,20 +1021,7 @@
         }
 
         // Render thumbnails
-        sceneStrip.innerHTML = '';
-        webtoonData.panels.forEach((p, i) => {
-          const btn = document.createElement('button');
-          btn.type = 'button';
-          btn.className = 'thumb-btn' + (i === 0 ? ' active' : '');
-          btn.title = p.title;
-          btn.innerHTML = `<img src="${p.image}" alt="${escapeHtml(p.title)}" loading="lazy" /><span class="thumb-num">${p.index}</span>`;
-          btn.addEventListener('click', () => {
-            showPanel(i);
-            audio.currentTime = p.startSec;
-          });
-          sceneStrip.appendChild(btn);
-        });
-        showPanel(0);
+        renderThumbsAndSync();
 
         // Load subtitles
         const subResp = await fetch(webtoonData.subtitlePath);

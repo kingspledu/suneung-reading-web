@@ -4,7 +4,49 @@
   "textbookRef": "2027 EBS 수능특강 독서 p.9~11",
   "audioPath": "media/audio/p009_sq3r_c300.m4a",
   "subtitlePath": "data/subtitles/p009_sq3r_c300.json",
-  "artStyle": "화려한 한국 컬러 웹툰 스타일 (Nano Banana 3 · 0% 워터마크)",
+  "artStyle": "화려한 한국 컬러 웹툰 스타일 (Gemini Notebook 만화 + 3인 캐릭터 일관성 바이블)",
+  "nlmComicPages": [
+    {
+      "index": 1,
+      "image": "media/webtoon/p009_sq3r/nlm_p1.webp",
+      "startSec": 0.0,
+      "endSec": 185.0,
+      "title": "1쪽 · 글이 머릿속에서 증발하는 이유 & 1단계 S(훑어보기)",
+      "caption": "방어 기제 → 방어 지짐이?! SQ3R → 로봇청소기?! 3인 거실 시트콤 오프닝과 개관(뼈대 세우기)!"
+    },
+    {
+      "index": 2,
+      "image": "media/webtoon/p009_sq3r/nlm_p2.webp",
+      "startSec": 185.1,
+      "endSec": 310.0,
+      "title": "2쪽 · 2단계 Q(질문하기) & 3단계 R1(읽기) + 土臺 한자 어원",
+      "caption": "토대 → 토마토 대파볶음?! 한자 어원(土·臺)과 S→Q→R1 건축 도해로 완벽 이해!"
+    },
+    {
+      "index": 3,
+      "image": "media/webtoon/p009_sq3r/nlm_p3.webp",
+      "startSec": 310.1,
+      "endSec": 415.0,
+      "title": "3쪽 · 4단계 R2(확인하기) 팩폭 & 5단계 R3(재검토하기)",
+      "caption": "아빠의 팩트 폭격에 마상 입은 미니미니, 빵 터진 걸그룹 센터 친구, 그리고 배달 앱 리뷰 vs 논리적 비판!"
+    },
+    {
+      "index": 4,
+      "image": "media/webtoon/p009_sq3r/nlm_p4.webp",
+      "startSec": 415.1,
+      "endSec": 633.9,
+      "title": "4쪽 · 업그레이드 CSQ3R(시각 바꾸기) & 단계 간 유연성",
+      "caption": "저자 관점으로 '떡볶이 역사'를 발표하는 미니미니와 냉장고 반찬 비유로 배우는 독서의 유연성!"
+    },
+    {
+      "index": 5,
+      "image": "media/webtoon/p009_sq3r/nlm_p5.webp",
+      "startSec": 634.0,
+      "endSec": 718.0,
+      "title": "5쪽 · CSQ3R 치킨 메뉴판 정복 & 3인 치킨 파티 엔딩!",
+      "caption": "치킨 주문에 CSQ3R을 풀가동해 아빠 카드를 얻어낸 미니미니와 3인 훈훈한 치킨 엔딩!"
+    }
+  ],
   "panels": [
     {
       "index": 1,
