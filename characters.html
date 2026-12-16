@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>듀공북스님 × 미니미니 · 캐릭터 일관성 메타페이지 (화려한 한국 웹툰)</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #181c26;
+      --surface-2: #212636;
+      --border: #2c3347;
+      --text: #f3f5fa;
+      --muted: #9aa4bf;
+      --accent: #ff6b4a;
+      --blue: #60a5fa;
+      --ok: #34d399;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding-bottom: 60px;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 24px 18px; }
+    .header {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; flex-wrap: wrap; margin-bottom: 24px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .pill {
+      background: linear-gradient(135deg, #ff6b4a, #ff9f43);
+      color: #fff; font-weight: 800; font-size: 12.5px;
+      padding: 5px 11px; border-radius: 999px;
+    }
+    h1 { font-size: 22px; font-weight: 800; letter-spacing: -0.02em; }
+    .nav-links { display: flex; gap: 8px; flex-wrap: wrap; }
+    .nav-link {
+      color: var(--muted); text-decoration: none; font-size: 13px; font-weight: 600;
+      border: 1px solid var(--border); padding: 6px 12px; border-radius: 8px; transition: all .15s;
+    }
+    .nav-link:hover { color: var(--text); border-color: var(--accent); }
+
+    .section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px 22px;
+      margin-bottom: 20px;
+    }
+    .sec-title {
+      font-size: 17px; font-weight: 800; margin-bottom: 14px;
+      display: flex; align-items: center; gap: 8px;
+    }
+    .bible-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 16px;
+    }
+    .char-card {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+    }
+    .char-card.dad { border-top: 3px solid var(--blue); }
+    .char-card.dau { border-top: 3px solid var(--accent); }
+    .char-head {
+      display: flex; align-items: baseline; justify-content: space-between;
+      margin-bottom: 10px; gap: 8px;
+    }
+    .char-name { font-size: 18px; font-weight: 800; }
+    .char-height {
+      font-size: 12px; font-weight: 700; color: var(--ok);
+      background: rgba(52,211,153,0.14); padding: 3px 9px; border-radius: 999px;
+    }
+    .spec-list { list-style: none; display: flex; flex-direction: column; gap: 7px; font-size: 13.5px; }
+    .spec-list li strong { color: var(--muted); font-weight: 600; margin-right: 6px; }
+
+    .sheet-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px; margin-top: 12px;
+    }
+    .sheet-slot {
+      background: #111520;
+      border: 1px dashed var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      min-height: 180px;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      position: relative;
+    }
+    .sheet-slot img {
+      width: 100%; height: 100%; object-fit: cover; display: block;
+      cursor: zoom-in;
+    }
+    .sheet-placeholder {
+      padding: 24px 16px; text-align: center; font-size: 13px; color: var(--muted);
+    }
+    .sheet-cap {
+      font-size: 12px; font-weight: 700; color: var(--muted);
+      padding: 7px 10px; width: 100%; background: rgba(15,17,23,0.85);
+      border-top: 1px solid var(--border); text-align: center;
+    }
+    .meta-box {
+      background: #131722; border: 1px solid var(--border); border-radius: 12px;
+      padding: 13px 15px; font-size: 13px; color: #cbd5e1; margin-top: 10px;
+    }
+    .meta-box code {
+      color: #93c5fd; font-family: ui-monospace, Consolas, monospace; font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="header">
+      <div class="brand">
+        <span class="pill">🎨 캐릭터 일관성 바이블</span>
+        <h1>듀공북스님 × 미니미니 · 한국 웹툰 설정표</h1>
+      </div>
+      <nav class="nav-links">
+        <a class="nav-link" href="./comic300.html">🎧 코믹 300 팟캐스트</a>
+        <a class="nav-link" href="./index.html">📖 정독 Q&amp;A</a>
+      </nav>
+    </header>
+
+    <section class="section">
+      <div class="sec-title">📋 1. 캐릭터 · 키 · 배경 3중 바이블</div>
+      <div class="bible-grid" id="bibleGrid">불러오는 중...</div>
+      <div class="meta-box" id="settingBox"></div>
+    </section>
+
+    <section class="section">
+      <div class="sec-title">🧔 2. 듀공북스님 (아빠) 단독 4컷 턴어라운드 시트</div>
+      <div class="sheet-grid" id="dugongGrid"></div>
+    </section>
+
+    <section class="section">
+      <div class="sec-title">👧 3. 미니미니 (딸) 단독 4컷 턴어라운드 시트</div>
+      <div class="sheet-grid" id="miniminiGrid"></div>
+    </section>
+
+    <section class="section">
+      <div class="sec-title">📏 4. 키 비교(177cm vs 163cm) &amp; 거실 시트콤 투샷 라인업</div>
+      <div class="sheet-grid" id="lineupGrid"></div>
+    </section>
+  </div>
+
+  <script>
+    function renderSheetSlots(elId, prefix, captions) {
+      const el = document.getElementById(elId);
+      el.innerHTML = captions.map((cap, idx) => {
+        const src = `./media/webtoon/chars/${prefix}_${idx + 1}.png`;
+        return `
+          <div class="sheet-slot">
+            <img src="${src}" alt="${cap}"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+                 onclick="window.open('${src}','_blank')" />
+            <div class="sheet-placeholder" style="display:none;">
+              🖼️ ${cap}<br/><span style="font-size:11.5px;opacity:0.7;">FLOW Nano Banana 3 생성 대기 중</span>
+            </div>
+            <div class="sheet-cap">${cap}</div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    async function init() {
+      const res = await fetch('./data/character_bible.json');
+      const b = await res.json();
+
+      document.getElementById('bibleGrid').innerHTML = b.characters.map(c => `
+        <div class="char-card ${c.id === 'dugongbooks' ? 'dad' : 'dau'}">
+          <div class="char-head">
+            <span class="char-name">${c.id === 'dugongbooks' ? '🧔' : '👧'} ${c.name}</span>
+            <span class="char-height">${c.heightCm}cm</span>
+          </div>
+          <ul class="spec-list">
+            <li><strong>역할</strong>${c.role}</li>
+            <li><strong>체격</strong>${c.build}</li>
+            <li><strong>헤어</strong>${c.hair}</li>
+            <li><strong>인상</strong>${c.face}</li>
+            <li><strong>의상</strong>${c.outfit}</li>
+          </ul>
+        </div>
+      `).join('');
+
+      document.getElementById('settingBox').innerHTML = `
+        <div><strong>🎨 화풍 앵커:</strong> ${b.artStyle.name} — <code>${b.artStyle.promptAnchor}</code></div>
+        <div style="margin-top:6px;"><strong>📏 키 비교 바이블:</strong> ${b.heightComparison.summary}</div>
+        <div style="margin-top:6px;"><strong>🏠 배경 바이블:</strong> ${b.settingBible.primary}</div>
+        <div style="margin-top:6px;"><strong>🧩 2×2 워터마크 격리 규격:</strong> ${b.layoutSpec.model} · ${b.layoutSpec.aspectRatio} (좌측 86% 2×2 패널 + 우측 14% 순백 여백 → Pillow 89% 역스캔 절단 &amp; 4분할)</div>
+      `;
+
+      renderSheetSlots('dugongGrid', 'dugong', [
+        '① 정면 (검정 라운드티·청바지·갈색 로퍼)',
+        '② 반측면 (옆머리 3mm 투블럭 맨번 디테일)',
+        '③ 검정 후드티 버전 (지적 설명 포즈)',
+        '④ 어이없어하는 시트콤 리액션'
+      ]);
+      renderSheetSlots('miniminiGrid', 'minimini', [
+        '① 정면 초미녀 (긴 생머리·스타일리시 고1)',
+        '② 왈가닥 폭소·에너지 폭발 포즈',
+        '③ 배고픔·멍때림 푼수 리액션',
+        '④ 수능특강 책 쥐어뜯는 코믹 표정'
+      ]);
+      renderSheetSlots('lineupGrid', 'lineup', [
+        '① 177cm vs 163cm 전신 키·체격 비교',
+        '② 거실 소파 수능특강 대담 투샷',
+        '③ 미니미니 엉뚱 오답 × 듀공북스님 팩폭',
+        '④ 치킨 야식 투샷 엔딩 케미'
+      ]);
+    }
+    init();
+  </script>
+</body>
+</html>

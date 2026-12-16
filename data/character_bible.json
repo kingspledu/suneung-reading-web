@@ -1,0 +1,45 @@
+{
+  "project": "2027학년도 EBS 수능특강 독서 — 듀공북스님 × 미니미니 코믹 300 웹툰",
+  "artStyle": {
+    "name": "화려한 한국 컬러 웹툰 스타일",
+    "promptAnchor": "High-end Korean color webtoon illustration (premium Naver Webtoon / manhwa style), crisp clean ink lineart, luminous cel-shading with soft rim lighting, vibrant modern colors, handsome and gorgeous character designs, expressive sitcom facial acting. NO speech bubbles, NO text, NO captions, NO watermarks inside artwork.",
+    "negativeAnchor": "photorealistic, 3D render, western comic, speech bubbles, text, Korean letters, English letters, watermark inside panels"
+  },
+  "characters": [
+    {
+      "id": "dugongbooks",
+      "name": "듀공북스님 (아빠)",
+      "role": "40대 한국인 아빠 · 영어강사 / 프로그래머",
+      "heightCm": 177,
+      "build": "177cm, broad-shouldered sturdy masculine build (듬직하고 등치 있는 체격)",
+      "hair": "Korean two-block man bun hairstyle with crisp 3mm shaved/faded sides and back, longer dark-black top hair neatly tied back into a man bun (옆머리 3mm 투블럭 맨번)",
+      "face": "Early 40s handsome intellectual Korean dad, warm sharp eyes, gentle confident smile or exasperated sitcom reaction, clean-shaven jawline",
+      "outfit": "Clean fitted black crewneck t-shirt (or sleek black hoodie), classic medium-blue denim jeans, polished brown leather loafers (검정 라운드티/후드티 + 청바지 + 갈색 로퍼)",
+      "promptAnchor": "Early-40s handsome Korean dad 'Dugongbooks', 177cm tall broad-shouldered sturdy build, sharp two-block man bun hairstyle with 3mm closely shaved sides and dark hair tied in a neat back bun, wearing a crisp black crewneck t-shirt (or black hoodie), classic blue jeans, and brown leather loafers"
+    },
+    {
+      "id": "minimini",
+      "name": "미니미니 (딸)",
+      "role": "고1 딸 · 초미녀 왈가닥",
+      "heightCm": 163,
+      "build": "163cm, slim youthful Korean high school freshman girl (고1 여고생)",
+      "hair": "Long sleek glossy straight jet-black hair reaching mid-back with light airy side-swept bangs (윤기 나는 긴 생머리)",
+      "face": "Stunningly pretty idol-level Korean teen beauty with sparkling big eyes, lively mischievous energetic sitcom expressions (초미녀 + 왈가닥 코믹 표정)",
+      "outfit": "Stylish trendy Korean high-schooler casual fashion: cream-and-coral cropped knit cardigan layered over white fitted tee, pleated dark-navy mini skirt (or trendy wide-leg light-wash denim), stylish clean sneakers, cute hair clip (스타일리시한 고1 캐주얼 룩)",
+      "promptAnchor": "16-year-old Korean high school freshman girl 'Minimini', 163cm slim build, stunningly pretty face with big sparkling eyes and lively comedic tomboyish energy, long glossy straight black hair, wearing stylish trendy Korean teen fashion (cream-and-coral cropped knit cardigan over white tee, dark pleated skirt, clean trendy sneakers)"
+    }
+  ],
+  "heightComparison": {
+    "summary": "듀공북스님(177cm, 등치 있고 넓은 어깨) vs 미니미니(163cm, 슬림한 고1 여고생) — 약 14cm 키 차이와 확실한 체격 대비",
+    "promptAnchor": "Clear height and build contrast: Dugongbooks (177cm tall, broad-shouldered sturdy dad) stands noticeably taller (~14cm) and broader beside Minimini (163cm slim stylish high school girl)"
+  },
+  "settingBible": {
+    "primary": "따뜻하고 세련된 한국 아파트 거실 (패브릭 소파, 우드 거실 테이블, 2027 수능특강 독서 교재, 노트북, 커피 머그, 치킨/간식, 뒷면 책장)",
+    "promptAnchor": "Warm modern Korean apartment living room, cozy fabric sofa, wooden coffee table with open Korean textbook and snacks, warm afternoon sunlight through sheer curtains, bookshelves in background"
+  },
+  "layoutSpec": {
+    "aspectRatio": "16:9",
+    "model": "Nano Banana 3",
+    "watermarkIsolation": "CRITICAL LAYOUT RULE: Compose a 2x2 grid of 4 distinct webtoon panels strictly inside the LEFT 86% of the 16:9 canvas, separated by crisp thin pure white (#FFFFFF) gutters. Leave the ENTIRE RIGHT 14% strip of the canvas as completely EMPTY SOLID PURE WHITE (#FFFFFF) blank margin with zero artwork, zero border, zero shading."
+  }
+}
