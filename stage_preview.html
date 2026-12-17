@@ -956,10 +956,11 @@
         document.getElementById('openStageBtn').href = `youtube_stage.html?id=${encodeURIComponent(pid)}`;
 
         try {
-          webtoonData = await (await fetch(`data/webtoon/${pid}.json`)).json();
-          panels = webtoonData.panels || [];
+          const bust = `?v=${Date.now()}`;
+          webtoonData = await (await fetch(`data/webtoon/${pid}.json${bust}`, { cache: 'no-store' })).json();
+          panels = (webtoonData.panels || []).map(p => ({ ...p, image: p.image + '?v=3' }));
           document.getElementById('epLabel').textContent = webtoonData.title || webtoonData.textbookRef || pid;
-          subData = await (await fetch(webtoonData.subtitlePath)).json();
+          subData = await (await fetch(webtoonData.subtitlePath + bust, { cache: 'no-store' })).json();
           segs = subData.segments || [];
           applyLocalEdits();
 
