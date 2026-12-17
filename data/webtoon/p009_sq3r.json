@@ -1,10 +1,11 @@
 {
   "passageId": "p009_sq3r",
-  "title": "01-1 독서의 전략 (SQ3R과 CSQ3R)",
+  "title": "하버드 학습센터가 공개한 '뇌에 강제로 기억시키는' 5단계 독서법",
+  "subtitle": "01-1 독서의 전략 (SQ3R과 CSQ3R)",
   "textbookRef": "2027 EBS 수능특강 독서 p.9~11",
   "audioPath": "media/audio/p009_sq3r_c300.m4a",
   "subtitlePath": "data/subtitles/p009_sq3r_c300.json",
-  "artStyle": "하이브리드 97비트 (맞춤형 시네마틱 웹툰 73컷 + 노트북 LM 발표 슬라이드 24장)",
+  "artStyle": "Cinema v2 풀HD 112비트 (단독 1컷 고화질 시네마틱 88컷 + 추상·보케 발표 슬라이드 24장)",
   "nlmComicPages": [
     {
       "index": 1,
@@ -28,7 +29,7 @@
       "startSec": 310.1,
       "endSec": 415.0,
       "title": "3쪽 · 4단계 R2(확인하기) 팩폭 & 5단계 R3(재검토하기)",
-      "caption": "아빠의 팩트 폭격에 마상 입은 미니미니, 빵 터진 걸그룹 센터 친구, 그리고 배달 앱 리뷰 vs 논리적 비판!"
+      "caption": "아빠의 팩트 폭격에 마상 입은 미니미니, 빵 터진 친구, 그리고 배달 앱 리뷰 vs 논리적 비판!"
     },
     {
       "index": 4,
@@ -54,7 +55,7 @@
       "image": "media/webtoon/p009_sq3r/slides/SL01.webp",
       "startSec": 0.0,
       "endSec": 2.5,
-      "title": "1컷 · 📊 슬라이드 · 타이틀 · 2027 EBS 수능특강 독서 [01-①] SQ3R과 CSQ3R",
+      "title": "1컷 · 📊 슬라이드 · 표지 · 하버드 학습센터가 공개한 '뇌에 강제로 기억시키는' 5단계 독서법",
       "caption": "듀공북스~! / 미니미니~!"
     },
     {
@@ -62,914 +63,999 @@
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b002.webp",
       "startSec": 4.22,
-      "endSec": 10.9,
+      "endSec": 7.82,
       "title": "2컷 · 🎬 웹툰 · 논리 구조가 탄탄한 책 감탄",
-      "caption": "어, 이 책 참 논리 구조가 탄탄하게 잘 잡혀있네. / 문단 배열도 아주 깔끔하고."
+      "caption": "어, 이 책 참 논리 구조가 탄탄하게 잘 잡혀있네."
     },
     {
       "index": 3,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b003.webp",
-      "startSec": 11.62,
-      "endSec": 16.24,
-      "title": "3컷 · 🎬 웹툰 · 머리에 쥐가 날 것 같아!",
-      "caption": "아, 진짜 짜증나. / 아, 아빠. 나 머리에 쥐가 날 것 같아."
+      "startSec": 8.44,
+      "endSec": 10.9,
+      "title": "3컷 · 🎬 웹툰 · 문단 배열도 아주 깔끔하고",
+      "caption": "문단 배열도 아주 깔끔하고."
     },
     {
       "index": 4,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b004.webp",
-      "startSec": 17.22,
-      "endSec": 24.9,
-      "title": "4컷 · 🎬 웹툰 · 수능특강 국어 책 바닥에 내동댕이!",
-      "caption": "아이고, 깜짝이야. / 아니, 소파에서 잘 읽고 있던 수능특강 국어 책은 / 갑자기 왜 바닥에 내동댕이는 치는 …"
+      "startSec": 11.62,
+      "endSec": 13.06,
+      "title": "4컷 · 🎬 웹툰 · 아, 진짜 짜증나!",
+      "caption": "아, 진짜 짜증나."
     },
     {
       "index": 5,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b005.webp",
-      "startSec": 25.3,
-      "endSec": 34.3,
-      "title": "5컷 · 🎬 웹툰 · 엄청 길고 복잡한 비문학 글 하소연",
-      "caption": "아니, 내 말 좀 들어봐. / 내가 방금 막 엄청 길고 복잡한 비문학 글을 읽었거든? / 근데 진짜 신기한 게 …"
+      "startSec": 13.78,
+      "endSec": 16.24,
+      "title": "5컷 · 🎬 웹툰 · 나 머리에 쥐가 날 것 같아!",
+      "caption": "아, 아빠. 나 머리에 쥐가 날 것 같아."
     },
     {
       "index": 6,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b006.webp",
-      "startSec": 34.84,
-      "endSec": 40.2,
-      "title": "6컷 · 🎬 웹툰 · 머릿속에 남은 건 '배고프다' 하나!",
-      "caption": "다 읽고 고개를 딱 들었는데 / 머리 속에 남은 게 아, 배고프다. / 이거 하나밖에 없어."
+      "startSec": 17.22,
+      "endSec": 17.92,
+      "title": "6컷 · 🎬 웹툰 · 아이고, 깜짝이야!",
+      "caption": "아이고, 깜짝이야."
     },
     {
       "index": 7,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b007.webp",
-      "startSec": 40.72,
-      "endSec": 44.24,
-      "title": "7컷 · 🎬 웹툰 · 배고픈 건 네 일상이지~",
-      "caption": "뭐 배고픈 건 네 일상이니까 새삼스럽지도 않다만."
+      "startSec": 18.76,
+      "endSec": 24.9,
+      "title": "7컷 · 🎬 웹툰 · 수능특강 책 바닥에 내동댕이!",
+      "caption": "아니, 소파에서 잘 읽고 있던 수능특강 국어 책은 / 갑자기 왜 바닥에 내동댕이는 치는 거야, 미니미니야?"
     },
     {
       "index": 8,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b008.webp",
-      "startSec": 44.82,
-      "endSec": 49.2,
-      "title": "8컷 · 🎬 웹툰 · 내 뇌가 완전 지우개인가 봐",
-      "caption": "진짜 장난 아니야. / 내 뇌가 완전 지우개인가 봐."
+      "startSec": 25.3,
+      "endSec": 32.28,
+      "title": "8컷 · 🎬 웹툰 · 엄청 길고 복잡한 비문학 글 하소연",
+      "caption": "아니, 내 말 좀 들어봐. / 내가 방금 막 엄청 길고 복잡한 비문학 글을 읽었거든?"
     },
     {
       "index": 9,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b009.webp",
-      "startSec": 49.92,
-      "endSec": 58.45,
-      "title": "9컷 · 🎬 웹툰 · 뇌 파업 & 활자 허공 증발!",
-      "caption": "눈으로는 분명히 글자를 쫓아갔는데 / 뇌는 그냥 완전 파업 상태였다니까. / 활자가 막 허공으로 증발하는 기분이…"
+      "startSec": 33.0,
+      "endSec": 36.62,
+      "title": "9컷 · 🎬 웹툰 · 다 읽고 고개를 딱 들었는데...",
+      "caption": "근데 진짜 신기한 게 뭔지 알아? / 다 읽고 고개를 딱 들었는데"
     },
     {
       "index": 10,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b010.webp",
-      "startSec": 58.59,
-      "endSec": 68.13,
-      "title": "10컷 · 🎬 웹툰 · 호들갑은~ 원래 당연한 일이야",
-      "caption": "아휴, 호들갑은 너무 자책할 필요 없어. / 원래 복잡한 글을 읽을 때 / 중요한 내용을 놓치거나 방금 읽은 걸…"
+      "startSec": 36.62,
+      "endSec": 40.2,
+      "title": "10컷 · 🎬 웹툰 · 머릿속에 남은 건 '배고프다' 하나!",
+      "caption": "머리 속에 남은 게 아, 배고프다. / 이거 하나밖에 없어."
     },
     {
       "index": 11,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b011.webp",
-      "startSec": 68.45,
-      "endSec": 70.71,
-      "title": "11컷 · 🎬 웹툰 · 어 진짜? 나 안 멍청한 거야?",
-      "caption": "어, 진짜? 나 안 멍청한 거야?"
+      "startSec": 40.72,
+      "endSec": 44.24,
+      "title": "11컷 · 🎬 웹툰 · 배고픈 건 네 일상이지~",
+      "caption": "뭐 배고픈 건 네 일상이니까 새삼스럽지도 않다만."
     },
     {
       "index": 12,
-      "kind": "SLIDE",
-      "image": "media/webtoon/p009_sq3r/slides/SL02.webp",
-      "startSec": 71.09,
-      "endSec": 85.81,
-      "title": "12컷 · 📊 슬라이드 · 뇌의 방어 기제 & 전략적 독서의 필요성",
-      "caption": "그럼. 우리 뇌가 에너지를 절약하려고 / 무의식적으로 방어 기제를 작동시키는 거거든. / 그래서 이렇게 정보가 …"
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b012.webp",
+      "startSec": 44.82,
+      "endSec": 49.2,
+      "title": "12컷 · 🎬 웹툰 · 내 뇌가 완전 지우개인가 봐",
+      "caption": "진짜 장난 아니야. / 내 뇌가 완전 지우개인가 봐."
     },
     {
       "index": 13,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b013.webp",
-      "startSec": 86.19,
-      "endSec": 92.83,
-      "title": "13컷 · 🎬 웹툰 · 방지? 방어 지짐이 & 과속방지턱?!",
-      "caption": "어, 방지. / 아빠 지금 방어 지짐이 먹고 싶다는 거지. / 아니면 저기 우리 집 앞 도로에 있는 과속방지턱 …"
+      "startSec": 49.92,
+      "endSec": 55.04,
+      "title": "13컷 · 🎬 웹툰 · 눈은 글자를 쫓았는데 뇌는 파업!",
+      "caption": "눈으로는 분명히 글자를 쫓아갔는데 / 뇌는 그냥 완전 파업 상태였다니까."
     },
     {
       "index": 14,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b014.webp",
-      "startSec": 94.86,
-      "endSec": 97.74,
-      "title": "14컷 · 🎬 웹툰 · 기승전 먹는 거 아니면 엉뚱한 소리!",
-      "caption": "뭔 소리야. 기승전 먹는 거 아니면 엉뚱한 소리구나."
+      "startSec": 55.97,
+      "endSec": 58.45,
+      "title": "14컷 · 🎬 웹툰 · 활자가 허공으로 증발하는 기분!",
+      "caption": "활자가 막 허공으로 증발하는 기분이야."
     },
     {
       "index": 15,
-      "kind": "SLIDE",
-      "image": "media/webtoon/p009_sq3r/slides/SL03.webp",
-      "startSec": 99.03,
-      "endSec": 108.49,
-      "title": "15컷 · 📊 슬라이드 · 핵심 어휘 · 방지(防止) 한자 어원",
-      "caption": "여기서 방지는 그런 뜻이 아니야. / 막을 방 자에 그칠 지 자를 써서 / 어떤 일이나 현상이 일어나지 못하게 …"
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b015.webp",
+      "startSec": 58.59,
+      "endSec": 63.61,
+      "title": "15컷 · 🎬 웹툰 · 호들갑은~ 너무 자책할 필요 없어",
+      "caption": "아휴, 호들갑은 너무 자책할 필요 없어. / 원래 복잡한 글을 읽을 때"
     },
     {
       "index": 16,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b016.webp",
-      "startSec": 108.85,
-      "endSec": 116.57,
-      "title": "16컷 · 🎬 웹툰 · 정보가 날아가는 걸 막는다고?",
-      "caption": "아하, 정보가 날아가는 걸 막는다고? / 그렇지. 그래서 오늘 아빠가 / 아주 유용한 독서 전략 하나 알려줄게."
+      "startSec": 64.05,
+      "endSec": 68.13,
+      "title": "16컷 · 🎬 웹툰 · 방금 읽은 걸 기억 못 하는 건 당연해",
+      "caption": "중요한 내용을 놓치거나 방금 읽은 걸 기억 못 하는 건 / 아주 당연한 일이야."
     },
     {
       "index": 17,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b017.webp",
-      "startSec": 117.82,
-      "endSec": 127.58,
-      "title": "17컷 · 🎬 웹툰 · SQ3R? 신상 로봇청소기 & 수학 공식?!",
-      "caption": "SQ3R이라고 들어봤니? / SQ3R? / 뭐야, 그 새로 나온 로봇청소기 모델명이야? / 아니면 무슨 복잡한 …"
+      "startSec": 68.45,
+      "endSec": 70.71,
+      "title": "17컷 · 🎬 웹툰 · 어, 진짜? 나 안 멍청한 거야?",
+      "caption": "어, 진짜? 나 안 멍청한 거야?"
     },
     {
       "index": 18,
       "kind": "SLIDE",
-      "image": "media/webtoon/p009_sq3r/slides/SL04.webp",
-      "startSec": 128.76,
-      "endSec": 139.76,
-      "title": "18컷 · 📊 슬라이드 · SQ3R 5단계 독서 전략 개요 & 1단계 S(훑어보기)",
-      "caption": "로봇청소기는 아니고 / 영단어 5개의 앞글자를 딴 독서의 밑그림 그리기 전략이지. / 첫 번째 단계는 바로 S,…"
+      "image": "media/webtoon/p009_sq3r/slides/SL02.webp",
+      "startSec": 71.09,
+      "endSec": 85.81,
+      "title": "18컷 · 📊 슬라이드 · 뇌가 기억을 지우는 이유 — 뇌의 방어 기제",
+      "caption": "그럼. 우리 뇌가 에너지를 절약하려고 / 무의식적으로 방어 기제를 작동시키는 거거든. / 그래서 이렇게 정보가 증발하는 걸 / 딱 방지하고 효율적으로 글을 읽기 위한 / 전략적 독서 방법이 필요한 거지."
     },
     {
       "index": 19,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b019.webp",
-      "startSec": 140.22,
-      "endSec": 143.22,
-      "title": "19컷 · 🎬 웹툰 · 훑어보기? 그냥 대충 쓱 보는 거야?",
-      "caption": "훑어보기? / 그냥 대충 쓱 본다는 거야?"
+      "startSec": 86.19,
+      "endSec": 89.41,
+      "title": "19컷 · 🎬 웹툰 · 어, 방지? 방어 지짐이 먹고 싶다는 거지?!",
+      "caption": "어, 방지. / 아빠 지금 방어 지짐이 먹고 싶다는 거지."
     },
     {
       "index": 20,
-      "kind": "SLIDE",
-      "image": "media/webtoon/p009_sq3r/slides/SL05.webp",
-      "startSec": 143.7,
-      "endSec": 156.48,
-      "title": "20컷 · 📊 슬라이드 · 1단계 S(훑어보기) 실천법 — 개관하기",
-      "caption": "맞아. 글을 처음부터 무작정 읽는 게 아니라 / 제목이나 소제목, 도표, 목차 같은 걸 보면서 / 글의 핵심 내…"
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b020.webp",
+      "startSec": 90.17,
+      "endSec": 92.83,
+      "title": "20컷 · 🎬 웹툰 · 아니면 집 앞 도로 과속방지턱?!",
+      "caption": "아니면 저기 우리 집 앞 도로에 있는 과속방지턱 말하는 거야?"
     },
     {
       "index": 21,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b021.webp",
-      "startSec": 157.18,
-      "endSec": 168.6,
-      "title": "21컷 · 🎬 웹툰 · 개관? 뽀삐 관상 & 영화관 개관식 팝콘?!",
-      "caption": "어... 개관, 개관. 아빠 설마 / 우리 집 멍멍이 뽀삐 관상 보러 가자는 거야? / 아니면 동네에 새로 생긴…"
+      "startSec": 94.86,
+      "endSec": 97.74,
+      "title": "21컷 · 🎬 웹툰 · 기승전 먹는 거 아니면 엉뚱한 소리!",
+      "caption": "뭔 소리야. 기승전 먹는 거 아니면 엉뚱한 소리구나."
     },
     {
       "index": 22,
-      "kind": "ACTING",
-      "image": "media/webtoon/p009_sq3r/acting/b022.webp",
-      "startSec": 168.6,
-      "endSec": 173.98,
-      "title": "22컷 · 🎬 웹툰 · 멍멍이 관상이 왜 나와 거기서?!",
-      "caption": "하... 진짜 상상력 하나는 대단하다. / 멍멍이 관상이 왜 나와 거기서?"
+      "kind": "SLIDE",
+      "image": "media/webtoon/p009_sq3r/slides/SL03.webp",
+      "startSec": 99.03,
+      "endSec": 108.49,
+      "title": "22컷 · 📊 슬라이드 · 핵심 어휘 · 방지(防止) 한자 어원",
+      "caption": "여기서 방지는 그런 뜻이 아니야. / 막을 방 자에 그칠 지 자를 써서 / 어떤 일이나 현상이 일어나지 못하게 / 꽉 막는다는 뜻이라고."
     },
     {
       "index": 23,
-      "kind": "SLIDE",
-      "image": "media/webtoon/p009_sq3r/slides/SL06.webp",
-      "startSec": 174.89,
-      "endSec": 185.52,
-      "title": "23컷 · 📊 슬라이드 · 핵심 어휘 · 개관(槪觀) & 건물 뼈대 비유",
-      "caption": "대강 개 자에 볼 관 자를 써서 / 전체를 대강 살펴본다는 뜻이야. / 건물 지을 때 뼈대부터 세우는 것처럼 /…"
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b023.webp",
+      "startSec": 108.85,
+      "endSec": 111.73,
+      "title": "23컷 · 🎬 웹툰 · 아하, 정보가 날아가는 걸 막는다고?",
+      "caption": "아하, 정보가 날아가는 걸 막는다고?"
     },
     {
       "index": 24,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b024.webp",
-      "startSec": 185.98,
-      "endSec": 191.26,
-      "title": "24컷 · 🎬 웹툰 · 오케이 이해했어! 두 번째는 뭔데?",
-      "caption": "아... 뼈대를 세운다? 대강 본다? / 오케이, 이해했어. / 그럼 두 번째는 뭔데?"
+      "startSec": 111.73,
+      "endSec": 119.14,
+      "title": "24컷 · 🎬 웹툰 · SQ3R이라고 들어봤니?",
+      "caption": "그렇지. 그래서 오늘 아빠가 / 아주 유용한 독서 전략 하나 알려줄게. / SQ3R이라고 들어봤니?"
     },
     {
       "index": 25,
-      "kind": "SLIDE",
-      "image": "media/webtoon/p009_sq3r/slides/SL07.webp",
-      "startSec": 191.84,
-      "endSec": 204.31,
-      "title": "25컷 · 📊 슬라이드 · 2단계 Q: 질문하기(Question)",
-      "caption": "두 번째 단계에는 Q. / 질문하기 단계야. / 영어로 퀘스천. / 방금 훑어보면서 얻은 정보를 토대로 삼아서 …"
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b025.webp",
+      "startSec": 120.76,
+      "endSec": 124.78,
+      "title": "25컷 · 🎬 웹툰 · SQ3R? 신상 로봇청소기 모델명이야?!",
+      "caption": "SQ3R? / 뭐야, 그 새로 나온 로봇청소기 모델명이야?"
     },
     {
       "index": 26,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b026.webp",
-      "startSec": 204.67,
-      "endSec": 214.97,
-      "title": "26컷 · 🎬 웹툰 · 토대 → 토마토 대파볶음?! 밥 먼저 먹자!",
-      "caption": "잠깐만, 토대? / 아빠, 나 지금 토마토 대파볶음 듣자마자 침이 고였어. / 아빠, 나 진짜 배고프다니까 / …"
+      "startSec": 125.46,
+      "endSec": 127.58,
+      "title": "26컷 · 🎬 웹툰 · 아니면 복잡한 수학 공식 같기도 하고?",
+      "caption": "아니면 무슨 복잡한 수학 공식 같기도 하고?"
     },
     {
       "index": 27,
-      "kind": "ACTING",
-      "image": "media/webtoon/p009_sq3r/acting/b027.webp",
-      "startSec": 215.39,
-      "endSec": 218.85,
-      "title": "27컷 · 🎬 웹툰 · 토마토 대파볶음이 여기서 왜 튀어나와?!",
-      "caption": "이 녀석아... / 토마토 대파볶음이 여기서 왜 튀어나와?"
+      "kind": "SLIDE",
+      "image": "media/webtoon/p009_sq3r/slides/SL04.webp",
+      "startSec": 128.76,
+      "endSec": 139.76,
+      "title": "27컷 · 📊 슬라이드 · 전설의 5단계 독서 공식 · SQ3R 개요 & 1단계 S",
+      "caption": "로봇청소기는 아니고 / 영단어 5개의 앞글자를 딴 독서의 밑그림 그리기 전략이지. / 첫 번째 단계는 바로 S, 훑어보기야. / 영어로 서베이라고 하지."
     },
     {
       "index": 28,
-      "kind": "SLIDE",
-      "image": "media/webtoon/p009_sq3r/slides/SL08.webp",
-      "startSec": 219.71,
-      "endSec": 224.87,
-      "title": "28컷 · 📊 슬라이드 · 핵심 어휘 · 토대(土臺) 한자 어원",
-      "caption": "흙 토 자에 받침 대 자를 쓰는 거야. / 사물의 밑바탕이나 기초를 뜻하는 말이라고."
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b028.webp",
+      "startSec": 140.22,
+      "endSec": 143.22,
+      "title": "28컷 · 🎬 웹툰 · 훑어보기? 그냥 대충 쓱 보는 거야?",
+      "caption": "훑어보기? / 그냥 대충 쓱 본다는 거야?"
     },
     {
       "index": 29,
-      "kind": "ACTING",
-      "image": "media/webtoon/p009_sq3r/acting/b029.webp",
-      "startSec": 225.67,
-      "endSec": 236.65,
-      "title": "29컷 · 🎬 웹툰 · 내 뱃살의 튼튼한 토대는 야식이지!",
-      "caption": "아하, 흙 토에 받침 대. / 그러니까 내 뱃살의 튼튼한 토대는 / 매일 밤 꼬박꼬박 챙겨 먹는 야식이라는 거지…"
+      "kind": "SLIDE",
+      "image": "media/webtoon/p009_sq3r/slides/SL05.webp",
+      "startSec": 143.7,
+      "endSec": 156.48,
+      "title": "29컷 · 📊 슬라이드 · 1단계 S(훑어보기) 실전 체크리스트 — 개관하기",
+      "caption": "맞아. 글을 처음부터 무작정 읽는 게 아니라 / 제목이나 소제목, 도표, 목차 같은 걸 보면서 / 글의 핵심 내용을 미리 예측하는 거지. / 이걸 유식한 말로 글 전체를 개관한다고 해."
     },
     {
       "index": 30,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b030.webp",
-      "startSec": 236.99,
-      "endSec": 239.41,
-      "title": "30컷 · 🎬 웹툰 · 아주 기가 막힌 셀프 디스네",
-      "caption": "그래, 아주 기가 막힌 셀프 디스네."
+      "startSec": 157.18,
+      "endSec": 162.94,
+      "title": "30컷 · 🎬 웹툰 · 개관? 우리 집 멍멍이 뽀삐 관상?!",
+      "caption": "어... 개관, 개관. 아빠 설마 / 우리 집 멍멍이 뽀삐 관상 보러 가자는 거야?"
     },
     {
       "index": 31,
-      "kind": "SLIDE",
-      "image": "media/webtoon/p009_sq3r/slides/SL09.webp",
-      "startSec": 240.19,
-      "endSec": 247.07,
-      "title": "31컷 · 📊 슬라이드 · 탄탄한 질문 토대 → 본격 3R의 세계!",
-      "caption": "아무튼 그렇게 질문을 던져서 탄탄한 토대를 세우고 나면 / 비로소 본격적인 3R의 세계로 들어가는 거야."
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b031.webp",
+      "startSec": 163.06,
+      "endSec": 168.6,
+      "title": "31컷 · 🎬 웹툰 · 아니면 새 영화관 개관식 가서 팝콘?!",
+      "caption": "아니면 동네에 새로 생긴 영화관 개관식 하니까 / 거기 가서 팝콘 먹자는 건가?"
     },
     {
       "index": 32,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b032.webp",
-      "startSec": 247.65,
-      "endSec": 250.65,
-      "title": "32컷 · 🎬 웹툰 · 3R? R이 세 개나 있어?!",
-      "caption": "3R? R이 세 개나 있어? / 그렇지."
+      "startSec": 168.6,
+      "endSec": 173.98,
+      "title": "32컷 · 🎬 웹툰 · 멍멍이 관상이 왜 나와 거기서?!",
+      "caption": "하... 진짜 상상력 하나는 대단하다. / 멍멍이 관상이 왜 나와 거기서?"
     },
     {
       "index": 33,
       "kind": "SLIDE",
-      "image": "media/webtoon/p009_sq3r/slides/SL10.webp",
-      "startSec": 250.65,
-      "endSec": 266.01,
-      "title": "33컷 · 📊 슬라이드 · 3단계 R1: 읽기(Read) — 문장·단락 중심 파악",
-      "caption": "첫 번째 R은 읽기, 즉, 리드야. / 앞에서 네가 스스로 던진 질문에 답을 찾으면서 / 문장과 단락 중심으로 …"
+      "image": "media/webtoon/p009_sq3r/slides/SL06.webp",
+      "startSec": 174.89,
+      "endSec": 185.52,
+      "title": "33컷 · 📊 슬라이드 · 핵심 어휘 · 개관(槪觀) = 지식의 철골 뼈대 세우기",
+      "caption": "대강 개 자에 볼 관 자를 써서 / 전체를 대강 살펴본다는 뜻이야. / 건물 지을 때 뼈대부터 세우는 것처럼 / 지식의 뼈대를 만드는 아주 중요한 작업이지."
     },
     {
       "index": 34,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b034.webp",
-      "startSec": 266.57,
-      "endSec": 276.79,
-      "title": "34컷 · 🎬 웹툰 · 개념어? 나 개념 완전 많거든?!",
-      "caption": "개념어? / 아, 나 그거 진짜 잘 알아. / 내 친구들이 맨날 나보고 / 야, 너 진짜 개념 없다 이럴 때 쓰…"
+      "startSec": 185.98,
+      "endSec": 191.26,
+      "title": "34컷 · 🎬 웹툰 · 오케이 이해했어! 그럼 두 번째는 뭔데?",
+      "caption": "아... 뼈대를 세운다? 대강 본다? / 오케이, 이해했어. / 그럼 두 번째는 뭔데?"
     },
     {
       "index": 35,
-      "kind": "ACTING",
-      "image": "media/webtoon/p009_sq3r/acting/b035.webp",
-      "startSec": 277.57,
-      "endSec": 282.21,
-      "title": "35컷 · 🎬 웹툰 · 아이고 우리 딸을 어쩌면 좋냐...",
-      "caption": "아이고, 우리 딸을 어쩌면 좋냐. / 그 개념 없다가 아니야."
+      "kind": "SLIDE",
+      "image": "media/webtoon/p009_sq3r/slides/SL07.webp",
+      "startSec": 191.84,
+      "endSec": 204.31,
+      "title": "35컷 · 📊 슬라이드 · 2단계 Q: 질문하기(Question) — 뇌에 호기심 스위치 켜기",
+      "caption": "두 번째 단계에는 Q. / 질문하기 단계야. / 영어로 퀘스천. / 방금 훑어보면서 얻은 정보를 토대로 삼아서 / 독서의 목적과 의도를 분명히 하고 / 스스로 직접 호기심을 갖게 만드는 거지."
     },
     {
       "index": 36,
-      "kind": "SLIDE",
-      "image": "media/webtoon/p009_sq3r/slides/SL11.webp",
-      "startSec": 282.97,
-      "endSec": 293.89,
-      "title": "36컷 · 📊 슬라이드 · 핵심 어휘 · 개념어(槪念語) 한자 어원",
-      "caption": "대강 개 자에 생각 념 자, 말씀 어 자를 써서 / 어떤 사물이나 현상에 대한 추상적인 생각을 나타내는 말을 뜻…"
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b036.webp",
+      "startSec": 204.67,
+      "endSec": 209.97,
+      "title": "36컷 · 🎬 웹툰 · 토대? 토마토 대파볶음 듣자마자 침이 고였어!",
+      "caption": "잠깐만, 토대? / 아빠, 나 지금 토마토 대파볶음 듣자마자 침이 고였어."
     },
     {
       "index": 37,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b037.webp",
-      "startSec": 294.49,
-      "endSec": 301.73,
-      "title": "37컷 · 🎬 웹툰 · 내가 원래 좀 구체적인 스타일이라~",
-      "caption": "아, 추상적인 생각. / 뭐 그럴 수 있지. / 내가 원래 좀 구체적인 스타일이라서 그래. / 그럼 두 번째 R…"
+      "startSec": 210.45,
+      "endSec": 214.97,
+      "title": "37컷 · 🎬 웹툰 · 아빠 나 배고파~ 밥 먼저 먹으면 안 돼?",
+      "caption": "아빠, 나 진짜 배고프다니까 / 밥 먼저 먹고 퀘스천인지 뭔지 하면 안 돼?"
     },
     {
       "index": 38,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b038.webp",
-      "startSec": 302.09,
-      "endSec": 305.33,
-      "title": "38컷 · 🎬 웹툰 · 두 번째 R이 치명적으로 중요해!",
-      "caption": "두 번째 R이 정말 치명적으로 중요해. / 바로?"
+      "startSec": 215.39,
+      "endSec": 218.85,
+      "title": "38컷 · 🎬 웹툰 · 토마토 대파볶음이 여기서 왜 튀어나와?!",
+      "caption": "이 녀석아... / 토마토 대파볶음이 여기서 왜 튀어나와?"
     },
     {
       "index": 39,
       "kind": "SLIDE",
-      "image": "media/webtoon/p009_sq3r/slides/SL12.webp",
-      "startSec": 306.03,
-      "endSec": 316.53,
-      "title": "39컷 · 📊 슬라이드 · 4단계 R2: 확인하기(Recite)",
-      "caption": "리사이트. / 확인하기 단계야. / 확인하기? / 뭐를 확인하는데? / 글의 핵심을 자기만의 언어로 다시 표현해…"
+      "image": "media/webtoon/p009_sq3r/slides/SL08.webp",
+      "startSec": 219.71,
+      "endSec": 224.87,
+      "title": "39컷 · 📊 슬라이드 · 핵심 어휘 · 토대(土臺) 한자 어원",
+      "caption": "흙 토 자에 받침 대 자를 쓰는 거야. / 사물의 밑바탕이나 기초를 뜻하는 말이라고."
     },
     {
       "index": 40,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b040.webp",
-      "startSec": 317.03,
-      "endSec": 327.55,
-      "title": "40컷 · 🎬 웹툰 · 머리가 지우개가 된 이유? 배고파서?",
-      "caption": "미니미니야. / 너가 방금 글을 다 읽고 머리가 지우개가 된 이유가 뭔지 알아? / 음, 내가 배가 고파서? /…"
+      "startSec": 225.67,
+      "endSec": 236.65,
+      "title": "40컷 · 🎬 웹툰 · 내 뱃살의 튼튼한 토대는 매일 밤 야식이지!",
+      "caption": "아하, 흙 토에 받침 대. / 그러니까 내 뱃살의 튼튼한 토대는 / 매일 밤 꼬박꼬박 챙겨 먹는 야식이라는 거지. / 완전 찰떡같이 이해했어."
     },
     {
       "index": 41,
-      "kind": "SLIDE",
-      "image": "media/webtoon/p009_sq3r/slides/SL13.webp",
-      "startSec": 328.17,
-      "endSec": 337.49,
-      "title": "41컷 · 📊 슬라이드 · 수능특강 문항 02번 사례 — 한옥의 가치",
-      "caption": "수능특강 문항 02번 지문 기억나지. / 거기 보면 한옥의 가치에 대한 글을 읽고 나서 / 다 까먹어버린 학생 …"
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b041.webp",
+      "startSec": 236.99,
+      "endSec": 239.41,
+      "title": "41컷 · 🎬 웹툰 · 그래 아주 기가 막힌 셀프 디스네",
+      "caption": "그래, 아주 기가 막힌 셀프 디스네."
     },
     {
       "index": 42,
-      "kind": "ACTING",
-      "image": "media/webtoon/p009_sq3r/acting/b042.webp",
-      "startSec": 337.49,
-      "endSec": 344.25,
-      "title": "42컷 · 🎬 웹툰 · 으으 뼈 맞았어! 팩폭 마상 입고 쓰러짐!",
-      "caption": "으으, 뼈 맞았어. / 아빠 지금 나한테 완전 팩폭 날린 거 알아? / 나 지금 마상 입고 쓰러진다. / 으악."
+      "kind": "SLIDE",
+      "image": "media/webtoon/p009_sq3r/slides/SL09.webp",
+      "startSec": 240.19,
+      "endSec": 247.07,
+      "title": "42컷 · 📊 슬라이드 · 질문 토대 완성 → 본격 3R의 세계 진입!",
+      "caption": "아무튼 그렇게 질문을 던져서 탄탄한 토대를 세우고 나면 / 비로소 본격적인 3R의 세계로 들어가는 거야."
     },
     {
       "index": 43,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b043.webp",
-      "startSec": 344.61,
-      "endSec": 346.21,
-      "title": "43컷 · 🎬 웹툰 · 엄살 피우지 말고 일어나~",
-      "caption": "엄살 피우지 말고 일어나."
+      "startSec": 247.65,
+      "endSec": 250.65,
+      "title": "43컷 · 🎬 웹툰 · 3R? R이 세 개나 있어?!",
+      "caption": "3R? R이 세 개나 있어? / 그렇지."
     },
     {
       "index": 44,
       "kind": "SLIDE",
-      "image": "media/webtoon/p009_sq3r/slides/SL14.webp",
-      "startSec": 346.73,
-      "endSec": 357.7,
-      "title": "44컷 · 📊 슬라이드 · 기억 고정 원리 & 5단계 R3: 재검토하기(Review)",
-      "caption": "머릿속에서 억지로 정보를 끄집어내는 과정을 거쳐야 / 진짜 네 지식이 되는 거라고. / 자, 이제 마지막 세 번…"
+      "image": "media/webtoon/p009_sq3r/slides/SL10.webp",
+      "startSec": 250.65,
+      "endSec": 266.01,
+      "title": "44컷 · 📊 슬라이드 · 3단계 R1: 읽기(Read) — 질문의 답을 찾는 정밀 독해",
+      "caption": "첫 번째 R은 읽기, 즉, 리드야. / 앞에서 네가 스스로 던진 질문에 답을 찾으면서 / 문장과 단락 중심으로 정보를 파악하는 거지. / 이때 1단계에서 훑어본 제목의 개념어와는 구별해서 / 글을 읽어 나가야 해."
     },
     {
       "index": 45,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b045.webp",
-      "startSec": 358.0,
-      "endSec": 365.66,
-      "title": "45컷 · 🎬 웹툰 · 배달 앱 리뷰 별점 5개 & 치즈볼 받기!",
-      "caption": "어, 리뷰? / 나 배달 앱 리뷰는 진짜 잘 쓰는데. / 별점 다섯 개 딱 주고 / 리뷰 이벤트로 치즈볼 받기."
+      "startSec": 266.57,
+      "endSec": 271.13,
+      "title": "45컷 · 🎬 웹툰 · 개념어? 내 친구들이 맨날 나보고...",
+      "caption": "개념어? / 아, 나 그거 진짜 잘 알아. / 내 친구들이 맨날 나보고"
     },
     {
       "index": 46,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b046.webp",
-      "startSec": 365.66,
-      "endSec": 366.9,
-      "title": "46컷 · 🎬 웹툰 · 먹는 리뷰 말고~",
-      "caption": "먹는 리뷰 말고"
+      "startSec": 271.13,
+      "endSec": 276.79,
+      "title": "46컷 · 🎬 웹툰 · 너 개념 없다 할 때 그 개념! 나 개념 많거든?!",
+      "caption": "야, 너 진짜 개념 없다 이럴 때 쓰는 그 개념 말하는 거지. / 나 개념 완전 많거든?"
     },
     {
       "index": 47,
-      "kind": "SLIDE",
-      "image": "media/webtoon/p009_sq3r/slides/SL15.webp",
-      "startSec": 367.66,
-      "endSec": 381.34,
-      "title": "47컷 · 📊 슬라이드 · 5단계 R3: 재검토하기(Review) & 문항 02번 근거",
-      "caption": "전체 내용을 다시 한 번 쭉 훑어보면서 / 자신이 이해한 내용이 적절한지 스스로 평가하는 과정이야. / 특히 문…"
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b047.webp",
+      "startSec": 277.57,
+      "endSec": 282.21,
+      "title": "47컷 · 🎬 웹툰 · 아이고 우리 딸을 어쩌면 좋냐...",
+      "caption": "아이고, 우리 딸을 어쩌면 좋냐. / 그 개념 없다가 아니야."
     },
     {
       "index": 48,
-      "kind": "ACTING",
-      "image": "media/webtoon/p009_sq3r/acting/b048.webp",
-      "startSec": 381.8,
-      "endSec": 393.22,
-      "title": "48컷 · 🎬 웹툰 · 이 책 노잼! 악플러 빙의 폭풍 타이핑!",
-      "caption": "오 진짜? 비판 대박. / 그럼 나도 책 다 읽고 나서 / 아, 이 책 더럽게 길고 노잼이다. / 작가 반성해라…"
+      "kind": "SLIDE",
+      "image": "media/webtoon/p009_sq3r/slides/SL11.webp",
+      "startSec": 282.97,
+      "endSec": 293.89,
+      "title": "48컷 · 📊 슬라이드 · 핵심 어휘 · 개념어(槪念語) 한자 어원",
+      "caption": "대강 개 자에 생각 념 자, 말씀 어 자를 써서 / 어떤 사물이나 현상에 대한 추상적인 생각을 나타내는 말을 뜻해. / 글의 뼈대를 이루는 핵심 단어라는 거지."
     },
     {
       "index": 49,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b049.webp",
-      "startSec": 393.56,
-      "endSec": 394.14,
-      "title": "49컷 · 🎬 웹툰 · 아이고~ (한숨)",
-      "caption": "아이고."
+      "startSec": 294.49,
+      "endSec": 301.73,
+      "title": "49컷 · 🎬 웹툰 · 내가 원래 구체적인 스타일이라~ 두 번째 R은 뭔데?",
+      "caption": "아, 추상적인 생각. / 뭐 그럴 수 있지. / 내가 원래 좀 구체적인 스타일이라서 그래. / 그럼 두 번째 R은 뭔데?"
     },
     {
       "index": 50,
-      "kind": "SLIDE",
-      "image": "media/webtoon/p009_sq3r/slides/SL16.webp",
-      "startSec": 394.26,
-      "endSec": 404.44,
-      "title": "50컷 · 📊 슬라이드 · 논리적 비판 vs 맹목적 악플",
-      "caption": "논리적 비판을 하라는 거지. / 맹목적인 비난이나 악플을 달라는 게 아니잖아. / 작가의 논리나 주장에 허점이 …"
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b050.webp",
+      "startSec": 302.09,
+      "endSec": 305.33,
+      "title": "50컷 · 🎬 웹툰 · 두 번째 R이 정말 치명적으로 중요해!",
+      "caption": "두 번째 R이 정말 치명적으로 중요해. / 바로?"
     },
     {
       "index": 51,
-      "kind": "ACTING",
-      "image": "media/webtoon/p009_sq3r/acting/b051.webp",
-      "startSec": 404.84,
-      "endSec": 410.6,
-      "title": "51컷 · 🎬 웹툰 · 치, 알았어! 이제 밥 먹으러 가도 돼?",
-      "caption": "치, 알았어 알았어. / 그럼 SQ3R은 이제 다 끝난 거지. / 나 진짜 밥 먹으러 가도 돼?"
+      "kind": "SLIDE",
+      "image": "media/webtoon/p009_sq3r/slides/SL12.webp",
+      "startSec": 306.03,
+      "endSec": 316.53,
+      "title": "51컷 · 📊 슬라이드 · 4단계 R2: 확인하기(Recite) — 뇌에 강제로 각인하는 핵심 단계",
+      "caption": "리사이트. / 확인하기 단계야. / 확인하기? / 뭐를 확인하는데? / 글의 핵심을 자기만의 언어로 다시 표현해 보거나 / 남의 것과 비교하면서 명확히 기억하는 단계지."
     },
     {
       "index": 52,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b052.webp",
-      "startSec": 410.78,
-      "endSec": 412.46,
-      "title": "52컷 · 🎬 웹툰 · 어허, 아직 안 끝났어! 앉아봐!",
-      "caption": "어허, 아직 안 끝났어. / 앉아봐."
+      "startSec": 317.03,
+      "endSec": 321.99,
+      "title": "52컷 · 🎬 웹툰 · 방금 머리가 지우개가 된 이유가 뭔지 알아?",
+      "caption": "미니미니야. / 너가 방금 글을 다 읽고 머리가 지우개가 된 이유가 뭔지 알아?"
     },
     {
       "index": 53,
-      "kind": "SLIDE",
-      "image": "media/webtoon/p009_sq3r/slides/SL17.webp",
-      "startSec": 413.79,
-      "endSec": 422.03,
-      "title": "53컷 · 📊 슬라이드 · 업그레이드 변형 전략 — CSQ3R 등장!",
-      "caption": "여기서 한 단계 더 업그레이드 된 / 아주 강력한 변형형이 있거든? / 바로 / CSQ3R / CSQ3R이야."
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b053.webp",
+      "startSec": 322.49,
+      "endSec": 327.55,
+      "title": "53컷 · 🎬 웹툰 · 음, 배가 고파서? / 아니, 확인하기를 쏙 빼먹어서!",
+      "caption": "음, 내가 배가 고파서? / 아니, 바로 이 확인하기 단계를 쏙 빼먹었기 때문이야."
     },
     {
       "index": 54,
-      "kind": "ACTING",
-      "image": "media/webtoon/p009_sq3r/acting/b054.webp",
-      "startSec": 422.47,
-      "endSec": 426.37,
-      "title": "54컷 · 🎬 웹툰 · 앞에 C가 붙었네? 비타민 C?!",
-      "caption": "C? / 앞에 C가 하나 더 붙었네? / C가 뭔데? / 비타민 C?"
+      "kind": "SLIDE",
+      "image": "media/webtoon/p009_sq3r/slides/SL13.webp",
+      "startSec": 328.17,
+      "endSec": 337.49,
+      "title": "54컷 · 📊 슬라이드 · 실전 사례 · '한옥의 가치' 지문을 다 까먹은 이유",
+      "caption": "수능특강 문항 02번 지문 기억나지. / 거기 보면 한옥의 가치에 대한 글을 읽고 나서 / 다 까먹어버린 학생 사례가 나오잖아. / 그게 딱 너야 너."
     },
     {
       "index": 55,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b055.webp",
-      "startSec": 426.75,
-      "endSec": 427.55,
-      "title": "55컷 · 🎬 웹툰 · 흐흐~ (능청 웃음)",
-      "caption": "흐흐"
+      "startSec": 337.49,
+      "endSec": 343.57,
+      "title": "55컷 · 🎬 웹툰 · 으으 뼈 맞았어! 팩폭에 마상 입고 쓰러진다!",
+      "caption": "으으, 뼈 맞았어. / 아빠 지금 나한테 완전 팩폭 날린 거 알아? / 나 지금 마상 입고 쓰러진다."
     },
     {
       "index": 56,
-      "kind": "SLIDE",
-      "image": "media/webtoon/p009_sq3r/slides/SL18.webp",
-      "startSec": 427.55,
-      "endSec": 438.71,
-      "title": "56컷 · 📊 슬라이드 · C = Change Perspective (시각 바꾸기)",
-      "caption": "체인지 퍼스펙티브 / 즉 시각 바꾸기라는 뜻이야. / 어... / 원래 있던 SQ3R 과정 맨 / 앞에 이 단계…"
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b056.webp",
+      "startSec": 343.79,
+      "endSec": 346.21,
+      "title": "56컷 · 🎬 웹툰 · 으악! / 엄살 피우지 말고 일어나~",
+      "caption": "으악. / 엄살 피우지 말고 일어나."
     },
     {
       "index": 57,
-      "kind": "ACTING",
-      "image": "media/webtoon/p009_sq3r/acting/b057.webp",
-      "startSec": 439.29,
-      "endSec": 443.19,
-      "title": "57컷 · 🎬 웹툰 · 시각을 바꾼다고? 눈 사팔뜨기?!",
-      "caption": "시각을 바꾼다고? / 응. / 어떻게 눈을 이렇게 사팔뜨기로 뜨는 거야?"
+      "kind": "SLIDE",
+      "image": "media/webtoon/p009_sq3r/slides/SL14.webp",
+      "startSec": 346.73,
+      "endSec": 357.7,
+      "title": "57컷 · 📊 슬라이드 · 억지로 꺼내야 진짜 지식! & 5단계 R3: 재검토하기(Review)",
+      "caption": "머릿속에서 억지로 정보를 끄집어내는 과정을 거쳐야 / 진짜 네 지식이 되는 거라고. / 자, 이제 마지막 세 번째 R이야. / 바로 리뷰. / 재검토하기 단계지."
     },
     {
       "index": 58,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b058.webp",
-      "startSec": 443.63,
-      "endSec": 443.89,
-      "title": "58컷 · 🎬 웹툰 · 아니 그게 아니라!",
-      "caption": "아니"
+      "startSec": 358.0,
+      "endSec": 365.66,
+      "title": "58컷 · 🎬 웹툰 · 리뷰? 배달 앱 별점 5개 주고 치즈볼 받기!",
+      "caption": "어, 리뷰? / 나 배달 앱 리뷰는 진짜 잘 쓰는데. / 별점 다섯 개 딱 주고 / 리뷰 이벤트로 치즈볼 받기."
     },
     {
       "index": 59,
-      "kind": "SLIDE",
-      "image": "media/webtoon/p009_sq3r/slides/SL19.webp",
-      "startSec": 444.59,
-      "endSec": 452.65,
-      "title": "59컷 · 📊 슬라이드 · 시각 바꾸기(C) 실천법 — 작가의 머릿속으로!",
-      "caption": "네가 만약 저자라면 / 독자에게 어떻게 내용을 전달할까 하고 / 상상해보는 거야. / 작가의 머릿속으로 직접 걸…"
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b059.webp",
+      "startSec": 365.66,
+      "endSec": 366.9,
+      "title": "59컷 · 🎬 웹툰 · 먹는 리뷰 말고~",
+      "caption": "먹는 리뷰 말고"
     },
     {
       "index": 60,
-      "kind": "ACTING",
-      "image": "media/webtoon/p009_sq3r/acting/b060.webp",
-      "startSec": 453.39,
-      "endSec": 461.19,
-      "title": "60컷 · 🎬 웹툰 · 베레모·안경 쓰고 베스트셀러 작가 빙의!",
-      "caption": "어... 잠깐만. / 나 지금 베레모 딱 쓰고 / 안경 치켜 올린 콧대 높은 / 베스트셀러 작가로 빙의했어."
+      "kind": "SLIDE",
+      "image": "media/webtoon/p009_sq3r/slides/SL15.webp",
+      "startSec": 367.66,
+      "endSec": 381.34,
+      "title": "60컷 · 📊 슬라이드 · 5단계 R3: 재검토하기(Review) — 스스로 평가하고 비판하기",
+      "caption": "전체 내용을 다시 한 번 쭉 훑어보면서 / 자신이 이해한 내용이 적절한지 스스로 평가하는 과정이야. / 특히 문항 02번 정답 근거를 보면 / 이 단계에선 / 글에 대한 비판이나 평가도 얼마든지 가능하다고 강조하고 있어."
     },
     {
       "index": 61,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b061.webp",
-      "startSec": 461.49,
-      "endSec": 463.03,
-      "title": "61컷 · 🎬 웹툰 · 오 그래? 어디 한번 해봐!",
-      "caption": "오, 그래? / 어디 한번 해봐."
+      "startSec": 381.8,
+      "endSec": 388.66,
+      "title": "61컷 · 🎬 웹툰 · 오 진짜 비판 대박! 이 책 더럽게 길고 노잼이다!",
+      "caption": "오 진짜? 비판 대박. / 그럼 나도 책 다 읽고 나서 / 아, 이 책 더럽게 길고 노잼이다."
     },
     {
       "index": 62,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b062.webp",
-      "startSec": 463.43,
-      "endSec": 473.45,
-      "title": "62컷 · 🎬 웹툰 · 떡볶이 역사: 매콤달달 고추장 소스 침샘 폭발!",
-      "caption": "내가 만약에 떡볶이 역사에 대해 / 글을 쓴다면 말이야. / 첫 문단부터 / 독자들의 침샘을 아주 폭발시켜 버리…"
+      "startSec": 388.88,
+      "endSec": 393.22,
+      "title": "62컷 · 🎬 웹툰 · 작가 반성해라! 악플러로 빙의해도 되는 거야?!",
+      "caption": "작가 반성해라. / 이렇게 팍팍 비판하면서 / 악플러로 빙의해도 되는 거야?"
     },
     {
       "index": 63,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b063.webp",
-      "startSec": 473.83,
-      "endSec": 481.69,
-      "title": "63컷 · 🎬 웹툰 · 튀김 국물 찍먹 팁! 나 천재 작가 같지?",
-      "caption": "그리고 그 다음은 / 튀김을 국물에 찍어 먹는 팁을 줘서 / 아주 미치게 만드는 거지. / 어때? / 나 완전 …"
+      "startSec": 393.56,
+      "endSec": 394.14,
+      "title": "63컷 · 🎬 웹툰 · 아이고~ (깊은 한숨)",
+      "caption": "아이고."
     },
     {
       "index": 64,
-      "kind": "ACTING",
-      "image": "media/webtoon/p009_sq3r/acting/b064.webp",
-      "startSec": 482.51,
-      "endSec": 488.72,
-      "title": "64컷 · 🎬 웹툰 · 하하하 박수가 절로 나오네! 원리는 정확해!",
-      "caption": "하하하하. / 박수가 절로 나오네? / 그래. / 떡볶이는 좀 그렇지만 / 원리는 정확히 맞췄어."
+      "kind": "SLIDE",
+      "image": "media/webtoon/p009_sq3r/slides/SL16.webp",
+      "startSec": 394.26,
+      "endSec": 404.44,
+      "title": "64컷 · 📊 슬라이드 · 논리적 비판 vs 맹목적 악플",
+      "caption": "논리적 비판을 하라는 거지. / 맹목적인 비난이나 악플을 달라는 게 아니잖아. / 작가의 논리나 주장에 허점이 없는지 / 타당성을 따져 보라는 / 뜻이지."
     },
     {
       "index": 65,
-      "kind": "SLIDE",
-      "image": "media/webtoon/p009_sq3r/slides/SL20.webp",
-      "startSec": 489.26,
-      "endSec": 500.62,
-      "title": "65컷 · 📊 슬라이드 · 작가 관점 전환의 효과 — 분석적·비판적 인식",
-      "caption": "그렇게 작가의 관점으로 전환을 해보면 / 책의 내용은 훨씬 능동적으로 이해하게 돼. / 지문에서도 이런 과정을 …"
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b065.webp",
+      "startSec": 404.84,
+      "endSec": 410.6,
+      "title": "65컷 · 🎬 웹툰 · 치, 알았어! 이제 밥 먹으러 가도 돼?",
+      "caption": "치, 알았어 알았어. / 그럼 SQ3R은 이제 다 끝난 거지. / 나 진짜 밥 먹으러 가도 돼?"
     },
     {
       "index": 66,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b066.webp",
-      "startSec": 500.96,
-      "endSec": 504.78,
-      "title": "66컷 · 🎬 웹툰 · 오 나 좀 멋진데? 근데 아빠~",
-      "caption": "오, 나 좀 멋진데? / 근데 아빠 이거 전략들 말이야."
+      "startSec": 410.78,
+      "endSec": 412.46,
+      "title": "66컷 · 🎬 웹툰 · 어허, 아직 안 끝났어! 앉아봐!",
+      "caption": "어허, 아직 안 끝났어. / 앉아봐."
     },
     {
       "index": 67,
-      "kind": "ACTING",
-      "image": "media/webtoon/p009_sq3r/acting/b067.webp",
-      "startSec": 505.36,
-      "endSec": 512.84,
-      "title": "67컷 · 🎬 웹툰 · 무조건 순서대로 빡빡하게? 막히면 어떡해!",
-      "caption": "무조건 1단계 끝나야 2단계로 가고 / 막 순서대로 빡빡하게 지켜야 되는 거야? / 나 읽다가 중간에 막히면 어…"
+      "kind": "SLIDE",
+      "image": "media/webtoon/p009_sq3r/slides/SL17.webp",
+      "startSec": 413.79,
+      "endSec": 422.03,
+      "title": "67컷 · 📊 슬라이드 · 한 단계 더 업그레이드 — 강력한 변형 전략: CSQ3R!",
+      "caption": "여기서 한 단계 더 업그레이드 된 / 아주 강력한 변형형이 있거든? / 바로 / CSQ3R / CSQ3R이야."
     },
     {
       "index": 68,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b068.webp",
-      "startSec": 512.84,
-      "endSec": 514.16,
-      "title": "68컷 · 🎬 웹툰 · 아주 예리한 질문이야!",
-      "caption": "아주 예리한 질문이야."
+      "startSec": 422.47,
+      "endSec": 426.37,
+      "title": "68컷 · 🎬 웹툰 · 앞에 C가 붙었네? 비타민 C?!",
+      "caption": "C? / 앞에 C가 하나 더 붙었네? / C가 뭔데? / 비타민 C?"
     },
     {
       "index": 69,
-      "kind": "SLIDE",
-      "image": "media/webtoon/p009_sq3r/slides/SL21.webp",
-      "startSec": 514.6,
-      "endSec": 520.5,
-      "title": "69컷 · 📊 슬라이드 · 문항 01번 핵심 특징 — 전략의 '유연성(Flexibility)'",
-      "caption": "문항 01번에서도 다루고 있는데 / 이 전략들의 가장 큰 특징 중 하나가 / 바로 유연성이야."
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b069.webp",
+      "startSec": 426.75,
+      "endSec": 427.55,
+      "title": "69컷 · 🎬 웹툰 · 흐흐~ (여유로운 미소)",
+      "caption": "흐흐"
     },
     {
       "index": 70,
-      "kind": "ACTING",
-      "image": "media/webtoon/p009_sq3r/acting/b070.webp",
-      "startSec": 521.14,
-      "endSec": 525.46,
-      "title": "70컷 · 🎬 웹툰 · 유연성? 나 요가 학원 다녀서 완전 좋은데!",
-      "caption": "유연성? / 나 요가 학원 다녀서 유연성 완전 좋은데?"
+      "kind": "SLIDE",
+      "image": "media/webtoon/p009_sq3r/slides/SL18.webp",
+      "startSec": 427.55,
+      "endSec": 438.71,
+      "title": "70컷 · 📊 슬라이드 · C = Change Perspective (시각 바꾸기) 구조도",
+      "caption": "체인지 퍼스펙티브 / 즉 시각 바꾸기라는 뜻이야. / 어... / 원래 있던 SQ3R 과정 맨 / 앞에 이 단계를 딱 추가하는 거지."
     },
     {
       "index": 71,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b071.webp",
-      "startSec": 525.84,
-      "endSec": 535.06,
-      "title": "71컷 · 🎬 웹툰 · 몸이 유연한 거 말고~ 이전 단계로 휙 돌아가기!",
-      "caption": "몸이 유연한 거 말고 / 단계가 무조건 일방향으로 흘러가는 게 아니라 / 책을 읽다가 필요하면 / 언제든지 이전…"
+      "startSec": 439.29,
+      "endSec": 443.19,
+      "title": "71컷 · 🎬 웹툰 · 시각을 바꾼다고? 눈을 사팔뜨기로 뜨는 거야?!",
+      "caption": "시각을 바꾼다고? / 응. / 어떻게 눈을 이렇게 사팔뜨기로 뜨는 거야?"
     },
     {
       "index": 72,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b072.webp",
-      "startSec": 535.72,
-      "endSec": 547.37,
-      "title": "72컷 · 🎬 웹툰 · 밥 먹다 반찬 모자라면 냉장고 팍 여는 거랑 똑같네!",
-      "caption": "아. / 밥 먹다가 반찬이 모자라면 / 다시 냉장고만 팍 열어서 꺼내 오는 거랑 똑같네. / 언제든 다시 훑어보…"
+      "startSec": 443.63,
+      "endSec": 443.89,
+      "title": "72컷 · 🎬 웹툰 · 아니 그게 아니라!!",
+      "caption": "아니"
     },
     {
       "index": 73,
-      "kind": "ACTING",
-      "image": "media/webtoon/p009_sq3r/acting/b073.webp",
-      "startSec": 547.67,
-      "endSec": 549.53,
-      "title": "73컷 · 🎬 웹툰 · 참 찰떡같이 비유하네!",
-      "caption": "그래, 참 찰떡같이 비유하네."
+      "kind": "SLIDE",
+      "image": "media/webtoon/p009_sq3r/slides/SL19.webp",
+      "startSec": 444.59,
+      "endSec": 452.65,
+      "title": "73컷 · 📊 슬라이드 · 시각 바꾸기(C) 실천법 — 작가의 머릿속으로 걸어 들어가기",
+      "caption": "네가 만약 저자라면 / 독자에게 어떻게 내용을 전달할까 하고 / 상상해보는 거야. / 작가의 머릿속으로 직접 걸어들어가는 거지."
     },
     {
       "index": 74,
-      "kind": "SLIDE",
-      "image": "media/webtoon/p009_sq3r/slides/SL22.webp",
-      "startSec": 549.95,
-      "endSec": 557.85,
-      "title": "74컷 · 📊 슬라이드 · 효과 극대화: 배경지식 · 토론 · 감상문 쓰기 & SRUN",
-      "caption": "그리고 이 전략들 효과를 팍팍 높이려면 / 네가 가진 배경지식을 적극적으로 활용하고 / 토론이나 감상문 쓰기 같…"
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b074.webp",
+      "startSec": 453.39,
+      "endSec": 461.19,
+      "title": "74컷 · 🎬 웹툰 · 베레모·안경 쓰고 베스트셀러 작가 빙의!",
+      "caption": "어... 잠깐만. / 나 지금 베레모 딱 쓰고 / 안경 치켜 올린 콧대 높은 / 베스트셀러 작가로 빙의했어."
     },
     {
       "index": 75,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b075.webp",
-      "startSec": 558.03,
-      "endSec": 559.85,
-      "title": "75컷 · 🎬 웹툰 · 오~ 배경지식!",
-      "caption": "오, 배경지식."
+      "startSec": 461.49,
+      "endSec": 463.03,
+      "title": "75컷 · 🎬 웹툰 · 오 그래? 어디 한번 해봐!",
+      "caption": "오, 그래? / 어디 한번 해봐."
     },
     {
       "index": 76,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b076.webp",
-      "startSec": 560.21,
-      "endSec": 570.41,
-      "title": "76컷 · 🎬 웹툰 · SRUN: 훑고 읽고 밑줄 긋고 노트 정리!",
-      "caption": "지문 외 배경지식으로 스런 / 즉 SRUN 이라는 확장된 독서 전략도 있어. / 훑어보고 읽고 밑줄 긋고 / 마…"
+      "startSec": 463.43,
+      "endSec": 473.45,
+      "title": "76컷 · 🎬 웹툰 · 떡볶이 역사: 매콤달달 고추장 소스 침샘 폭발!",
+      "caption": "내가 만약에 떡볶이 역사에 대해 / 글을 쓴다면 말이야. / 첫 문단부터 / 독자들의 침샘을 아주 폭발시켜 버리게 / 매콤 달달한 고추장 소스를 묘사하겠어."
     },
     {
       "index": 77,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b077.webp",
-      "startSec": 570.93,
-      "endSec": 574.89,
-      "title": "77컷 · 🎬 웹툰 · 스런(SRUN)? 달리기 하는 기분이네!",
-      "caption": "SRUN, 스런. / 달리기 하는 기분이네? / 그렇지."
+      "startSec": 473.83,
+      "endSec": 478.79,
+      "title": "77컷 · 🎬 웹툰 · 튀김을 국물에 찍어 먹는 팁까지!",
+      "caption": "그리고 그 다음은 / 튀김을 국물에 찍어 먹는 팁을 줘서 / 아주 미치게 만드는 거지."
     },
     {
       "index": 78,
-      "kind": "SLIDE",
-      "image": "media/webtoon/p009_sq3r/slides/SL23.webp",
-      "startSec": 575.55,
-      "endSec": 590.61,
-      "title": "78컷 · 📊 슬라이드 · 통합적 독서 흐름 & 한자 어원: 지향(志向)·통합(統合)",
-      "caption": "일반적인 글 읽기도 훑어보기에서 시작해서 / 해석적 읽기를 거쳐 비판적 읽기로 나아가거든. / 이 모든 과정이 …"
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b078.webp",
+      "startSec": 478.79,
+      "endSec": 481.69,
+      "title": "78컷 · 🎬 웹툰 · 어때? 나 완전 천재 작가 같지?!",
+      "caption": "어때? / 나 완전 천재 작가 같지."
     },
     {
       "index": 79,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b079.webp",
-      "startSec": 591.31,
-      "endSec": 595.79,
-      "title": "79컷 · 🎬 웹툰 · 지향? 내 친구 김지향 말하는 거야?!",
-      "caption": "어. / 지향? / 내 친구 김지향 말하는 거야? / 걔가 왜 거기서 나와?"
+      "startSec": 482.51,
+      "endSec": 488.72,
+      "title": "79컷 · 🎬 웹툰 · 하하하 박수가 절로 나오네! 원리는 정확해!",
+      "caption": "하하하하. / 박수가 절로 나오네? / 그래. / 떡볶이는 좀 그렇지만 / 원리는 정확히 맞췄어."
     },
     {
       "index": 80,
-      "kind": "ACTING",
-      "image": "media/webtoon/p009_sq3r/acting/b080.webp",
-      "startSec": 596.11,
-      "endSec": 601.79,
-      "title": "80컷 · 🎬 웹툰 · 통합? 통통한 핫도그 합세?! 나 현기증 나!",
-      "caption": "그리고 통합, 통통한 핫도그 합세하자는 거야? / 아빠, 나 진짜 현기증 나."
+      "kind": "SLIDE",
+      "image": "media/webtoon/p009_sq3r/slides/SL20.webp",
+      "startSec": 489.26,
+      "endSec": 500.62,
+      "title": "80컷 · 📊 슬라이드 · 작가 관점 전환(C)의 효과 — 분석적·비판적 인식",
+      "caption": "그렇게 작가의 관점으로 전환을 해보면 / 책의 내용은 훨씬 능동적으로 이해하게 돼. / 지문에서도 이런 과정을 통해 / 글을 분석적이고 / 비판적으로 인식할 수 있다고 명확하게 설명하고 있지."
     },
     {
       "index": 81,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b081.webp",
-      "startSec": 602.13,
-      "endSec": 604.97,
-      "title": "81컷 · 🎬 웹툰 · 넌 진짜 끝까지 푼수짓이구나?",
-      "caption": "하, 넌 진짜 끝까지 푼수짓이구나?"
+      "startSec": 500.96,
+      "endSec": 504.78,
+      "title": "81컷 · 🎬 웹툰 · 오 나 좀 멋진데? 근데 아빠~",
+      "caption": "오, 나 좀 멋진데? / 근데 아빠 이거 전략들 말이야."
     },
     {
       "index": 82,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b082.webp",
-      "startSec": 605.51,
-      "endSec": 617.81,
-      "title": "82컷 · 🎬 웹툰 · 지향(뜻 지·향할 향) & 통합(거느릴 통·합할 합) 설명",
-      "caption": "지향은 뜻 지 자에, / 향할 향 자를 써서 어떤 목표로 향한다는 뜻이고 / 통합은 거느릴 통 자에 합할 합 자…"
+      "startSec": 505.36,
+      "endSec": 512.84,
+      "title": "82컷 · 🎬 웹툰 · 무조건 순서대로 빡빡하게? 막히면 어떡해!",
+      "caption": "무조건 1단계 끝나야 2단계로 가고 / 막 순서대로 빡빡하게 지켜야 되는 거야? / 나 읽다가 중간에 막히면 어떡해."
     },
     {
       "index": 83,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b083.webp",
-      "startSec": 618.42,
-      "endSec": 622.04,
-      "title": "83컷 · 🎬 웹툰 · 우리 딸 한자 어원부터 다시 싹 잡아야겠다!",
-      "caption": "우리 딸 국어 성적 올리려면 / 한자 어원부터 다시 싹 잡아야겠다."
+      "startSec": 512.84,
+      "endSec": 514.16,
+      "title": "83컷 · 🎬 웹툰 · 아주 예리한 질문이야!",
+      "caption": "아주 예리한 질문이야."
     },
     {
       "index": 84,
-      "kind": "ACTING",
-      "image": "media/webtoon/p009_sq3r/acting/b084.webp",
-      "startSec": 622.68,
-      "endSec": 626.7,
-      "title": "84컷 · 🎬 웹툰 · 농담이야 농담! 아빠 표정 너무 심각해!",
-      "caption": "농담이야 농담. / 아빠 표정 너무 심각해진 거 아니야?"
+      "kind": "SLIDE",
+      "image": "media/webtoon/p009_sq3r/slides/SL21.webp",
+      "startSec": 514.6,
+      "endSec": 520.5,
+      "title": "84컷 · 📊 슬라이드 · 핵심 특징 — 전략의 '유연성(Flexibility)'",
+      "caption": "문항 01번에서도 다루고 있는데 / 이 전략들의 가장 큰 특징 중 하나가 / 바로 유연성이야."
     },
     {
       "index": 85,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b085.webp",
-      "startSec": 627.22,
-      "endSec": 634.12,
-      "title": "85컷 · 🎬 웹툰 · 근데 SQ3R 꽤 쓸모 있겠는데? 나름 재밌어!",
-      "caption": "아 근데 듣고 보니까 SQ 어쩌고? / 꽤 쓸모 있겠는데? / 나름 재미있어 보여. / 다행이네."
+      "startSec": 521.14,
+      "endSec": 525.46,
+      "title": "85컷 · 🎬 웹툰 · 유연성? 나 요가 학원 다녀서 완전 좋은데!",
+      "caption": "유연성? / 나 요가 학원 다녀서 유연성 완전 좋은데?"
     },
     {
       "index": 86,
-      "kind": "SLIDE",
-      "image": "media/webtoon/p009_sq3r/slides/SL24.webp",
-      "startSec": 634.62,
-      "endSec": 647.1,
-      "title": "86컷 · 📊 슬라이드 · 최종 요약 — 능동적 독자 & 일상(가짜 뉴스) CSQ3R 적용",
-      "caption": "결국 SQ3R이랑 CSQ3R을 잘 활용하면 / 네가 글에 질질 끌려다니는 게 아니라 / 아주 능동적으로 글을 읽…"
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b086.webp",
+      "startSec": 525.84,
+      "endSec": 535.06,
+      "title": "86컷 · 🎬 웹툰 · 몸이 유연한 거 말고~ 이전 단계로 휙 돌아가기!",
+      "caption": "몸이 유연한 거 말고 / 단계가 무조건 일방향으로 흘러가는 게 아니라 / 책을 읽다가 필요하면 / 언제든지 이전 단계로 다시 / 휙 돌아갈 수 있다는 거지."
     },
     {
       "index": 87,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b087.webp",
-      "startSec": 647.46,
-      "endSec": 651.06,
-      "title": "87컷 · 🎬 웹툰 · 능동적인 독자 미니미니~ 왠지 엘리트 같은데?",
-      "caption": "능동적인 독자 미니미니. / 왠지 좀 엘리트 같은데?"
+      "startSec": 535.72,
+      "endSec": 547.37,
+      "title": "87컷 · 🎬 웹툰 · 밥 먹다 반찬 모자라면 냉장고 팍 여는 거랑 똑같네!",
+      "caption": "아. / 밥 먹다가 반찬이 모자라면 / 다시 냉장고만 팍 열어서 꺼내 오는 거랑 똑같네. / 언제든 다시 훑어보기로 돌아갈 수 있는 / 완벽한 유연성이야."
     },
     {
       "index": 88,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b088.webp",
-      "startSec": 651.78,
-      "endSec": 661.06,
-      "title": "88컷 · 🎬 웹툰 · 복잡한 말이나 가짜 뉴스 들을 때도 써 봐!",
-      "caption": "그래. / 미니미니야. / 오늘 배운 이 전략을 꼭 수능특강 글 읽을 때만 쓰지 말고 / 사람들이 하는 복잡한 …"
+      "startSec": 547.67,
+      "endSec": 549.53,
+      "title": "88컷 · 🎬 웹툰 · 그래, 참 찰떡같이 비유하네!",
+      "caption": "그래, 참 찰떡같이 비유하네."
     },
     {
       "index": 89,
-      "kind": "ACTING",
-      "image": "media/webtoon/p009_sq3r/acting/b089.webp",
-      "startSec": 661.06,
-      "endSec": 667.44,
-      "title": "89컷 · 🎬 웹툰 · Q 질문하기 & 시각 바꾸기 싹 적용해 보자!",
-      "caption": "Q. 질문하기도 해보고 / 체인지 퍼스펙티브 / 시각 바꾸기도 한 번 싹 적용해 보면 어떨까?"
+      "kind": "SLIDE",
+      "image": "media/webtoon/p009_sq3r/slides/SL22.webp",
+      "startSec": 549.95,
+      "endSec": 557.85,
+      "title": "89컷 · 📊 슬라이드 · 효과 2배 극대화 — 배경지식 · 토론 · 감상문 & 확장 전략 SRUN",
+      "caption": "그리고 이 전략들 효과를 팍팍 높이려면 / 네가 가진 배경지식을 적극적으로 활용하고 / 토론이나 감상문 쓰기 같은 걸 병행해야 해."
     },
     {
       "index": 90,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b090.webp",
-      "startSec": 667.54,
-      "endSec": 673.18,
-      "title": "90컷 · 🎬 웹툰 · 좋았어! 나 지금 배달 앱 딱 켰거든?",
-      "caption": "음 질문하기랑 시각 바꾸기라. / 좋았어. / 나 지금 배달 앱 딱 켰거든?"
+      "startSec": 558.03,
+      "endSec": 559.85,
+      "title": "90컷 · 🎬 웹툰 · 오~ 배경지식!",
+      "caption": "오, 배경지식."
     },
     {
       "index": 91,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b091.webp",
-      "startSec": 673.7,
-      "endSec": 680.4,
-      "title": "91컷 · 🎬 웹툰 · CSQ3R로 치킨 메뉴판 싹 훑어보고~ 서베이!",
-      "caption": "당장 CSQ3R 전략으로 / 치킨 메뉴판을 싹 훑어보고 / 서베이. / 어후 또 시작이네."
+      "startSec": 560.21,
+      "endSec": 570.41,
+      "title": "91컷 · 🎬 웹툰 · SRUN: 훑고 읽고 밑줄 긋고 노트 정리!",
+      "caption": "지문 외 배경지식으로 스런 / 즉 SRUN 이라는 확장된 독서 전략도 있어. / 훑어보고 읽고 밑줄 긋고 / 마지막에 노트에 정리하는 거지."
     },
     {
       "index": 92,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b092.webp",
-      "startSec": 680.72,
-      "endSec": 684.2,
-      "title": "92컷 · 🎬 웹툰 · 양념일까 후라이드일까~ 심도 있게 퀘스천!",
-      "caption": "양념을 먹을지. / 후라이드로 먹을지. / 아주 심도 있게 질문하고 퀘스천."
+      "startSec": 570.93,
+      "endSec": 574.89,
+      "title": "92컷 · 🎬 웹툰 · 스런(SRUN)? 달리기 하는 기분이네!",
+      "caption": "SRUN, 스런. / 달리기 하는 기분이네? / 그렇지."
     },
     {
       "index": 93,
-      "kind": "ACTING",
-      "image": "media/webtoon/p009_sq3r/acting/b093.webp",
-      "startSec": 684.42,
-      "endSec": 690.78,
-      "title": "93컷 · 🎬 웹툰 · 리뷰를 텍스트 분석하듯 꼼꼼하게 리드!",
-      "caption": "리뷰를 꼼꼼하게 텍스트 분석하듯 읽은 다음에 리드. / 아주 완벽한 적용이네."
+      "kind": "SLIDE",
+      "image": "media/webtoon/p009_sq3r/slides/SL23.webp",
+      "startSec": 575.55,
+      "endSec": 590.61,
+      "title": "93컷 · 📊 슬라이드 · 통합적 독서의 3단계 흐름 & 한자 어원 (지향·통합)",
+      "caption": "일반적인 글 읽기도 훑어보기에서 시작해서 / 해석적 읽기를 거쳐 비판적 읽기로 나아가거든. / 이 모든 과정이 결국 사실적인 확인을 넘어 / 추론적이고 비판적인 읽기를 지향하고 있어. / 한마디로 아주 통합적인 독서 방법이라고 할 수 있지."
     },
     {
       "index": 94,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b094.webp",
-      "startSec": 691.28,
-      "endSec": 699.16,
-      "title": "94컷 · 🎬 웹툰 · 사장님 시각으로 관점 바꿔 냉철하게 리뷰!",
-      "caption": "마지막으로 사장님 시각으로 싹 관점을 바꿔서 / 체인지 퍼스펙티브 / 내 주문을 아주 냉철하게 재검토하겠어. /…"
+      "startSec": 591.31,
+      "endSec": 595.79,
+      "title": "94컷 · 🎬 웹툰 · 지향? 내 친구 김지향 말하는 거야?!",
+      "caption": "어. / 지향? / 내 친구 김지향 말하는 거야? / 걔가 왜 거기서 나와?"
     },
     {
       "index": 95,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b095.webp",
-      "startSec": 699.42,
-      "endSec": 706.85,
-      "title": "95컷 · 🎬 웹툰 · 하... 그냥 야식이 미친듯이 먹고 싶은 거잖아!",
-      "caption": "하... / 그건 그냥 / 야식이 미친듯이 먹고 싶은 거잖아. / 오늘 독서 전략 얘기는 여기까지 하자."
+      "startSec": 596.11,
+      "endSec": 601.79,
+      "title": "95컷 · 🎬 웹툰 · 통합? 통통한 핫도그 합세?! 나 현기증 나!",
+      "caption": "그리고 통합, 통통한 핫도그 합세하자는 거야? / 아빠, 나 진짜 현기증 나."
     },
     {
       "index": 96,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b096.webp",
-      "startSec": 707.55,
-      "endSec": 712.37,
-      "title": "96컷 · 🎬 웹툰 · 사장님 마음으로 반반 치킨이나 빨리 시켜라~",
-      "caption": "그래. / 기왕 관점 바꾼 거 / 사장님 마음으로 반반 치킨이나 빨리 시켜라."
+      "startSec": 602.13,
+      "endSec": 604.97,
+      "title": "96컷 · 🎬 웹툰 · 넌 진짜 끝까지 푼수짓이구나?",
+      "caption": "하, 넌 진짜 끝까지 푼수짓이구나?"
     },
     {
       "index": 97,
       "kind": "ACTING",
       "image": "media/webtoon/p009_sq3r/acting/b097.webp",
+      "startSec": 605.51,
+      "endSec": 617.81,
+      "title": "97컷 · 🎬 웹툰 · 지향(뜻 지·향할 향) & 통합(거느릴 통·합할 합) 설명",
+      "caption": "지향은 뜻 지 자에, / 향할 향 자를 써서 어떤 목표로 향한다는 뜻이고 / 통합은 거느릴 통 자에 합할 합 자를 써서 / 여러 개를 하나로 합친다는 뜻이잖아."
+    },
+    {
+      "index": 98,
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b098.webp",
+      "startSec": 618.42,
+      "endSec": 622.04,
+      "title": "98컷 · 🎬 웹툰 · 우리 딸 한자 어원부터 다시 싹 잡아야겠다!",
+      "caption": "우리 딸 국어 성적 올리려면 / 한자 어원부터 다시 싹 잡아야겠다."
+    },
+    {
+      "index": 99,
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b099.webp",
+      "startSec": 622.68,
+      "endSec": 626.7,
+      "title": "99컷 · 🎬 웹툰 · 농담이야 농담! 아빠 표정 너무 심각해!",
+      "caption": "농담이야 농담. / 아빠 표정 너무 심각해진 거 아니야?"
+    },
+    {
+      "index": 100,
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b100.webp",
+      "startSec": 627.22,
+      "endSec": 634.12,
+      "title": "100컷 · 🎬 웹툰 · 근데 듣고 보니까 꽤 쓸모 있겠는데? 나름 재밌어!",
+      "caption": "아 근데 듣고 보니까 SQ 어쩌고? / 꽤 쓸모 있겠는데? / 나름 재미있어 보여. / 다행이네."
+    },
+    {
+      "index": 101,
+      "kind": "SLIDE",
+      "image": "media/webtoon/p009_sq3r/slides/SL24.webp",
+      "startSec": 634.62,
+      "endSec": 647.1,
+      "title": "101컷 · 📊 슬라이드 · 최종 요약 · 글에 끌려다니지 않는 능동적 독자 완성!",
+      "caption": "결국 SQ3R이랑 CSQ3R을 잘 활용하면 / 네가 글에 질질 끌려다니는 게 아니라 / 아주 능동적으로 글을 읽는 습관을 들을 수 있어. / 읽기에 대한 긍정적인 인식도 형성되고 말이야."
+    },
+    {
+      "index": 102,
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b102.webp",
+      "startSec": 647.46,
+      "endSec": 651.06,
+      "title": "102컷 · 🎬 웹툰 · 능동적인 독자 미니미니~ 왠지 엘리트 같은데?",
+      "caption": "능동적인 독자 미니미니. / 왠지 좀 엘리트 같은데?"
+    },
+    {
+      "index": 103,
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b103.webp",
+      "startSec": 651.78,
+      "endSec": 661.06,
+      "title": "103컷 · 🎬 웹툰 · 복잡한 말이나 가짜 뉴스 들을 때도 써 봐!",
+      "caption": "그래. / 미니미니야. / 오늘 배운 이 전략을 꼭 수능특강 글 읽을 때만 쓰지 말고 / 사람들이 하는 복잡한 말이나 / 가짜 뉴스 같은 걸 들을 때"
+    },
+    {
+      "index": 104,
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b104.webp",
+      "startSec": 661.06,
+      "endSec": 667.44,
+      "title": "104컷 · 🎬 웹툰 · Q 질문하기 & 시각 바꾸기 싹 적용해 보자!",
+      "caption": "Q. 질문하기도 해보고 / 체인지 퍼스펙티브 / 시각 바꾸기도 한 번 싹 적용해 보면 어떨까?"
+    },
+    {
+      "index": 105,
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b105.webp",
+      "startSec": 667.54,
+      "endSec": 673.18,
+      "title": "105컷 · 🎬 웹툰 · 좋았어! 나 지금 배달 앱 딱 켰거든?",
+      "caption": "음 질문하기랑 시각 바꾸기라. / 좋았어. / 나 지금 배달 앱 딱 켰거든?"
+    },
+    {
+      "index": 106,
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b106.webp",
+      "startSec": 673.7,
+      "endSec": 680.4,
+      "title": "106컷 · 🎬 웹툰 · CSQ3R로 치킨 메뉴판 싹 훑어보고~ 서베이!",
+      "caption": "당장 CSQ3R 전략으로 / 치킨 메뉴판을 싹 훑어보고 / 서베이. / 어후 또 시작이네."
+    },
+    {
+      "index": 107,
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b107.webp",
+      "startSec": 680.72,
+      "endSec": 684.2,
+      "title": "107컷 · 🎬 웹툰 · 양념일까 후라이드일까~ 심도 있게 퀘스천!",
+      "caption": "양념을 먹을지. / 후라이드로 먹을지. / 아주 심도 있게 질문하고 퀘스천."
+    },
+    {
+      "index": 108,
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b108.webp",
+      "startSec": 684.42,
+      "endSec": 690.78,
+      "title": "108컷 · 🎬 웹툰 · 리뷰를 텍스트 분석하듯 꼼꼼하게 리드!",
+      "caption": "리뷰를 꼼꼼하게 텍스트 분석하듯 읽은 다음에 리드. / 아주 완벽한 적용이네."
+    },
+    {
+      "index": 109,
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b109.webp",
+      "startSec": 691.28,
+      "endSec": 699.16,
+      "title": "109컷 · 🎬 웹툰 · 사장님 시각으로 관점 바꿔 냉철하게 리뷰!",
+      "caption": "마지막으로 사장님 시각으로 싹 관점을 바꿔서 / 체인지 퍼스펙티브 / 내 주문을 아주 냉철하게 재검토하겠어. / 리뷰."
+    },
+    {
+      "index": 110,
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b110.webp",
+      "startSec": 699.42,
+      "endSec": 706.85,
+      "title": "110컷 · 🎬 웹툰 · 하... 그냥 야식이 미친듯이 먹고 싶은 거잖아!",
+      "caption": "하... / 그건 그냥 / 야식이 미친듯이 먹고 싶은 거잖아. / 오늘 독서 전략 얘기는 여기까지 하자."
+    },
+    {
+      "index": 111,
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b111.webp",
+      "startSec": 707.55,
+      "endSec": 712.37,
+      "title": "111컷 · 🎬 웹툰 · 사장님 마음으로 반반 치킨이나 빨리 시켜라~",
+      "caption": "그래. / 기왕 관점 바꾼 거 / 사장님 마음으로 반반 치킨이나 빨리 시켜라."
+    },
+    {
+      "index": 112,
+      "kind": "ACTING",
+      "image": "media/webtoon/p009_sq3r/acting/b112.webp",
       "startSec": 712.37,
       "endSec": 716.85,
-      "title": "97컷 · 🎬 웹툰 · 예썰! 아빠 카드 찬스! 뼈대 있는 한 마리!",
+      "title": "112컷 · 🎬 웹툰 · 예썰! 아빠 카드 찬스! 뼈대 있는 한 마리!",
       "caption": "예썰. / 아빠 카드 찬스 씁니다. / 뼈대 있는 한 마리를 시킬게."
-    }
-  ],
-  "extraVocab": [
-    {
-      "word": "SQ3R",
-      "hanja": "Survey · Question · Read · Recite · Review",
-      "hanjaOrigin": "훑어보기(S) → 질문하기(Q) → 자세히 읽기(R1) → 되새기기(R2) → 복습하기(R3)",
-      "meaning": "독해력과 기억력을 높이기 위해 5단계로 체계화한 대표적인 능동적 독서 전략."
-    },
-    {
-      "word": "CSQ3R",
-      "hanja": "Context + SQ3R",
-      "hanjaOrigin": "Context(맥락: 글이 쓰인 배경·필자 의도·사회적 상황) + SQ3R",
-      "meaning": "기존 SQ3R 앞에 '맥락(C) 파악'을 더해 비판적·추론적 읽기를 강화한 독서 전략."
-    },
-    {
-      "word": "방어 기제",
-      "hanja": "防禦機制",
-      "hanjaOrigin": "防(막을 방) + 禦(막을 어) + 機(틀 기) + 制(절제할 제)",
-      "meaning": "불안이나 스트레스를 느낄 때 자아가 스스로를 보호하기 위해 무의식적으로 작동시키는 심리적 반응."
-    },
-    {
-      "word": "비판적",
-      "hanja": "批判的",
-      "hanjaOrigin": "批(비평할 비) + 判(판단할 판) + 的(관혁 적)",
-      "meaning": "대상을 맹목적으로 수용하지 않고, 타당성·공정성·근거를 논리적으로 따져 평가하는 태도."
-    },
-    {
-      "word": "추론적",
-      "hanja": "推論的",
-      "hanjaOrigin": "推(밀 추/미루어 생각할 추) + 論(논할 론) + 的(관혁 적)",
-      "meaning": "글에 직접 드러나지 않은 숨은 의도나 생략된 내용을 근거를 바탕으로 미루어 짐작하는 것."
-    },
-    {
-      "word": "맥락",
-      "hanja": "脈絡",
-      "hanjaOrigin": "脈(줄기 맥) + 絡(이을 락)",
-      "meaning": "글이나 사건이 놓여 있는 앞뒤의 연결 관계와 사회적·역사적·상황적 배경."
-    },
-    {
-      "word": "개관",
-      "hanja": "槪觀",
-      "hanjaOrigin": "槪(대강 개) + 觀(볼 관)",
-      "meaning": "전체의 윤곽과 구성을 대강 훑어 살펴봄. SQ3R의 1단계(Survey)에 해당."
-    },
-    {
-      "word": "방지",
-      "hanja": "防止",
-      "hanjaOrigin": "防(막을 방) + 止(그칠 지)",
-      "meaning": "어떤 바람직하지 않은 일이나 현상이 일어나지 못하게 미리 막음."
     }
   ]
 }

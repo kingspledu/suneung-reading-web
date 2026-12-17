@@ -298,17 +298,18 @@
     }
     .outro-cta {
       position: absolute;
-      bottom: 52px;
+      bottom: 22px;
       left: 50%;
       transform: translateX(-50%);
-      background: rgba(12, 15, 26, 0.88);
+      background: rgba(12, 15, 26, 0.90);
       border: 2px solid #fbbf24;
       border-radius: 999px;
-      padding: 12px 38px;
-      font-size: 30px;
+      padding: 10px 32px;
+      font-size: 26px;
       font-weight: 900;
       color: #fde047;
       box-shadow: 0 12px 32px rgba(0, 0, 0, 0.7);
+      white-space: nowrap;
     }
   </style>
 </head>
@@ -329,7 +330,7 @@
     <!-- Top-Left Playlist Banner -->
     <div class="playlist-banner">
       <span class="pl-pill">🔥 수능특강 뽀개기</span>
-      <span class="pl-ep" id="epLabel">2027 EBS 독서 · [01-①] SQ3R과 CSQ3R</span>
+      <span class="pl-ep" id="epLabel">하버드 5단계 독서법 · SQ3R·CSQ3R</span>
     </div>
 
     <!-- Top-Right Channel Banner -->
@@ -368,6 +369,7 @@
       const qs = new URLSearchParams(location.search);
       const pid = qs.get('id') || 'p009_sq3r';
       const autoplay = qs.get('autoplay') === '1';
+      const startDelay = parseInt(qs.get('delay') || '1500', 10);
 
       const stage = document.getElementById('stage');
       const layerA = document.getElementById('layerA');
@@ -544,7 +546,7 @@
       async function init() {
         const wt = await (await fetch(`data/webtoon/${pid}.json`)).json();
         panels = wt.panels || [];
-        document.getElementById('epLabel').textContent = `${wt.textbookRef} · ${wt.title}`;
+        document.getElementById('epLabel').textContent = wt.title || wt.textbookRef;
         const sub = await (await fetch(wt.subtitlePath)).json();
         segs = sub.segments || [];
 
@@ -559,7 +561,7 @@
         if (autoplay) {
           setTimeout(() => {
             window.startYoutubePlayback().catch(e => console.warn('Autoplay wait:', e));
-          }, 1200);
+          }, startDelay);
         }
       }
       init();
