@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1920, height=1080, initial-scale=1.0" />
+  <title>듀공북스 미니미니 · 수능특강 뽀개기 (YouTube 1080p60 Stage)</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1920px;
+      height: 1080px;
+      overflow: hidden;
+      background: #070a12;
+      color: #fff;
+      font-family: 'Pretendard Variable', Pretendard, 'Malgun Gothic', sans-serif;
+      user-select: none;
+    }
+
+    /* Full 1920x1080 Broadcast Stage */
+    .stage {
+      position: relative;
+      width: 1920px;
+      height: 1080px;
+      overflow: hidden;
+      background: radial-gradient(circle at center, #141b2e 0%, #060911 100%);
+    }
+
+    /* Double-buffered Image Layers for seamless cross-dissolve + Ken Burns */
+    .img-layer {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform;
+    }
+    .img-layer.visible { opacity: 1; }
+
+    /* Ambient blurred backdrop so non-16:9 margins never show harsh black bars */
+    .img-layer .bg-blur {
+      position: absolute;
+      inset: -40px;
+      width: calc(100% + 80px);
+      height: calc(100% + 80px);
+      object-fit: cover;
+      filter: blur(32px) brightness(0.42) saturate(1.25);
+      transform: scale(1.08);
+    }
+
+    .img-layer .fg-img {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform-origin: center center;
+      will-change: transform;
+    }
+    .img-layer.is-slide .fg-img {
+      object-fit: contain;
+      filter: drop-shadow(0 20px 50px rgba(0, 0, 0, 0.65));
+    }
+
+    /* Cinematic subtle vignette for broadcast depth */
+    .vignette {
+      position: absolute;
+      inset: 0;
+      z-index: 5;
+      pointer-events: none;
+      background:
+        linear-gradient(to bottom, rgba(6, 9, 17, 0.58) 0%, rgba(6, 9, 17, 0) 14%, rgba(6, 9, 17, 0) 74%, rgba(6, 9, 17, 0.82) 100%),
+        radial-gradient(ellipse at center, rgba(0,0,0,0) 64%, rgba(0,0,0,0.42) 100%);
+    }
+
+    /* Comic Impact Flash & Camera Shake */
+    .impact-flash {
+      position: absolute;
+      inset: 0;
+      z-index: 6;
+      pointer-events: none;
+      background: radial-gradient(circle, rgba(255, 240, 180, 0.45) 0%, rgba(249, 115, 22, 0.12) 60%, transparent 100%);
+      opacity: 0;
+    }
+    .impact-flash.fire {
+      animation: flashBang 0.34s ease-out forwards;
+    }
+    @keyframes flashBang {
+      0% { opacity: 0.9; }
+      100% { opacity: 0; }
+    }
+    .stage.shake {
+      animation: camShake 0.34s cubic-bezier(0.36, 0.07, 0.19, 0.97);
+    }
+    @keyframes camShake {
+      0%, 100% { transform: translate(0, 0); }
+      18% { transform: translate(-10px, -6px) rotate(-0.35deg); }
+      38% { transform: translate(10px, 6px) rotate(0.35deg); }
+      58% { transform: translate(-7px, 4px) rotate(-0.2deg); }
+      78% { transform: translate(5px, -3px) rotate(0.15deg); }
+    }
+
+    /* Ken Burns Keyframe Presets (GPU accelerated 60fps) */
+    @keyframes kbZoomIn {
+      0%   { transform: scale(1.01) translate(0%, 0%); }
+      100% { transform: scale(1.11) translate(0%, -1.2%); }
+    }
+    @keyframes kbZoomOut {
+      0%   { transform: scale(1.11) translate(0%, -1%); }
+      100% { transform: scale(1.01) translate(0%, 0%); }
+    }
+    @keyframes kbPanRight {
+      0%   { transform: scale(1.08) translate(-2.2%, 0%); }
+      100% { transform: scale(1.10) translate(2.2%, -0.8%); }
+    }
+    @keyframes kbPanLeft {
+      0%   { transform: scale(1.08) translate(2.2%, -0.5%); }
+      100% { transform: scale(1.10) translate(-2.2%, 0.5%); }
+    }
+    @keyframes kbDiagUp {
+      0%   { transform: scale(1.03) translate(-1.5%, 1.2%); }
+      100% { transform: scale(1.11) translate(1.5%, -1.5%); }
+    }
+    @keyframes kbPunchIn {
+      0%   { transform: scale(1.17) translate(0%, -1%); }
+      20%  { transform: scale(1.06) translate(0%, 0%); }
+      100% { transform: scale(1.11) translate(0%, -1.2%); }
+    }
+    @keyframes kbSlideClean {
+      0%   { transform: scale(1.00) translate(0%, 0%); }
+      100% { transform: scale(1.035) translate(0%, -0.4%); }
+    }
+
+    /* TOP-LEFT: Playlist Banner (수능특강 뽀개기) */
+    .playlist-banner {
+      position: absolute;
+      top: 26px;
+      left: 32px;
+      z-index: 20;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: rgba(11, 15, 26, 0.82);
+      backdrop-filter: blur(12px);
+      border: 1.5px solid rgba(249, 115, 22, 0.72);
+      border-radius: 999px;
+      padding: 8px 20px 8px 10px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+    }
+    .pl-pill {
+      background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+      color: #fff;
+      font-size: 20px;
+      font-weight: 900;
+      padding: 6px 16px;
+      border-radius: 999px;
+      letter-spacing: -0.02em;
+      box-shadow: 0 4px 12px rgba(249, 115, 22, 0.45);
+    }
+    .pl-ep {
+      font-size: 20px;
+      font-weight: 700;
+      color: #f8fafc;
+      letter-spacing: -0.02em;
+    }
+
+    /* TOP-RIGHT: Channel Watermark Banner (듀공북스 미니미니) */
+    .channel-banner {
+      position: absolute;
+      top: 26px;
+      right: 32px;
+      z-index: 20;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(11, 15, 26, 0.78);
+      backdrop-filter: blur(12px);
+      border: 1.5px solid rgba(251, 191, 36, 0.55);
+      border-radius: 999px;
+      padding: 9px 22px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+    }
+    .ch-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #fbbf24;
+      box-shadow: 0 0 12px #fbbf24;
+    }
+    .ch-name {
+      font-size: 22px;
+      font-weight: 900;
+      background: linear-gradient(90deg, #ffffff 0%, #fde047 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: -0.02em;
+    }
+
+    /* BOTTOM SUBTITLE OVERLAY (NO SPEAKER NAME!) */
+    .subtitle-wrap {
+      position: absolute;
+      left: 70px;
+      right: 70px;
+      bottom: 34px;
+      z-index: 25;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      pointer-events: none;
+    }
+    .subtitle-box {
+      max-width: 1640px;
+      background: rgba(8, 11, 20, 0.84);
+      backdrop-filter: blur(10px);
+      border: 1.5px solid rgba(255, 255, 255, 0.16);
+      border-radius: 20px;
+      padding: 16px 34px;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.65);
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      transition: opacity 0.18s ease, transform 0.18s ease;
+    }
+    .subtitle-box.empty {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    .eq-bars {
+      display: flex;
+      align-items: flex-end;
+      gap: 4px;
+      height: 28px;
+      flex: 0 0 auto;
+    }
+    .eq-bar {
+      width: 5px;
+      height: 6px;
+      border-radius: 3px;
+      background: linear-gradient(to top, #f97316, #fde047);
+      transition: height 0.06s linear;
+    }
+    .subtitle-text {
+      font-size: 44px;
+      font-weight: 800;
+      line-height: 1.36;
+      letter-spacing: -0.02em;
+      text-align: center;
+      color: #f8fafc;
+      text-shadow: 0 3px 10px rgba(0, 0, 0, 0.9);
+      word-break: keep-all;
+    }
+    .sub-word {
+      display: inline;
+      transition: color 0.08s ease;
+    }
+    .sub-word.now {
+      color: #fde047;
+      text-shadow: 0 0 18px rgba(251, 191, 36, 0.7), 0 3px 10px rgba(0, 0, 0, 0.95);
+    }
+
+    /* Bottom thin progress line */
+    .progress-rail {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 5px;
+      z-index: 30;
+      background: rgba(255, 255, 255, 0.12);
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #f97316, #fbbf24, #c084fc);
+    }
+
+    /* Outro Card Overlay */
+    .outro-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 40;
+      background: #070a12;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.9s ease;
+    }
+    .outro-overlay.show { opacity: 1; }
+    .outro-overlay img {
+      width: 1920px;
+      height: 1080px;
+      object-fit: cover;
+    }
+    .outro-cta {
+      position: absolute;
+      bottom: 52px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(12, 15, 26, 0.88);
+      border: 2px solid #fbbf24;
+      border-radius: 999px;
+      padding: 12px 38px;
+      font-size: 30px;
+      font-weight: 900;
+      color: #fde047;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.7);
+    }
+  </style>
+</head>
+<body>
+  <div class="stage" id="stage">
+    <div class="img-layer visible" id="layerA">
+      <img class="bg-blur" id="bgA" src="" alt="" />
+      <img class="fg-img" id="fgA" src="" alt="" />
+    </div>
+    <div class="img-layer" id="layerB">
+      <img class="bg-blur" id="bgB" src="" alt="" />
+      <img class="fg-img" id="fgB" src="" alt="" />
+    </div>
+
+    <div class="vignette"></div>
+    <div class="impact-flash" id="impactFlash"></div>
+
+    <!-- Top-Left Playlist Banner -->
+    <div class="playlist-banner">
+      <span class="pl-pill">🔥 수능특강 뽀개기</span>
+      <span class="pl-ep" id="epLabel">2027 EBS 독서 · [01-①] SQ3R과 CSQ3R</span>
+    </div>
+
+    <!-- Top-Right Channel Banner -->
+    <div class="channel-banner">
+      <span class="ch-dot"></span>
+      <span class="ch-name">듀공북스 미니미니</span>
+    </div>
+
+    <!-- Bottom Subtitle Overlay (NO SPEAKER LABEL) -->
+    <div class="subtitle-wrap">
+      <div class="subtitle-box empty" id="subBox">
+        <div class="eq-bars" id="eqBars">
+          <div class="eq-bar"></div>
+          <div class="eq-bar"></div>
+          <div class="eq-bar"></div>
+          <div class="eq-bar"></div>
+        </div>
+        <div class="subtitle-text" id="subText"></div>
+      </div>
+    </div>
+
+    <div class="progress-rail">
+      <div class="progress-fill" id="progFill"></div>
+    </div>
+
+    <div class="outro-overlay" id="outroOverlay">
+      <img src="media/branding/playlist_banner_1920x1080.png" alt="듀공북스 미니미니 · 수능특강 뽀개기" />
+      <div class="outro-cta">👍 구독 · 좋아요 · 다음 지문 뽀개기에서 만나요!</div>
+    </div>
+  </div>
+
+  <audio id="audioEl" preload="auto" crossorigin="anonymous"></audio>
+
+  <script>
+    (function () {
+      const qs = new URLSearchParams(location.search);
+      const pid = qs.get('id') || 'p009_sq3r';
+      const autoplay = qs.get('autoplay') === '1';
+
+      const stage = document.getElementById('stage');
+      const layerA = document.getElementById('layerA');
+      const layerB = document.getElementById('layerB');
+      const bgA = document.getElementById('bgA');
+      const fgA = document.getElementById('fgA');
+      const bgB = document.getElementById('bgB');
+      const fgB = document.getElementById('fgB');
+      const impactFlash = document.getElementById('impactFlash');
+      const subBox = document.getElementById('subBox');
+      const subText = document.getElementById('subText');
+      const eqBars = Array.from(document.querySelectorAll('#eqBars .eq-bar'));
+      const progFill = document.getElementById('progFill');
+      const outroOverlay = document.getElementById('outroOverlay');
+      const audio = document.getElementById('audioEl');
+
+      const KB_PRESETS = ['kbZoomIn', 'kbPanRight', 'kbZoomOut', 'kbPanLeft', 'kbDiagUp'];
+      const IMPACT_RE = /팩폭|내동댕이|쥐가|사팔뜨기|악플|다리 찢기|냉장고|치킨|점프|번개|지짐이|대파볶음|핫도그|쓰러짐|별점|!/;
+
+      let panels = [];
+      let segs = [];
+      let activeLayer = 'A';
+      let curPanelIdx = -1;
+      let curSegIdx = -1;
+      let audioCtx = null, analyser = null, freqData = null;
+
+      function setupAudioAnalyser() {
+        try {
+          if (audioCtx) return;
+          const AC = window.AudioContext || window.webkitAudioContext;
+          audioCtx = new AC();
+          const src = audioCtx.createMediaElementSource(audio);
+          analyser = audioCtx.createAnalyser();
+          analyser.fftSize = 64;
+          freqData = new Uint8Array(analyser.frequencyBinCount);
+          src.connect(analyser);
+          analyser.connect(audioCtx.destination);
+        } catch (e) {
+          console.warn('Analyser fallback:', e);
+        }
+      }
+
+      function showPanel(idx) {
+        if (idx === curPanelIdx || !panels[idx]) return;
+        curPanelIdx = idx;
+        const p = panels[idx];
+        const isSlide = p.kind === 'SLIDE';
+        const dur = Math.max(2.5, (p.endSec || 0) - (p.startSec || 0) + 1.2);
+        const isImpact = !isSlide && IMPACT_RE.test((p.title || '') + ' ' + (p.caption || ''));
+
+        const nextIsA = activeLayer !== 'A';
+        const inLayer = nextIsA ? layerA : layerB;
+        const outLayer = nextIsA ? layerB : layerA;
+        const inBg = nextIsA ? bgA : bgB;
+        const inFg = nextIsA ? fgA : fgB;
+
+        inLayer.classList.toggle('is-slide', isSlide);
+        inBg.src = p.image;
+        inFg.src = p.image;
+
+        // Reset & apply 60fps Ken Burns / Impact animation
+        inFg.style.animation = 'none';
+        void inFg.offsetWidth;
+        const animName = isSlide
+          ? 'kbSlideClean'
+          : (isImpact ? 'kbPunchIn' : KB_PRESETS[idx % KB_PRESETS.length]);
+        inFg.style.animation = `${animName} ${dur.toFixed(2)}s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards`;
+
+        inLayer.classList.add('visible');
+        outLayer.classList.remove('visible');
+        activeLayer = nextIsA ? 'A' : 'B';
+
+        if (isImpact) {
+          stage.classList.remove('shake');
+          impactFlash.classList.remove('fire');
+          void stage.offsetWidth;
+          stage.classList.add('shake');
+          impactFlash.classList.add('fire');
+        }
+      }
+
+      function findPanelForTime(t) {
+        for (let i = panels.length - 1; i >= 0; i--) {
+          if (t >= panels[i].startSec) return i;
+        }
+        return 0;
+      }
+
+      function renderSubtitle(seg) {
+        if (!seg) {
+          subBox.classList.add('empty');
+          return;
+        }
+        subBox.classList.remove('empty');
+        if (Array.isArray(seg.words) && seg.words.length > 0) {
+          subText.innerHTML = seg.words.map((w, i) =>
+            `<span class="sub-word" data-s="${w.s}" data-e="${w.e}" data-i="${i}">${w.w}</span>`
+          ).join(' ');
+        } else {
+          subText.textContent = seg.text || '';
+        }
+      }
+
+      function tick() {
+        const t = audio.currentTime || 0;
+        const dur = audio.duration || 1;
+        progFill.style.width = Math.min(100, (t / dur) * 100).toFixed(2) + '%';
+
+        // Panel sync
+        if (panels.length) {
+          const pIdx = findPanelForTime(t);
+          if (pIdx !== curPanelIdx) showPanel(pIdx);
+        }
+
+        // Subtitle sync (NO SPEAKER LABEL)
+        if (segs.length) {
+          let found = -1;
+          for (let i = 0; i < segs.length; i++) {
+            if (t >= segs[i].start - 0.1 && t <= segs[i].end + 0.18) {
+              found = i;
+              break;
+            }
+          }
+          if (found !== curSegIdx) {
+            curSegIdx = found;
+            renderSubtitle(found >= 0 ? segs[found] : null);
+          }
+          if (found >= 0) {
+            const wEls = subText.querySelectorAll('.sub-word');
+            wEls.forEach(el => {
+              const ws = parseFloat(el.dataset.s);
+              const we = parseFloat(el.dataset.e);
+              el.classList.toggle('now', t >= ws && t <= we + 0.08);
+            });
+          }
+        }
+
+        // Audio-reactive equalizer bars
+        if (analyser && freqData && !audio.paused) {
+          analyser.getByteFrequencyData(freqData);
+          const bins = [2, 5, 9, 14];
+          eqBars.forEach((bar, i) => {
+            const v = freqData[bins[i]] || 0;
+            bar.style.height = Math.max(6, Math.round(6 + (v / 255) * 24)) + 'px';
+          });
+        } else if (!audio.paused) {
+          eqBars.forEach((bar, i) => {
+            const h = 8 + Math.round(Math.abs(Math.sin(t * 7 + i * 1.4)) * 18);
+            bar.style.height = h + 'px';
+          });
+        }
+
+        requestAnimationFrame(tick);
+      }
+
+      audio.addEventListener('ended', () => {
+        subBox.classList.add('empty');
+        outroOverlay.classList.add('show');
+        setTimeout(() => {
+          window.__YT_DONE__ = true;
+          document.title = 'YT_DONE';
+        }, 3500);
+      });
+
+      window.startYoutubePlayback = async function () {
+        setupAudioAnalyser();
+        if (audioCtx && audioCtx.state === 'suspended') {
+          await audioCtx.resume().catch(() => {});
+        }
+        audio.currentTime = 0;
+        await audio.play();
+      };
+
+      async function init() {
+        const wt = await (await fetch(`data/webtoon/${pid}.json`)).json();
+        panels = wt.panels || [];
+        document.getElementById('epLabel').textContent = `${wt.textbookRef} · ${wt.title}`;
+        const sub = await (await fetch(wt.subtitlePath)).json();
+        segs = sub.segments || [];
+
+        // Preload first 6 images so opening is zero-hitch
+        panels.slice(0, 6).forEach(p => { const im = new Image(); im.src = p.image; });
+        showPanel(0);
+
+        audio.src = wt.audioPath;
+        audio.load();
+        requestAnimationFrame(tick);
+
+        if (autoplay) {
+          setTimeout(() => {
+            window.startYoutubePlayback().catch(e => console.warn('Autoplay wait:', e));
+          }, 1200);
+        }
+      }
+      init();
+    })();
+  </script>
+</body>
+</html>
