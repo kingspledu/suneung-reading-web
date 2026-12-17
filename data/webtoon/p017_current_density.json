@@ -359,11 +359,11 @@
     },
     {
       "index": 40,
-      "kind": "SLIDE",
-      "image": "media/webtoon/p017_current_density/slides/SL15.webp",
+      "kind": "ACTING",
+      "image": "media/webtoon/p017_current_density/acting/b072.webp",
       "startSec": 468.9,
       "endSec": 485.44,
-      "title": "40컷 · 📊 슬라이드 · 공학자들의 천재 해법 ① — 속이 빈 도선(관 형태)",
+      "title": "40컷 · 🎬 웹툰 · 고주파 전류를 쓰는 장치를 설계할 때",
       "caption": "고주파 전류를 쓰는 장치를 설계할 때 / 이 전류 밀도랑 표피 효과를 꼭 고려해서 / 기가 막힌 해결책을 만들어 냈지 / 바로 리츠 와이어라는 거야 / 리츠? / 치즈 맛 나는 짭짤한 크래커? / 아니 와이어에 과자를 왜 꽂아? / 과자 이름이 아니라"
     },
     {
@@ -431,11 +431,11 @@
     },
     {
       "index": 48,
-      "kind": "ACTING",
-      "image": "media/webtoon/p017_current_density/acting/b072.webp",
+      "kind": "SLIDE",
+      "image": "media/webtoon/p017_current_density/slides/SL15.webp",
       "startSec": 553.92,
       "endSec": 560.94,
-      "title": "48컷 · 🎬 웹툰 · 중심부는 텅텅 비어있는 유령도시잖아",
+      "title": "48컷 · 📊 슬라이드 · 공학자들의 천재 해법 ① — 속이 빈 도선(관 형태)",
       "caption": "중심부는 텅텅 비어있는 유령도시잖아 / 그래서 / 아예 도선 중심부 금속을 뻥 뚫어서 제거해 버려"
     },
     {
@@ -513,10 +513,10 @@
     {
       "index": 57,
       "kind": "SLIDE",
-      "image": "media/webtoon/p017_current_density/slides/SL21.webp",
+      "image": "media/webtoon/p017_current_density/slides/SL22.webp",
       "startSec": 633.1,
       "endSec": 648.96,
-      "title": "57컷 · 📊 슬라이드 · 실생활 속 전류 밀도 — 고속 충전기 & 멀티탭 안전 수칙",
+      "title": "57컷 · 📊 슬라이드 · 전체 지문 3문단 완벽 구조도",
       "caption": "오늘 배운 걸 쭉 정리해 보자 / 전류가 흐를 때 열이 나는 건 / 전자가 원자랑 충돌하기 때문이고 / 표피 효과로 유효 단면적이 줄어들면 / 저항이 커져서 에너지를 잃는 거잖아 / 응, 그 9호선 급행 열차 문 앞에서 싸우느라 열 받는 거"
     },
     {
@@ -558,10 +558,10 @@
     {
       "index": 62,
       "kind": "SLIDE",
-      "image": "media/webtoon/p017_current_density/slides/SL22.webp",
+      "image": "media/webtoon/p017_current_density/slides/SL21.webp",
       "startSec": 681.35,
       "endSec": 692.01,
-      "title": "62컷 · 📊 슬라이드 · 전체 지문 3문단 완벽 구조도",
+      "title": "62컷 · 📊 슬라이드 · 실생활 속 전류 밀도 — 고속 충전기 & 멀티탭 안전 수칙",
       "caption": "왜 대답이 없어? / 너무 지적인 질문이라 충격 받았니? / 아빠 / 어? / 내 머릿속 뉴런들이 / 방금 그 꿈의 물질 생각하다가"
     },
     {

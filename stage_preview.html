@@ -566,6 +566,8 @@
             </select>
           </div>
           <div class="ctrl-group">
+            <button class="btn" id="muteBtn" title="음소거 전환">🔊</button>
+            <input type="range" id="volSlider" min="0" max="1" step="0.05" value="1" title="볼륨" style="width:66px;accent-color:#f97316;cursor:pointer;" />
             <button class="btn active-toggle" id="togKbBtn">🎬 켄번스</button>
             <button class="btn active-toggle" id="togSubBtn">📝 자막</button>
             <button class="btn active-toggle" id="togBanBtn">🏷️ 배너</button>
@@ -611,7 +613,7 @@
     </aside>
   </div>
 
-  <audio id="audioEl" preload="auto" crossorigin="anonymous"></audio>
+  <audio id="audioEl" preload="auto"></audio>
   <div class="toast" id="toast"></div>
 
   <script>
@@ -1000,13 +1002,31 @@
         try {
           const bust = `?v=${Date.now()}`;
           webtoonData = await (await fetch(`data/webtoon/${pid}.json${bust}`, { cache: 'no-store' })).json();
-          panels = (webtoonData.panels || []).map(p => ({ ...p, image: p.image + '?v=3' }));
+          panels = (webtoonData.panels || []).map(p => ({ ...p, image: p.image + '?v=4' }));
           document.getElementById('epLabel').textContent = webtoonData.title || webtoonData.textbookRef || pid;
           subData = await (await fetch(webtoonData.subtitlePath + bust, { cache: 'no-store' })).json();
           segs = subData.segments || [];
           applyLocalEdits();
 
-          audio.src = webtoonData.audioPath;
+          // Universal audio codec selection: prefer open-source Opus (.ogg) if supported, fallback to .m4a
+          const m4aUrl = webtoonData.audioPath;
+          const oggUrl = m4aUrl.replace(/\.m4a$/i, '.ogg');
+          audio.innerHTML = '';
+          const canOgg = audio.canPlayType('audio/ogg; codecs="opus"');
+          const sources = canOgg ? [
+            { src: oggUrl, type: 'audio/ogg; codecs="opus"' },
+            { src: m4aUrl, type: 'audio/mp4' },
+          ] : [
+            { src: m4aUrl, type: 'audio/mp4' },
+            { src: oggUrl, type: 'audio/ogg; codecs="opus"' },
+          ];
+          sources.forEach(s => {
+            const el = document.createElement('source');
+            el.src = s.src;
+            el.type = s.type;
+            audio.appendChild(el);
+          });
+          audio.removeAttribute('src');
           audio.load();
           showPanel(0, true);
           renderFilmstrip();
@@ -1079,11 +1099,40 @@
 
       // Wire Controls
       playBtn.addEventListener('click', () => {
-        if (audio.paused) { audio.play(); playBtn.textContent = '⏸ 일시정지'; }
-        else { audio.pause(); playBtn.textContent = '▶ 재생'; }
+        if (audio.paused) {
+          audio.muted = false;
+          if (audio.volume === 0) audio.volume = 1;
+          const pr = audio.play();
+          if (pr && pr.catch) {
+            pr.catch(err => {
+              showToast(`오디오 재생 오류: ${err.name || err.message}`);
+              playBtn.textContent = '▶ 재생';
+            });
+          }
+          playBtn.textContent = '⏸ 일시정지';
+        } else {
+          audio.pause();
+          playBtn.textContent = '▶ 재생';
+        }
       });
       audio.addEventListener('play', () => { playBtn.textContent = '⏸ 일시정지'; });
       audio.addEventListener('pause', () => { playBtn.textContent = '▶ 재생'; });
+      audio.addEventListener('error', () => {
+        const code = audio.error ? audio.error.code : '?';
+        showToast(`오디오 로드 실패 (코드 ${code}) — 브라우저 코덱/네트워크를 확인해 주세요.`);
+      });
+
+      const muteBtn = document.getElementById('muteBtn');
+      const volSlider = document.getElementById('volSlider');
+      muteBtn.addEventListener('click', () => {
+        audio.muted = !audio.muted;
+        muteBtn.textContent = audio.muted ? '🔇' : '🔊';
+      });
+      volSlider.addEventListener('input', () => {
+        audio.volume = Number(volSlider.value);
+        audio.muted = audio.volume === 0;
+        muteBtn.textContent = audio.muted ? '🔇' : '🔊';
+      });
 
       scrubber.addEventListener('pointerdown', () => { scrubber._dragging = true; });
       scrubber.addEventListener('pointerup', () => { scrubber._dragging = false; });
