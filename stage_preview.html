@@ -50,32 +50,36 @@
       white-space: nowrap;
       text-decoration: none;
     }
-    .ep-pills {
+    .ep-select-wrap {
       display: flex;
+      align-items: center;
       gap: 6px;
-      overflow-x: auto;
-      scrollbar-width: none;
-      max-width: 56vw;
+      min-width: 0;
+      flex: 1;
     }
-    .ep-pills::-webkit-scrollbar { display: none; }
-    .ep-pill {
+    .ep-select {
       background: var(--panel2);
-      color: #cbd5e1;
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 5px 12px;
-      font-size: 12.5px;
+      color: #f8fafc;
+      border: 1.5px solid #3b82f6;
+      border-radius: 9px;
+      padding: 6px 32px 6px 12px;
+      font-size: 13px;
       font-weight: 700;
       cursor: pointer;
-      white-space: nowrap;
-      transition: all 0.15s;
+      max-width: 440px;
+      min-width: 220px;
+      width: 100%;
+      outline: none;
+      text-overflow: ellipsis;
     }
-    .ep-pill:hover { border-color: var(--accent); color: #fff; }
-    .ep-pill.active {
-      background: var(--blue);
-      border-color: #60a5fa;
-      color: #fff;
-      box-shadow: 0 0 12px rgba(59, 130, 246, 0.4);
+    .ep-select:hover, .ep-select:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px rgba(249, 115, 22, 0.25);
+    }
+    .ep-select option {
+      background: #0f172a;
+      color: #f1f5f9;
+      font-weight: 600;
     }
     .hdr-right { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
     .btn {
@@ -100,39 +104,51 @@
     .btn.green:hover { background: #166534; }
     .btn.active-toggle { background: #1d4ed8; border-color: #60a5fa; color: #fff; }
 
-    /* Main Split Workspace */
+    /* Main Split Workspace: Left fixed viewport + Right independent scroll editor */
     .workspace {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) 440px;
+      grid-template-columns: minmax(0, 1fr) clamp(340px, 32vw, 450px);
       height: calc(100vh - 56px);
+      overflow: hidden;
     }
-    @media (max-width: 1100px) {
+    @media (max-width: 760px) {
       html, body { overflow: auto; height: auto; }
-      .workspace { grid-template-columns: 1fr; height: auto; }
+      .workspace { grid-template-columns: 1fr; height: auto; overflow: visible; }
     }
 
-    /* Left Preview Column */
+    /* Left Preview Column: Fixed, zero vertical scroll */
     .preview-col {
       display: flex;
       flex-direction: column;
-      padding: 14px 16px;
-      gap: 10px;
-      overflow-y: auto;
+      padding: 10px 14px;
+      gap: 8px;
+      height: 100%;
+      overflow: hidden;
       background: #090d18;
     }
 
-    /* 16:9 Scaled Stage Host */
+    /* Flex-fit slot that guarantees 16:9 stage ALWAYS fits above transport + filmstrip */
+    .stage-slot {
+      flex: 1 1 0;
+      min-height: 0;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    /* 16:9 Scaled Stage Host (sized dynamically by fitStageScale) */
     .stage-frame-outer {
       position: relative;
       width: 100%;
-      max-width: 1120px;
-      margin: 0 auto;
-      aspect-ratio: 16 / 9;
+      height: 100%;
       background: #050810;
       border-radius: 12px;
       overflow: hidden;
       border: 1.5px solid #293855;
       box-shadow: 0 18px 48px rgba(0, 0, 0, 0.6);
+      flex-shrink: 0;
     }
 
     /* Exact 1920x1080 Broadcast Stage scaled via CSS transform */
@@ -252,16 +268,15 @@
 
     /* Transport Controls */
     .transport {
+      flex-shrink: 0;
       background: var(--panel);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 10px 14px;
+      padding: 8px 12px;
       display: flex;
       flex-direction: column;
-      gap: 8px;
-      max-width: 1120px;
+      gap: 6px;
       width: 100%;
-      margin: 0 auto;
     }
     .scrub-row { display: flex; align-items: center; gap: 10px; }
     .time-txt { font-size: 12.5px; font-variant-numeric: tabular-nums; color: #cbd5e1; min-width: 96px; }
@@ -280,13 +295,12 @@
 
     /* Filmstrip */
     .filmstrip-wrap {
+      flex-shrink: 0;
       background: var(--panel);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 8px 10px;
-      max-width: 1120px;
+      padding: 7px 10px;
       width: 100%;
-      margin: 0 auto;
     }
     .filmstrip-head {
       display: flex; justify-content: space-between; align-items: center;
@@ -476,7 +490,11 @@
   <header class="hdr">
     <div class="hdr-left">
       <a href="index.html" class="brand">🎬 녹화 레이아웃 미리보기·편집</a>
-      <div class="ep-pills" id="epPills"></div>
+      <div class="ep-select-wrap">
+        <button class="btn" id="prevEpBtn" title="이전 에피소드">◀</button>
+        <select class="ep-select" id="epSelect" aria-label="에피소드 선택"></select>
+        <button class="btn" id="nextEpBtn" title="다음 에피소드">▶</button>
+      </div>
     </div>
     <div class="hdr-right">
       <a class="btn" id="openStageBtn" href="youtube_stage.html" target="_blank">📺 1080p 원본 스테이지</a>
@@ -485,9 +503,10 @@
   </header>
 
   <div class="workspace">
-    <!-- Left: Live 16:9 Stage Preview + Controls + Filmstrip -->
+    <!-- Left: Fixed 16:9 Stage Preview + Controls + Filmstrip -->
     <section class="preview-col">
-      <div class="stage-frame-outer" id="stageOuter">
+      <div class="stage-slot" id="stageSlot">
+        <div class="stage-frame-outer" id="stageOuter">
         <div class="stage-1920" id="stage1920">
           <div class="img-layer visible" id="layerA">
             <img class="bg-blur" id="bgA" src="" alt="" />
@@ -521,6 +540,7 @@
           </div>
           <div class="progress-rail"><div class="progress-fill" id="progFill"></div></div>
         </div>
+      </div>
       </div>
 
       <!-- Playback & Preview Toggle Bar -->
@@ -622,6 +642,7 @@
       };
       const IMPACT_RE = /팩폭|내동댕이|쥐가|사팔뜨기|악플|다리 찢기|냉장고|치킨|점프|번개|지짐이|대파볶음|핫도그|쓰러짐|별점|!/;
 
+      const stageSlot = document.getElementById('stageSlot');
       const stageOuter = document.getElementById('stageOuter');
       const stage1920 = document.getElementById('stage1920');
       const layerA = document.getElementById('layerA');
@@ -687,11 +708,19 @@
       }
 
       function fitStageScale() {
-        const w = stageOuter.clientWidth;
-        const scale = w / 1920;
+        const sw = Math.max(240, stageSlot.clientWidth);
+        const sh = Math.max(135, stageSlot.clientHeight);
+        const boxW = Math.min(sw, sh * (16 / 9));
+        const boxH = boxW * (9 / 16);
+        stageOuter.style.width = `${Math.floor(boxW)}px`;
+        stageOuter.style.height = `${Math.floor(boxH)}px`;
+        const scale = boxW / 1920;
         stage1920.style.transform = `scale(${scale})`;
       }
       window.addEventListener('resize', fitStageScale);
+      if (window.ResizeObserver) {
+        new ResizeObserver(fitStageScale).observe(stageSlot);
+      }
 
       function storageKey(pid) { return `stage_preview_edits_${pid}`; }
 
@@ -926,20 +955,33 @@
         }
       }
 
+      const epSelect = document.getElementById('epSelect');
+      const prevEpBtn = document.getElementById('prevEpBtn');
+      const nextEpBtn = document.getElementById('nextEpBtn');
+
       function renderEpisodePills() {
-        const el = document.getElementById('epPills');
-        el.innerHTML = readyEpisodes.map(ep => `
-          <button class="ep-pill ${ep.id === currentPid ? 'active' : ''}" data-ep-id="${ep.id}" title="${ep.title}">
-            ${ep.shortTitle || (ep.ep + '화')}
-          </button>
-        `).join('');
-        el.querySelectorAll('.ep-pill').forEach(btn => {
-          btn.addEventListener('click', () => {
-            const nextId = btn.dataset.epId;
-            if (nextId !== currentPid) loadEpisode(nextId);
-          });
-        });
+        epSelect.innerHTML = readyEpisodes.map(ep => {
+          const badge = ep.status === 'published' ? '✅ ' : '🎬 ';
+          const lbl = `${badge}${ep.ep}화 · ${ep.title || ep.shortTitle || ep.id}`;
+          return `<option value="${ep.id}" ${ep.id === currentPid ? 'selected' : ''}>${lbl.replace(/</g, '&lt;')}</option>`;
+        }).join('');
+        epSelect.value = currentPid;
+        const idx = readyEpisodes.findIndex(e => e.id === currentPid);
+        prevEpBtn.disabled = idx <= 0;
+        nextEpBtn.disabled = idx < 0 || idx >= readyEpisodes.length - 1;
       }
+
+      epSelect.addEventListener('change', () => {
+        if (epSelect.value && epSelect.value !== currentPid) loadEpisode(epSelect.value);
+      });
+      prevEpBtn.addEventListener('click', () => {
+        const idx = readyEpisodes.findIndex(e => e.id === currentPid);
+        if (idx > 0) loadEpisode(readyEpisodes[idx - 1].id);
+      });
+      nextEpBtn.addEventListener('click', () => {
+        const idx = readyEpisodes.findIndex(e => e.id === currentPid);
+        if (idx >= 0 && idx < readyEpisodes.length - 1) loadEpisode(readyEpisodes[idx + 1].id);
+      });
 
       async function loadEpisode(pid) {
         currentPid = pid;
