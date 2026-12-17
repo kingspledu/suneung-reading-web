@@ -20,809 +20,548 @@
       "kind": "ACTING",
       "image": "media/webtoon/p011_logic_husserl/acting/b002.webp",
       "startSec": 3.95,
-      "endSec": 6.83,
+      "endSec": 9.19,
       "title": "2컷 · 🎬 웹툰 · 아빠",
-      "caption": "아빠 / 나 진짜 도저히 못해 먹겠어"
+      "caption": "아빠 / 나 진짜 도저히 못해 먹겠어 / 머리 다 쥐어뜯었어, 지금"
     },
     {
       "index": 3,
       "kind": "ACTING",
       "image": "media/webtoon/p011_logic_husserl/acting/b003.webp",
-      "startSec": 6.83,
+      "startSec": 9.19,
       "endSec": 14.67,
-      "title": "3컷 · 🎬 웹툰 · 머리 다 쥐어뜯었어, 지금",
-      "caption": "머리 다 쥐어뜯었어, 지금 / 아니 나 이놈의 논리학이라는 걸 진짜 도저히 못 하겠다고 / 아니 논리가 나 밥 먹여줘? 어?"
+      "title": "3컷 · 🎬 웹툰 · 아니 나 이놈의 논리학이라는 걸 진짜 도저히 못 하",
+      "caption": "아니 나 이놈의 논리학이라는 걸 진짜 도저히 못 하겠다고 / 아니 논리가 나 밥 먹여줘? 어?"
     },
     {
       "index": 4,
       "kind": "ACTING",
       "image": "media/webtoon/p011_logic_husserl/acting/b004.webp",
       "startSec": 14.67,
-      "endSec": 18.51,
+      "endSec": 16.35,
       "title": "4컷 · 🎬 웹툰 · 논리가 나한테 치킨을 사 주냐고",
-      "caption": "논리가 나한테 치킨을 사 주냐고 / 허, 아이고 깜짝이야"
+      "caption": "논리가 나한테 치킨을 사 주냐고"
     },
     {
       "index": 5,
       "kind": "ACTING",
       "image": "media/webtoon/p011_logic_husserl/acting/b005.webp",
-      "startSec": 18.51,
-      "endSec": 23.33,
-      "title": "5컷 · 🎬 웹툰 · 우리 미니미니야",
-      "caption": "우리 미니미니야 / 신문 보는데 왜 또 거실 소파에서 데굴데굴 구르면서"
+      "startSec": 16.35,
+      "endSec": 25.21,
+      "title": "5컷 · 🎬 웹툰 · 허, 아이고 깜짝이야",
+      "caption": "허, 아이고 깜짝이야 / 우리 미니미니야 / 신문 보는데 왜 또 거실 소파에서 데굴데굴 구르면서 / 온갖 호들갑을 떨고 그래?"
     },
     {
       "index": 6,
       "kind": "ACTING",
       "image": "media/webtoon/p011_logic_husserl/acting/b006.webp",
-      "startSec": 23.33,
-      "endSec": 27.47,
-      "title": "6컷 · 🎬 웹툰 · 온갖 호들갑을 떨고 그래?",
-      "caption": "온갖 호들갑을 떨고 그래? / 논리학이 당장 밥은 못 먹여줘도"
+      "startSec": 25.21,
+      "endSec": 32.55,
+      "title": "6컷 · 🎬 웹툰 · 논리학이 당장 밥은 못 먹여줘도",
+      "caption": "논리학이 당장 밥은 못 먹여줘도 / 적어도 네가 밥 먹을 때 / 말도 안 되는 헛소리 하는 건 완벽하게 막아줄 수 있단다"
     },
     {
       "index": 7,
       "kind": "ACTING",
       "image": "media/webtoon/p011_logic_husserl/acting/b007.webp",
-      "startSec": 27.47,
-      "endSec": 34.07,
-      "title": "7컷 · 🎬 웹툰 · 적어도 네가 밥 먹을 때",
-      "caption": "적어도 네가 밥 먹을 때 / 말도 안 되는 헛소리 하는 건 완벽하게 막아줄 수 있단다 / 뭐? 헛소리?"
+      "startSec": 32.55,
+      "endSec": 39.33,
+      "title": "7컷 · 🎬 웹툰 · 뭐? 헛소리?",
+      "caption": "뭐? 헛소리? / 아니 아빠, 지금 내가 평소에 헛소리를 한다는 거야 뭐야 / 나 완전 논리적인 사람이거든?"
     },
     {
       "index": 8,
-      "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b009.webp",
-      "startSec": 34.07,
-      "endSec": 39.33,
-      "title": "8컷 · 🎬 웹툰 · 아니 아빠, 지금 내가 평소에 헛소리를 한다는 거야",
-      "caption": "아니 아빠, 지금 내가 평소에 헛소리를 한다는 거야 뭐야 / 나 완전 논리적인 사람이거든?"
-    },
-    {
-      "index": 9,
       "kind": "SLIDE",
       "image": "media/webtoon/p011_logic_husserl/slides/SL02.webp",
       "startSec": 39.33,
       "endSec": 49.37,
-      "title": "9컷 · 📊 슬라이드 · 논리학의 본질 — 사고의 오류를 피하는 학문",
+      "title": "8컷 · 📊 슬라이드 · 논리학의 본질 — 사고의 오류를 피하는 학문",
       "caption": "그래 그래 우리 딸 아주 논리적이지 / 그런데 사실 이 논리학이라는 게 / 우리가 사고하는 과정에서 생기는 오류를 피하기 위한 / 아주 훌륭한 학문이거든"
     },
     {
-      "index": 10,
+      "index": 9,
       "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b010.webp",
+      "image": "media/webtoon/p011_logic_husserl/acting/b009.webp",
       "startSec": 49.37,
-      "endSec": 53.39,
-      "title": "10컷 · 🎬 웹툰 · 어, 오류?",
-      "caption": "어, 오류? / 아빠 오늘 저녁 메뉴 오류야?"
+      "endSec": 61.98,
+      "title": "9컷 · 🎬 웹툰 · 어, 오류?",
+      "caption": "어, 오류? / 아빠 오늘 저녁 메뉴 오류야? / 오리고기에 우유 마시는 거야? / 와 대박 / 나 오리 훈제 완전 좋아하는데, 거기에 우유를 싹 / 어휴, 내가 진짜 못 산다"
+    },
+    {
+      "index": 10,
+      "kind": "SLIDE",
+      "image": "media/webtoon/p011_logic_husserl/slides/SL03.webp",
+      "startSec": 61.98,
+      "endSec": 74.92,
+      "title": "10컷 · 📊 슬라이드 · 핵심 어휘 · 오류(誤謬) 한자 어원",
+      "caption": "오리고기에 우유가 아니라 이 푼수야 / 그 오류 할 때 오 자가 그릇될 오 자에 / 류 자가 그르칠 류 자를 쓰거든 / 그러니까 바르지 못한 추리나 잘못된 생각을 뜻하는 거야 / 오리고기가 왜 나와 거기서"
     },
     {
       "index": 11,
       "kind": "ACTING",
       "image": "media/webtoon/p011_logic_husserl/acting/b012.webp",
-      "startSec": 53.39,
-      "endSec": 55.77,
-      "title": "11컷 · 🎬 웹툰 · 오리고기에 우유 마시는 거야?",
-      "caption": "오리고기에 우유 마시는 거야? / 와 대박"
+      "startSec": 74.92,
+      "endSec": 88.35,
+      "title": "11컷 · 🎬 웹툰 · 아 뭐야",
+      "caption": "아 뭐야 / 먹는 거 아니었어 / 괜히 설렜잖아. 한자는 또 왜 이렇게 어려워, 진짜 / 오늘 아빠가 철학 1타 강사로 빙의해서 / 우리 딸한테 논리학의 끝판왕까지"
     },
     {
       "index": 12,
       "kind": "ACTING",
       "image": "media/webtoon/p011_logic_husserl/acting/b013.webp",
-      "startSec": 55.77,
-      "endSec": 61.98,
-      "title": "12컷 · 🎬 웹툰 · 나 오리 훈제 완전 좋아하는데, 거기에 우유를 싹",
-      "caption": "나 오리 훈제 완전 좋아하는데, 거기에 우유를 싹 / 어휴, 내가 진짜 못 산다"
+      "startSec": 88.35,
+      "endSec": 100.83,
+      "title": "12컷 · 🎬 웹툰 · 아주 명쾌하게 쫙 알려줄 테니까",
+      "caption": "아주 명쾌하게 쫙 알려줄 테니까 / 소파에서 일어나서 똑바로 앉아봐 / 아 진짜? 1타 강사? / 좋아, 그럼 수강료는 이따 야식으로 퉁치는 거다, 콜? / 그래 알았어"
     },
     {
       "index": 13,
-      "kind": "SLIDE",
-      "image": "media/webtoon/p011_logic_husserl/slides/SL03.webp",
-      "startSec": 61.98,
-      "endSec": 74.92,
-      "title": "13컷 · 📊 슬라이드 · 핵심 어휘 · 오류(誤謬) 한자 어원",
-      "caption": "오리고기에 우유가 아니라 이 푼수야 / 그 오류 할 때 오 자가 그릇될 오 자에 / 류 자가 그르칠 류 자를 쓰거든 / 그러니까 바르지 못한 추리나 잘못된 생각을 뜻하는 거야 / 오리고기가 왜 나와 거기서"
+      "kind": "ACTING",
+      "image": "media/webtoon/p011_logic_husserl/acting/b014.webp",
+      "startSec": 100.83,
+      "endSec": 110.64,
+      "title": "13컷 · 🎬 웹툰 · 자 일단 논리학이 뭔지 알았으니까",
+      "caption": "자 일단 논리학이 뭔지 알았으니까 / 이게 역사적으로 어떻게 발전해왔는지 / 그 구체적인 방법론을 한번 짚어보자고"
     },
     {
       "index": 14,
-      "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b014.webp",
-      "startSec": 74.92,
-      "endSec": 78.78,
-      "title": "14컷 · 🎬 웹툰 · 아 뭐야",
-      "caption": "아 뭐야 / 먹는 거 아니었어"
-    },
-    {
-      "index": 15,
-      "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b016.webp",
-      "startSec": 78.78,
-      "endSec": 85.71,
-      "title": "15컷 · 🎬 웹툰 · 괜히 설렜잖아. 한자는 또 왜 이렇게 어려워, 진짜",
-      "caption": "괜히 설렜잖아. 한자는 또 왜 이렇게 어려워, 진짜 / 오늘 아빠가 철학 1타 강사로 빙의해서"
-    },
-    {
-      "index": 16,
-      "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b017.webp",
-      "startSec": 85.71,
-      "endSec": 91.47,
-      "title": "16컷 · 🎬 웹툰 · 우리 딸한테 논리학의 끝판왕까지",
-      "caption": "우리 딸한테 논리학의 끝판왕까지 / 아주 명쾌하게 쫙 알려줄 테니까"
-    },
-    {
-      "index": 17,
-      "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b018.webp",
-      "startSec": 91.47,
-      "endSec": 98.81,
-      "title": "17컷 · 🎬 웹툰 · 소파에서 일어나서 똑바로 앉아봐",
-      "caption": "소파에서 일어나서 똑바로 앉아봐 / 아 진짜? 1타 강사? / 좋아, 그럼 수강료는 이따 야식으로 퉁치는 거다, 콜?"
-    },
-    {
-      "index": 18,
-      "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b019.webp",
-      "startSec": 98.81,
-      "endSec": 104.71,
-      "title": "18컷 · 🎬 웹툰 · 그래 알았어",
-      "caption": "그래 알았어 / 자 일단 논리학이 뭔지 알았으니까"
-    },
-    {
-      "index": 19,
-      "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b021.webp",
-      "startSec": 104.71,
-      "endSec": 110.64,
-      "title": "19컷 · 🎬 웹툰 · 이게 역사적으로 어떻게 발전해왔는지",
-      "caption": "이게 역사적으로 어떻게 발전해왔는지 / 그 구체적인 방법론을 한번 짚어보자고"
-    },
-    {
-      "index": 20,
       "kind": "SLIDE",
       "image": "media/webtoon/p011_logic_husserl/slides/SL04.webp",
       "startSec": 110.64,
       "endSec": 132.3,
-      "title": "20컷 · 📊 슬라이드 · 고대 그리스 아리스토텔레스와 형식 논리학의 탄생",
+      "title": "14컷 · 📊 슬라이드 · 고대 그리스 아리스토텔레스와 형식 논리학의 탄생",
       "caption": "고대 그리스의 아리스토텔레스 알지 / 그 양반이 체계화한 형식 논리학이라는 게 있어 / 아리스토텔레스 아 그 수염 길고 맨날 / 뭐 생각하는 그 할아버지 형식 논리학은 또 뭐야 / 뭐 양복 쫙 빼입고 격식 차리는 그런 논리야 / 아니 그 형식이 아니라 이 형식 논리학의 핵심은"
     },
     {
-      "index": 21,
+      "index": 15,
       "kind": "SLIDE",
       "image": "media/webtoon/p011_logic_husserl/slides/SL05.webp",
       "startSec": 132.3,
       "endSec": 157.3,
-      "title": "21컷 · 📊 슬라이드 · 핵심 어휘 · 타당(妥當) & 발전(發展) 한자 어원",
+      "title": "15컷 · 📊 슬라이드 · 핵심 어휘 · 타당(妥當) & 발전(發展) 한자 어원",
       "caption": "우리가 하는 주장의 논리적 타당성을 분석하는 거야 / 내용보다는 그 주장의 뼈대를 보는 거지 / 타당? 타당이라고 했어? / 아빠 나 지금 빠따로 타당하고 때린다는 거야? / 나 아직 아무 짓도 안 했는데 / 아이고, 우리 딸 상상력 하나는 진짜 끝내준다 / 때리는 게 아니라 이 녀석아 / 온당할 타 자에 마땅할 당 자를 써서"
     },
     {
-      "index": 22,
+      "index": 16,
+      "kind": "ACTING",
+      "image": "media/webtoon/p011_logic_husserl/acting/b019.webp",
+      "startSec": 157.3,
+      "endSec": 181.94,
+      "title": "16컷 · 🎬 웹툰 · 사물의 이치에 딱 맞는다는 뜻이야",
+      "caption": "사물의 이치에 딱 맞는다는 뜻이야 / 그리고 방금 아빠가 말한 발전이라는 단어도 / 필 발 자에 펼 전 자를 써서 더 높은 단계로 나아간다는 뜻이고 / 아하 온당하고 마땅하다 / 오케이 접수했어 / 그럼 형식 논리학 안에는 어떤 게 있는데 / 가장 대표적인 체계가 두 가지가 있는데 / 첫 번째가 바로 명제 논리야 / 명제?"
+    },
+    {
+      "index": 17,
+      "kind": "ACTING",
+      "image": "media/webtoon/p011_logic_husserl/acting/b021.webp",
+      "startSec": 181.94,
+      "endSec": 190.36,
+      "title": "17컷 · 🎬 웹툰 · 헐 대박! 아빠, 명란젓 제육볶음 말하는 거지?",
+      "caption": "헐 대박! 아빠, 명란젓 제육볶음 말하는 거지? / 와 나 명란젓 제육볶음 진짜 너무 먹고 싶었는데 / 침 나온다, 추릅"
+    },
+    {
+      "index": 18,
       "kind": "ACTING",
       "image": "media/webtoon/p011_logic_husserl/acting/b022.webp",
-      "startSec": 157.3,
-      "endSec": 163.48,
-      "title": "22컷 · 🎬 웹툰 · 사물의 이치에 딱 맞는다는 뜻이야",
-      "caption": "사물의 이치에 딱 맞는다는 뜻이야 / 그리고 방금 아빠가 말한 발전이라는 단어도"
+      "startSec": 190.36,
+      "endSec": 200.64,
+      "title": "18컷 · 🎬 웹툰 · 야 이 녀석아",
+      "caption": "야 이 녀석아 / 제발 기승전 먹는 걸로 좀 끝내지 마 / 명란젓이 아니라 이름 명 자에 제목 제 자를 쓰는 명제라고"
     },
     {
-      "index": 23,
+      "index": 19,
       "kind": "ACTING",
       "image": "media/webtoon/p011_logic_husserl/acting/b023.webp",
-      "startSec": 163.48,
-      "endSec": 170.98,
-      "title": "23컷 · 🎬 웹툰 · 필 발 자에 펼 전 자를 써서 더 높은 단계로 나아",
-      "caption": "필 발 자에 펼 전 자를 써서 더 높은 단계로 나아간다는 뜻이고 / 아하 온당하고 마땅하다"
-    },
-    {
-      "index": 24,
-      "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b024.webp",
-      "startSec": 170.98,
-      "endSec": 178.0,
-      "title": "24컷 · 🎬 웹툰 · 오케이 접수했어",
-      "caption": "오케이 접수했어 / 그럼 형식 논리학 안에는 어떤 게 있는데 / 가장 대표적인 체계가 두 가지가 있는데"
-    },
-    {
-      "index": 25,
-      "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b026.webp",
-      "startSec": 178.0,
-      "endSec": 181.94,
-      "title": "25컷 · 🎬 웹툰 · 첫 번째가 바로 명제 논리야",
-      "caption": "첫 번째가 바로 명제 논리야 / 명제?"
-    },
-    {
-      "index": 26,
-      "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b027.webp",
-      "startSec": 181.94,
-      "endSec": 189.38,
-      "title": "26컷 · 🎬 웹툰 · 헐 대박! 아빠, 명란젓 제육볶음 말하는 거지?",
-      "caption": "헐 대박! 아빠, 명란젓 제육볶음 말하는 거지? / 와 나 명란젓 제육볶음 진짜 너무 먹고 싶었는데"
-    },
-    {
-      "index": 27,
-      "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b028.webp",
-      "startSec": 189.38,
-      "endSec": 195.22,
-      "title": "27컷 · 🎬 웹툰 · 침 나온다, 추릅",
-      "caption": "침 나온다, 추릅 / 야 이 녀석아 / 제발 기승전 먹는 걸로 좀 끝내지 마"
-    },
-    {
-      "index": 28,
-      "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b030.webp",
-      "startSec": 195.22,
-      "endSec": 204.78,
-      "title": "28컷 · 🎬 웹툰 · 명란젓이 아니라 이름 명 자에 제목 제 자를 쓰는 ",
-      "caption": "명란젓이 아니라 이름 명 자에 제목 제 자를 쓰는 명제라고 / 참과 거짓을 명확하게 판단할 수 있는 하나의 문장을 말하는 거야"
-    },
-    {
-      "index": 29,
-      "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b031.webp",
-      "startSec": 204.78,
+      "startSec": 200.64,
       "endSec": 209.24,
-      "title": "29컷 · 🎬 웹툰 · 아, 명란젓이 아니라고?",
-      "caption": "아, 명란젓이 아니라고? / 실망인데"
+      "title": "19컷 · 🎬 웹툰 · 참과 거짓을 명확하게 판단할 수 있는 하나의 문장을",
+      "caption": "참과 거짓을 명확하게 판단할 수 있는 하나의 문장을 말하는 거야 / 아, 명란젓이 아니라고? / 실망인데"
     },
     {
-      "index": 30,
+      "index": 20,
       "kind": "SLIDE",
       "image": "media/webtoon/p011_logic_husserl/slides/SL06.webp",
       "startSec": 209.24,
       "endSec": 221.14,
-      "title": "30컷 · 📊 슬라이드 · 명제(命題)의 개념과 명제 논리의 원리",
+      "title": "20컷 · 📊 슬라이드 · 명제(命題)의 개념과 명제 논리의 원리",
       "caption": "그럼 명제는 그냥 참인지 거짓인지만 따지는 문장이라는 거네 / 그렇지 / 그런데 이 명제 논리에서는 문장 전체를 쪼개지 않고 / 그냥 하나의 덩어리로 봐"
     },
     {
-      "index": 31,
+      "index": 21,
       "kind": "SLIDE",
       "image": "media/webtoon/p011_logic_husserl/slides/SL07.webp",
       "startSec": 221.14,
       "endSec": 244.48,
-      "title": "31컷 · 📊 슬라이드 · 핵심 어휘 · 연결어(連結語)와 명제 논리의 한계",
+      "title": "21컷 · 📊 슬라이드 · 핵심 어휘 · 연결어(連結語)와 명제 논리의 한계",
       "caption": "그리고 그 문장들을 '그리고', '또는', '만약 뭐뭐라면' / 같은 연결어로 결합해서 전체 주장의 참과 거짓을 따지는 거야 / 연결어? / 뭐 기차 연결하듯이 문장들을 칙칙폭폭 묶어준다는 거야? / 오 우리 딸 비유 좋은데 / 맞아, 이을 연 자에 맺을 결 자, 그리고 말씀 어 자를 써서 문장을 이어주는 말이지"
     },
     {
-      "index": 32,
+      "index": 22,
       "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b033.webp",
+      "image": "media/webtoon/p011_logic_husserl/acting/b027.webp",
       "startSec": 244.48,
-      "endSec": 252.02,
-      "title": "32컷 · 🎬 웹툰 · 그런데 이 명제 논리만으로는 세상을 분석하는 데 한",
-      "caption": "그런데 이 명제 논리만으로는 세상을 분석하는 데 한계가 있거든 / 그래서 나온 두 번째 체계가 바로 술어 논리야"
-    },
-    {
-      "index": 33,
-      "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b034.webp",
-      "startSec": 252.02,
-      "endSec": 254.96,
-      "title": "33컷 · 🎬 웹툰 · 술어?",
-      "caption": "술어? / 이번엔 또 뭔데?"
-    },
-    {
-      "index": 34,
-      "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b035.webp",
-      "startSec": 254.96,
       "endSec": 257.52,
-      "title": "34컷 · 🎬 웹툰 · 술 먹고 하는 말이야?",
-      "caption": "술 먹고 하는 말이야? / 취중진담 논리인가?"
+      "title": "22컷 · 🎬 웹툰 · 그런데 이 명제 논리만으로는 세상을 분석하는 데 한",
+      "caption": "그런데 이 명제 논리만으로는 세상을 분석하는 데 한계가 있거든 / 그래서 나온 두 번째 체계가 바로 술어 논리야 / 술어? / 이번엔 또 뭔데? / 술 먹고 하는 말이야? / 취중진담 논리인가?"
     },
     {
-      "index": 35,
+      "index": 23,
       "kind": "SLIDE",
       "image": "media/webtoon/p011_logic_husserl/slides/SL08.webp",
       "startSec": 257.52,
       "endSec": 274.54,
-      "title": "35컷 · 📊 슬라이드 · 2. 술어 논리(Predicate Logic) & 분석(分析) 한자 어원",
+      "title": "23컷 · 📊 슬라이드 · 2. 술어 논리(Predicate Logic) & 분석(分析) 한자 어원",
       "caption": "하, 이 녀석이 진짜 / 술어 논리는 문장을 명제 논리처럼 통째로 보는 게 아니라 / 주어와 서술어로 더 세밀하게 분석하는 체계야 / 여기서 분석은 나눌 분 자에 쪼갤 석 자를 써서 / 아주 잘게 쪼개서 본다는 거지 / 쪼개는다고?"
     },
     {
-      "index": 36,
+      "index": 24,
       "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b037.webp",
+      "image": "media/webtoon/p011_logic_husserl/acting/b030.webp",
       "startSec": 274.54,
       "endSec": 279.6,
-      "title": "36컷 · 🎬 웹툰 · 문장을 어떻게 쪼개는데?",
+      "title": "24컷 · 🎬 웹툰 · 문장을 어떻게 쪼개는데?",
       "caption": "문장을 어떻게 쪼개는데? / 들어봐 / '영호는 야구 선수이다'"
     },
     {
-      "index": 37,
+      "index": 25,
       "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b038.webp",
+      "image": "media/webtoon/p011_logic_husserl/acting/b031.webp",
       "startSec": 279.6,
-      "endSec": 284.2,
-      "title": "37컷 · 🎬 웹툰 · 라는 문장과",
-      "caption": "라는 문장과 / '지호는 야구 선수이다'라는 두 문장이 있다고 쳐 봐"
-    },
-    {
-      "index": 38,
-      "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b039.webp",
-      "startSec": 284.2,
       "endSec": 291.34,
-      "title": "38컷 · 🎬 웹툰 · 명제 논리에서는 이 두 문장이 완전 남남이거든",
-      "caption": "명제 논리에서는 이 두 문장이 완전 남남이거든 / 그냥 A 문장, B 문장 이렇게 취급해 / 완전 생판 모르는 남이라고?"
+      "title": "25컷 · 🎬 웹툰 · 라는 문장과",
+      "caption": "라는 문장과 / '지호는 야구 선수이다'라는 두 문장이 있다고 쳐 봐 / 명제 논리에서는 이 두 문장이 완전 남남이거든 / 그냥 A 문장, B 문장 이렇게 취급해 / 완전 생판 모르는 남이라고?"
     },
     {
-      "index": 39,
+      "index": 26,
       "kind": "SLIDE",
       "image": "media/webtoon/p011_logic_husserl/slides/SL09.webp",
       "startSec": 291.34,
       "endSec": 306.38,
-      "title": "39컷 · 📊 슬라이드 · 명제 논리 vs 술어 논리 핵심 비교 (야구선수 예시)",
+      "title": "26컷 · 📊 슬라이드 · 명제 논리 vs 술어 논리 핵심 비교 (야구선수 예시)",
       "caption": "응? 둘 다 야구 선수잖아 / 그렇지! 바로 그거야 / 우리 미니미니가 방금 한 그 생각이 바로 술어 논리야 / 주어는 영호와 지호로 다르지만 / 둘 다 야구 선수라는 서술어를 공유하잖아 / 이렇게 문장을 쪼개 보면"
     },
     {
-      "index": 40,
+      "index": 27,
       "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b041.webp",
+      "image": "media/webtoon/p011_logic_husserl/acting/b034.webp",
       "startSec": 306.38,
-      "endSec": 311.28,
-      "title": "40컷 · 🎬 웹툰 · 둘 사이에 공통된 관계를 싹 포착할 수 있는 거지",
-      "caption": "둘 사이에 공통된 관계를 싹 포착할 수 있는 거지 / 와 나 방금 약간 천재 같았어"
-    },
-    {
-      "index": 41,
-      "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b042.webp",
-      "startSec": 311.28,
       "endSec": 317.34,
-      "title": "41컷 · 🎬 웹툰 · 나도 모르게 술어 논리를 마스터해 버렸네",
-      "caption": "나도 모르게 술어 논리를 마스터해 버렸네 / 아빠 나 좀 짱인 듯 / 그래 그래 우리 딸 짱이다"
+      "title": "27컷 · 🎬 웹툰 · 둘 사이에 공통된 관계를 싹 포착할 수 있는 거지",
+      "caption": "둘 사이에 공통된 관계를 싹 포착할 수 있는 거지 / 와 나 방금 약간 천재 같았어 / 나도 모르게 술어 논리를 마스터해 버렸네 / 아빠 나 좀 짱인 듯 / 그래 그래 우리 딸 짱이다"
     },
     {
-      "index": 42,
+      "index": 28,
       "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b043.webp",
+      "image": "media/webtoon/p011_logic_husserl/acting/b035.webp",
       "startSec": 317.34,
-      "endSec": 328.58,
-      "title": "42컷 · 🎬 웹툰 · 자, 그럼 형식 논리학이 문장을 어떻게 분석하는지 ",
-      "caption": "자, 그럼 형식 논리학이 문장을 어떻게 분석하는지 알았지? / 그런데 이 논리학이 목숨처럼 지키는 절대 원칙이 하나 있거든 / 그게 뭔지 알아?"
-    },
-    {
-      "index": 43,
-      "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b045.webp",
-      "startSec": 328.58,
       "endSec": 333.32,
-      "title": "43컷 · 🎬 웹툰 · 목숨처럼 지킨다고?",
-      "caption": "목숨처럼 지킨다고? / 뭐지 일찍 자고 일찍 일어나기 이런 건가?"
+      "title": "28컷 · 🎬 웹툰 · 자, 그럼 형식 논리학이 문장을 어떻게 분석하는지 ",
+      "caption": "자, 그럼 형식 논리학이 문장을 어떻게 분석하는지 알았지? / 그런데 이 논리학이 목숨처럼 지키는 절대 원칙이 하나 있거든 / 그게 뭔지 알아? / 목숨처럼 지킨다고? / 뭐지 일찍 자고 일찍 일어나기 이런 건가?"
     },
     {
-      "index": 44,
+      "index": 29,
       "kind": "SLIDE",
       "image": "media/webtoon/p011_logic_husserl/slides/SL10.webp",
       "startSec": 333.32,
       "endSec": 340.2,
-      "title": "44컷 · 📊 슬라이드 · 형식 논리학의 절대 원칙 — 구조적 일관성과 무모순성",
+      "title": "29컷 · 📊 슬라이드 · 형식 논리학의 절대 원칙 — 구조적 일관성과 무모순성",
       "caption": "형식 논리학의 핵심은 / 바로 전제와 결론의 구조적 일관성 / 즉 무모순성이라는 거야"
     },
     {
-      "index": 45,
+      "index": 30,
       "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b046.webp",
+      "image": "media/webtoon/p011_logic_husserl/acting/b037.webp",
       "startSec": 340.2,
-      "endSec": 344.44,
-      "title": "45컷 · 🎬 웹툰 · 엥? 전제?",
-      "caption": "엥? 전제? / 아빠 나 독립하게 전세금 내주게?"
+      "endSec": 345.36,
+      "title": "30컷 · 🎬 웹툰 · 엥? 전제?",
+      "caption": "엥? 전제? / 아빠 나 독립하게 전세금 내주게? / 와 아빠 최고"
     },
     {
-      "index": 46,
+      "index": 31,
       "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b048.webp",
-      "startSec": 344.44,
-      "endSec": 347.0,
-      "title": "46컷 · 🎬 웹툰 · 와 아빠 최고",
-      "caption": "와 아빠 최고 / 근데 일관성은 또 뭐야"
-    },
-    {
-      "index": 47,
-      "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b049.webp",
-      "startSec": 347.0,
+      "image": "media/webtoon/p011_logic_husserl/acting/b038.webp",
+      "startSec": 345.36,
       "endSec": 352.28,
-      "title": "47컷 · 🎬 웹툰 · 하루에 관자를 한 개씩 꾸준히 먹는 성질 뭐 그런 ",
-      "caption": "하루에 관자를 한 개씩 꾸준히 먹는 성질 뭐 그런 거야? / 나 관자 버터구이 좋아하는데"
+      "title": "31컷 · 🎬 웹툰 · 근데 일관성은 또 뭐야",
+      "caption": "근데 일관성은 또 뭐야 / 하루에 관자를 한 개씩 꾸준히 먹는 성질 뭐 그런 거야? / 나 관자 버터구이 좋아하는데"
     },
     {
-      "index": 48,
+      "index": 32,
       "kind": "SLIDE",
       "image": "media/webtoon/p011_logic_husserl/slides/SL11.webp",
       "startSec": 352.28,
       "endSec": 373.98,
-      "title": "48컷 · 📊 슬라이드 · 핵심 어휘 · 전제(前提) & 일관성(一貫性) 한자 어원",
+      "title": "32컷 · 📊 슬라이드 · 핵심 어휘 · 전제(前提) & 일관성(一貫性) 한자 어원",
       "caption": "하 나 진짜 뒷목을 잡는다 잡아 / 전세금이 아니라 / 앞 전 자에 내세울 제 자를 써서 / 결론의 기초가 되는 판단이라는 뜻이야 / 그리고 일관성은 / 한 일 자에 꿸 관 자, 성질 성 자를 써서 / 하나의 태도나 상태를 끝까지 한결같이 유지하는 성질이지 / 관자 버터구이가 왜 나와"
     },
     {
-      "index": 49,
+      "index": 33,
       "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b051.webp",
+      "image": "media/webtoon/p011_logic_husserl/acting/b042.webp",
       "startSec": 373.98,
-      "endSec": 378.94,
-      "title": "49컷 · 🎬 웹툰 · 아, 한결같다고? 오케이 오케이",
-      "caption": "아, 한결같다고? 오케이 오케이 / 근데 무모순성은 무슨 뜻이야?"
-    },
-    {
-      "index": 50,
-      "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b052.webp",
-      "startSec": 378.94,
       "endSec": 381.42,
-      "title": "50컷 · 🎬 웹툰 · 모순이 없다는 건가?",
-      "caption": "모순이 없다는 건가? / 정확해"
+      "title": "33컷 · 🎬 웹툰 · 아, 한결같다고? 오케이 오케이",
+      "caption": "아, 한결같다고? 오케이 오케이 / 근데 무모순성은 무슨 뜻이야? / 모순이 없다는 건가? / 정확해"
     },
     {
-      "index": 51,
+      "index": 34,
       "kind": "SLIDE",
       "image": "media/webtoon/p011_logic_husserl/slides/SL12.webp",
       "startSec": 381.42,
       "endSec": 400.38,
-      "title": "51컷 · 📊 슬라이드 · 무모순성(無矛盾性) & 상반(相反)의 법칙",
+      "title": "34컷 · 📊 슬라이드 · 무모순성(無矛盾性) & 상반(相反)의 법칙",
       "caption": "'A이다'와 'A가 아니다'라는 서로 상반되는 명제가 / 동시에 성립할 수 없다는 거야 / 서로 상 자에 반대할 반 자를 써서 상반된다고 하지 / 즉 앞뒤가 안 맞는 말이 동시에 존재할 수 없다는 게 / 형식 논리학의 절대 규칙이야 / 아 그러니까 모순만 없으면 무조건 오케이라는 거네"
     },
     {
-      "index": 52,
+      "index": 35,
       "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b053.webp",
+      "image": "media/webtoon/p011_logic_husserl/acting/b045.webp",
       "startSec": 400.38,
-      "endSec": 402.38,
-      "title": "52컷 · 🎬 웹툰 · 그거 완전 쉽잖아",
-      "caption": "그거 완전 쉽잖아 / 쉽지"
+      "endSec": 416.06,
+      "title": "35컷 · 🎬 웹툰 · 그거 완전 쉽잖아",
+      "caption": "그거 완전 쉽잖아 / 쉽지 / 그런데 바로 거기에 엄청난 함정이 숨어있어 / 형식 논리학에서는 / 전제가 현실 세계에서 완전히 뻥이고 거짓말이어도 / 그 논리 구조만 규칙에 맞고 모순이 없으면 / 그게 타당하다고 인정해버리거든"
     },
     {
-      "index": 53,
+      "index": 36,
       "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b054.webp",
-      "startSec": 402.38,
-      "endSec": 407.16,
-      "title": "53컷 · 🎬 웹툰 · 그런데 바로 거기에 엄청난 함정이 숨어있어",
-      "caption": "그런데 바로 거기에 엄청난 함정이 숨어있어 / 형식 논리학에서는"
-    },
-    {
-      "index": 54,
-      "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b055.webp",
-      "startSec": 407.16,
-      "endSec": 413.52,
-      "title": "54컷 · 🎬 웹툰 · 전제가 현실 세계에서 완전히 뻥이고 거짓말이어도",
-      "caption": "전제가 현실 세계에서 완전히 뻥이고 거짓말이어도 / 그 논리 구조만 규칙에 맞고 모순이 없으면"
-    },
-    {
-      "index": 55,
-      "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b056.webp",
-      "startSec": 413.52,
-      "endSec": 420.66,
-      "title": "55컷 · 🎬 웹툰 · 그게 타당하다고 인정해버리거든",
-      "caption": "그게 타당하다고 인정해버리거든 / 어 잠깐만 / 전제가 거짓이어도 된다고?"
-    },
-    {
-      "index": 56,
-      "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b058.webp",
-      "startSec": 420.66,
-      "endSec": 423.1,
-      "title": "56컷 · 🎬 웹툰 · 그럼 내가 하나 만들어 볼게",
-      "caption": "그럼 내가 하나 만들어 볼게 / 자"
-    },
-    {
-      "index": 57,
-      "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b059.webp",
-      "startSec": 423.1,
+      "image": "media/webtoon/p011_logic_husserl/acting/b046.webp",
+      "startSec": 416.06,
       "endSec": 427.9,
-      "title": "57컷 · 🎬 웹툰 · 전제:",
-      "caption": "전제: / 미니미니는 우주 최고 미녀다"
+      "title": "36컷 · 🎬 웹툰 · 어 잠깐만",
+      "caption": "어 잠깐만 / 전제가 거짓이어도 된다고? / 그럼 내가 하나 만들어 볼게 / 자 / 전제: / 미니미니는 우주 최고 미녀다"
     },
     {
-      "index": 58,
+      "index": 37,
       "kind": "SLIDE",
       "image": "media/webtoon/p011_logic_husserl/slides/SL13.webp",
       "startSec": 427.9,
       "endSec": 452.15,
-      "title": "58컷 · 📊 슬라이드 · 형식 논리학의 치명적 함정 — 거짓 전제도 '타당' 인정!",
+      "title": "37컷 · 📊 슬라이드 · 형식 논리학의 치명적 함정 — 거짓 전제도 '타당' 인정!",
       "caption": "결론: / 그러므로 차은우는 미니미니와 결혼해야 타당하다 / 야 이거 완전 모순 없고 완벽한 논리네 / 당장 식장 잡아야겠다 / 야 이 뻔뻔한 녀석아 / 네가 방금 한 그 말도 안 되는 억지가 / 바로 형식 논리학의 가장 큰 맹점이야 / 아니 왜 맹점이야 내 논리는 흠잡을 데가 없는데 / 현실에서는 완벽하게 거짓인 전제를 바탕으로"
     },
     {
-      "index": 59,
+      "index": 38,
       "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b060.webp",
+      "image": "media/webtoon/p011_logic_husserl/acting/b051.webp",
       "startSec": 452.15,
-      "endSec": 457.91,
-      "title": "59컷 · 🎬 웹툰 · 그냥 논리 규칙만 앵무새처럼 지켰다고 해서",
-      "caption": "그냥 논리 규칙만 앵무새처럼 지켰다고 해서 / 그걸 올바른 생각이라고 할 수 있을까?"
-    },
-    {
-      "index": 60,
-      "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b062.webp",
-      "startSec": 457.91,
-      "endSec": 463.91,
-      "title": "60컷 · 🎬 웹툰 · 아빠가 보기엔 전혀 아닌데",
-      "caption": "아빠가 보기엔 전혀 아닌데 / 치 / 아빠는 내 미모를 너무 과소평가해"
-    },
-    {
-      "index": 61,
-      "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b063.webp",
-      "startSec": 463.91,
-      "endSec": 469.42,
-      "title": "61컷 · 🎬 웹툰 · 아무튼",
-      "caption": "아무튼 / 그 규칙만 맞으면 장땡이라는 게 좀 이상하긴 하네 / 그렇지"
-    },
-    {
-      "index": 62,
-      "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b065.webp",
-      "startSec": 469.42,
       "endSec": 474.04,
-      "title": "62컷 · 🎬 웹툰 · 바로 그 근본적인 의문을 던진",
-      "caption": "바로 그 근본적인 의문을 던진 / 아주 위대한 철학자가 있어"
+      "title": "38컷 · 🎬 웹툰 · 그냥 논리 규칙만 앵무새처럼 지켰다고 해서",
+      "caption": "그냥 논리 규칙만 앵무새처럼 지켰다고 해서 / 그걸 올바른 생각이라고 할 수 있을까? / 아빠가 보기엔 전혀 아닌데 / 치 / 아빠는 내 미모를 너무 과소평가해 / 아무튼 / 그 규칙만 맞으면 장땡이라는 게 좀 이상하긴 하네 / 그렇지 / 바로 그 근본적인 의문을 던진 / 아주 위대한 철학자가 있어"
     },
     {
-      "index": 63,
+      "index": 39,
       "kind": "SLIDE",
       "image": "media/webtoon/p011_logic_husserl/slides/SL14.webp",
       "startSec": 474.04,
       "endSec": 499.04,
-      "title": "63컷 · 📊 슬라이드 · 현상학의 창시자 에드문트 후설(Edmund Husserl)의 등장!",
+      "title": "39컷 · 📊 슬라이드 · 현상학의 창시자 에드문트 후설(Edmund Husserl)의 등장!",
       "caption": "바로 현상학의 창시자인 / 에드문트 후설이야 / 후설 / 아 그건 진짜 안다 / 후추 뿌린 설렁탕 맞지? / 아 나 진짜 설렁탕에 깍두기 국물 부어서 / 확 먹고 싶네 / 미니미니야, 너는 진짜 / 먹방 유튜버를 했어야 해 / 후추 뿌린 설렁탕이 아니라 사람 이름이라고 / 후설이 혜성처럼 등장해서 이렇게 비판했어 / 형식 논리학은 도대체 왜 모순을 배제해야만"
     },
     {
-      "index": 64,
+      "index": 40,
       "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b066.webp",
+      "image": "media/webtoon/p011_logic_husserl/acting/b055.webp",
       "startSec": 499.04,
-      "endSec": 502.81,
-      "title": "64컷 · 🎬 웹툰 · 타당하다고 느끼는지",
-      "caption": "타당하다고 느끼는지 / 그 근거를 단 하나도 대지 못한다"
-    },
-    {
-      "index": 65,
-      "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b068.webp",
-      "startSec": 502.81,
       "endSec": 505.9,
-      "title": "65컷 · 🎬 웹툰 · 라고 말이야",
-      "caption": "라고 말이야 / 오, 설렁탕 아저씨 좀 멋있는데?"
+      "title": "40컷 · 🎬 웹툰 · 타당하다고 느끼는지",
+      "caption": "타당하다고 느끼는지 / 그 근거를 단 하나도 대지 못한다 / 라고 말이야 / 오, 설렁탕 아저씨 좀 멋있는데?"
     },
     {
-      "index": 66,
+      "index": 41,
       "kind": "SLIDE",
       "image": "media/webtoon/p011_logic_husserl/slides/SL15.webp",
       "startSec": 505.9,
       "endSec": 533.75,
-      "title": "66컷 · 📊 슬라이드 · 핵심 어휘 · 배제(排除) & 속성(屬性) 한자 어원",
+      "title": "41컷 · 📊 슬라이드 · 핵심 어휘 · 배제(排除) & 속성(屬性) 한자 어원",
       "caption": "근데 배제는 또 무슨 한자야 / 밀칠 배 자에 없앨 제 자를 써서 / 물리쳐서 없애 버린다는 뜻이지 / 아무튼 후설은 / 20세기 현상학이라는 철학을 창시했는데 / 여기서 아주 중요한 개념이 나와 / 바로 의미란 사물에 고정된 속성이 아니라는 거야 / 딸릴 속 자에 성질 성 자를 써서 속성이라고 해 / 사물의 속성이 아니라고? / 그럼 의미가 어디서 튀어나오는데"
     },
     {
-      "index": 67,
+      "index": 42,
       "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b069.webp",
+      "image": "media/webtoon/p011_logic_husserl/acting/b058.webp",
       "startSec": 533.75,
-      "endSec": 536.57,
-      "title": "67컷 · 🎬 웹툰 · 하늘에서 뚝 떨어져?",
-      "caption": "하늘에서 뚝 떨어져? / 아니지"
+      "endSec": 540.04,
+      "title": "42컷 · 🎬 웹툰 · 하늘에서 뚝 떨어져?",
+      "caption": "하늘에서 뚝 떨어져? / 아니지 / 바로 우리 인간의 의식에서 나오는 거야"
     },
     {
-      "index": 68,
+      "index": 43,
       "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b070.webp",
-      "startSec": 536.57,
+      "image": "media/webtoon/p011_logic_husserl/acting/b059.webp",
+      "startSec": 540.04,
       "endSec": 545.94,
-      "title": "68컷 · 🎬 웹툰 · 바로 우리 인간의 의식에서 나오는 거야",
-      "caption": "바로 우리 인간의 의식에서 나오는 거야 / 우리의 의식이 항상 어떤 대상을 향해서 적극적으로 의미를 부여하는 / 능동적인 주체라는 거지"
+      "title": "43컷 · 🎬 웹툰 · 우리의 의식이 항상 어떤 대상을 향해서 적극적으로 ",
+      "caption": "우리의 의식이 항상 어떤 대상을 향해서 적극적으로 의미를 부여하는 / 능동적인 주체라는 거지"
     },
     {
-      "index": 69,
+      "index": 44,
       "kind": "SLIDE",
       "image": "media/webtoon/p011_logic_husserl/slides/SL16.webp",
       "startSec": 545.94,
       "endSec": 570.44,
-      "title": "69컷 · 📊 슬라이드 · 후설 현상학의 핵심 — 의식의 '지향성(志向性)'",
+      "title": "44컷 · 📊 슬라이드 · 후설 현상학의 핵심 — 의식의 '지향성(志向性)'",
       "caption": "이걸 어려운 말로 지향성이라고 불러 / 지향성 / 그건 또 한자가 어떻게 되는데? / 아빠 오늘 완전 한자 사전이다 사전 / 뜻 지 자에 향할 향 자, 성질 성 자를 쓰지 / 의식이 텅 비어 있는 게 아니라 / 항상 무언가를 향해 뻗어나간다는 뜻이야 / 아 그러니까 내가 치킨을 딱 보고 / 와 저건 진짜 바삭하고 맛있고 아름다운 음식이다"
     },
     {
-      "index": 70,
+      "index": 45,
       "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b072.webp",
+      "image": "media/webtoon/p011_logic_husserl/acting/b062.webp",
       "startSec": 570.44,
       "endSec": 579.9,
-      "title": "70컷 · 🎬 웹툰 · 라고 내 의식이 의미를 쏴준다는 거네",
+      "title": "45컷 · 🎬 웹툰 · 라고 내 의식이 의미를 쏴준다는 거네",
       "caption": "라고 내 의식이 의미를 쏴준다는 거네 / 음, 예시가 또 치킨이긴 하지만 / 뭐 구조적으로는 아주 훌륭한 이해력이야"
     },
     {
-      "index": 71,
+      "index": 46,
       "kind": "SLIDE",
       "image": "media/webtoon/p011_logic_husserl/slides/SL17.webp",
       "startSec": 579.9,
       "endSec": 608.19,
-      "title": "71컷 · 📊 슬라이드 · 후설의 대안 — 선험적 논리학(先驗的 論理學)의 탄생",
+      "title": "46컷 · 📊 슬라이드 · 후설의 대안 — 선험적 논리학(先驗的 論理學)의 탄생",
       "caption": "그래서 후설이 내놓은 대안이 바로 선험적 논리학이야 / 선험? 착할 선 자야? / 아 착한 경험 / 무슨 주말에 쓰레기 줍고 독거노인 돕는 / 그런 봉사활동 논리학인가? / 나 봉사활동 점수 필요한데 / 아이고 우리 딸 기발하다 기발해 / 착할 선이 아니라 / 먼저 선 자에 경험할 험 자 / 그리고 성질 적 자를 써 / 그러니까 우리가 태어나서 뭔가 경험을 하기도 전에"
     },
     {
-      "index": 72,
+      "index": 47,
       "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b073.webp",
+      "image": "media/webtoon/p011_logic_husserl/acting/b065.webp",
       "startSec": 608.19,
       "endSec": 619.02,
-      "title": "72컷 · 🎬 웹툰 · 인간의 의식 속에 이미 선천적으로 딱 갖춰져 있는",
+      "title": "47컷 · 🎬 웹툰 · 인간의 의식 속에 이미 선천적으로 딱 갖춰져 있는",
       "caption": "인간의 의식 속에 이미 선천적으로 딱 갖춰져 있는 / 보편적인 인식 구조란 뜻이야 / 응? 경험하기도 전에 내 머리 속에 이미 다 세팅이 돼 있다고"
     },
     {
-      "index": 73,
+      "index": 48,
       "kind": "SLIDE",
       "image": "media/webtoon/p011_logic_husserl/slides/SL18.webp",
       "startSec": 619.02,
       "endSec": 640.38,
-      "title": "73컷 · 📊 슬라이드 · 초특급 비유 · 선험적 구조 = 스마트폰 기본 세팅(OS)",
+      "title": "48컷 · 📊 슬라이드 · 초특급 비유 · 선험적 구조 = 스마트폰 기본 세팅(OS)",
       "caption": "완전 최신형 스마트폰 샀을 때 / 기본 어플 깔려 있는 거랑 똑같네 / 와 미니미니야, 방금 그 비유 진짜 천재적인데? / 맞아 / 논리 규칙은 우리가 살면서 / 아 불은 뜨겁네 얼음은 차갑네 하고 / 경험을 반복해서 얻는 게 아니야 / 우리 의식의 그 선험적인 기본 세팅 구조에서 / 원래부터 비롯된다는 거지"
     },
     {
-      "index": 74,
+      "index": 49,
       "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b074.webp",
+      "image": "media/webtoon/p011_logic_husserl/acting/b068.webp",
       "startSec": 640.38,
       "endSec": 648.2,
-      "title": "74컷 · 🎬 웹툰 · 오, 나 진짜 폼 미쳤다",
+      "title": "49컷 · 🎬 웹툰 · 오, 나 진짜 폼 미쳤다",
       "caption": "오, 나 진짜 폼 미쳤다 / 그럼 그 기본 세팅 어플이 어떻게 작동하는 건데 / 내 머릿속에서 막 윙윙 돌아가?"
     },
     {
-      "index": 75,
+      "index": 50,
       "kind": "SLIDE",
       "image": "media/webtoon/p011_logic_husserl/slides/SL19.webp",
       "startSec": 648.2,
       "endSec": 682.7,
-      "title": "75컷 · 📊 슬라이드 · 핵심 개념 · 직관(直觀)과 삼각형 본질 파악",
+      "title": "50컷 · 📊 슬라이드 · 핵심 개념 · 직관(直觀)과 삼각형 본질 파악",
       "caption": "그 작동 원리의 핵심 열쇠가 바로 직관이야 / 직관? / 그거 나 알지 직장인 칼퇴 관람 / 아니면 나 저번에 차은우 콘서트 맨 앞줄에서 직관했잖아 / 내 두 눈으로 똑똑히 봤다고 / 어휴, 차은우 콘서트는 또 언제 갔어 / 그 직관이 아니라 후설이 말하는 직관은 / 단순한 감각이나 본능적인 느낌이 절대 아니야 / 언어나 기호에 도움 없이 우리 의식이 어떤 대상의 진짜 본질을 / 아주 직접적으로 꿰뚫어 보는 행위를 말해 / 꿰뚫어 본다고? / 엑스레이처럼? 무슨 초능력이야?"
     },
     {
-      "index": 76,
+      "index": 51,
       "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b075.webp",
+      "image": "media/webtoon/p011_logic_husserl/acting/b072.webp",
       "startSec": 682.7,
-      "endSec": 685.92,
-      "title": "76컷 · 🎬 웹툰 · 초능력이 아니라",
-      "caption": "초능력이 아니라 / 자 생각해봐"
-    },
-    {
-      "index": 77,
-      "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b077.webp",
-      "startSec": 685.92,
       "endSec": 691.5,
-      "title": "77컷 · 🎬 웹툰 · '삼각형은 세 변을 가진 도형이다'",
-      "caption": "'삼각형은 세 변을 가진 도형이다' / 라는 명제가 있어 / 우리가 이 말을 들을 때"
+      "title": "51컷 · 🎬 웹툰 · 초능력이 아니라",
+      "caption": "초능력이 아니라 / 자 생각해봐 / '삼각형은 세 변을 가진 도형이다' / 라는 명제가 있어 / 우리가 이 말을 들을 때"
     },
     {
-      "index": 78,
+      "index": 52,
       "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b078.webp",
+      "image": "media/webtoon/p011_logic_husserl/acting/b073.webp",
       "startSec": 691.5,
       "endSec": 697.84,
-      "title": "78컷 · 🎬 웹툰 · 그냥 삼각형이라는 글자를 기계적으로 조립해서 아는 ",
+      "title": "52컷 · 🎬 웹툰 · 그냥 삼각형이라는 글자를 기계적으로 조립해서 아는 ",
       "caption": "그냥 삼각형이라는 글자를 기계적으로 조립해서 아는 게 아니잖아 / 그치?"
     },
     {
-      "index": 79,
+      "index": 53,
       "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b080.webp",
+      "image": "media/webtoon/p011_logic_husserl/acting/b074.webp",
       "startSec": 697.84,
-      "endSec": 704.72,
-      "title": "79컷 · 🎬 웹툰 · 머릿속에 뾰족한 세모 모양이 딱 떠오르지",
-      "caption": "머릿속에 뾰족한 세모 모양이 딱 떠오르지 / 맞아 / 세 변이 완벽하게 맞물려 있는 그 본질적인 구조를"
-    },
-    {
-      "index": 80,
-      "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b081.webp",
-      "startSec": 704.72,
       "endSec": 708.97,
-      "title": "80컷 · 🎬 웹툰 · 네 의식 속에서 직관적으로 구성하고",
-      "caption": "네 의식 속에서 직관적으로 구성하고 / 팍 파악해 내는 거지"
+      "title": "53컷 · 🎬 웹툰 · 머릿속에 뾰족한 세모 모양이 딱 떠오르지",
+      "caption": "머릿속에 뾰족한 세모 모양이 딱 떠오르지 / 맞아 / 세 변이 완벽하게 맞물려 있는 그 본질적인 구조를 / 네 의식 속에서 직관적으로 구성하고 / 팍 파악해 내는 거지"
     },
     {
-      "index": 81,
+      "index": 54,
       "kind": "SLIDE",
       "image": "media/webtoon/p011_logic_husserl/slides/SL20.webp",
       "startSec": 708.97,
       "endSec": 744.38,
-      "title": "81컷 · 📊 슬라이드 · 인식(認識)과 정당화(正當化) — 논리의 논리학",
+      "title": "54컷 · 📊 슬라이드 · 인식(認識)과 정당화(正當化) — 논리의 논리학",
       "caption": "이게 바로 알 인 자에 알 식 자를 쓰는 진정한 인식 행위라는 거야 / 와, 대박 / 그러니까 단순히 단어 뜻을 아는 게 아니라 / 내 머릿속에서 스스로 의미를 딱 만들어 내고 구조를 세운다는 거네 / 내 의식이 완전 열일하고 있었네 / 그렇지 / 이렇게 의식이 기계적인 결합이 아니라 스스로 의미를 구성하고 스스로 증명해 내는 활동을 / 정당화라고 불러 / 바를 정, 마땅할 당, 될 화 / 그러니까 선험적 논리학은 겉껍데기 규칙만 따지는 게 아니라 / 우리 논리의 아주 깊은 근본 토대를 파헤치는"
     },
     {
-      "index": 82,
+      "index": 55,
       "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b083.webp",
+      "image": "media/webtoon/p011_logic_husserl/acting/b078.webp",
       "startSec": 744.38,
-      "endSec": 747.98,
-      "title": "82컷 · 🎬 웹툰 · 논리의 논리학인 셈이지",
-      "caption": "논리의 논리학인 셈이지 / 아하"
-    },
-    {
-      "index": 83,
-      "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b085.webp",
-      "startSec": 747.98,
       "endSec": 754.66,
-      "title": "83컷 · 🎬 웹툰 · 아빠",
-      "caption": "아빠 / 나 방금 진짜 엄청난 정당화를 해냈어 / 내가 아까 이 지문 관련된 문제 풀 때"
+      "title": "55컷 · 🎬 웹툰 · 논리의 논리학인 셈이지",
+      "caption": "논리의 논리학인 셈이지 / 아하 / 아빠 / 나 방금 진짜 엄청난 정당화를 해냈어 / 내가 아까 이 지문 관련된 문제 풀 때"
     },
     {
-      "index": 84,
+      "index": 56,
       "kind": "SLIDE",
       "image": "media/webtoon/p011_logic_husserl/slides/SL21.webp",
       "startSec": 754.66,
       "endSec": 780.06,
-      "title": "84컷 · 📊 슬라이드 · 수능 독서 실전 함정 경보 — 없는 내용 지어내기 금지!",
+      "title": "56컷 · 📊 슬라이드 · 수능 독서 실전 함정 경보 — 없는 내용 지어내기 금지!",
       "caption": "후설이 쓴 논문 제목까지 내가 싹 다 읽고 / 내 의식이 꿰뚫어 봐서 그 글의 신뢰성이 확 생겼었거든 / 나 완전 현상학 마스터 아니야? / 오호, 우리 딸 뻥치시네 / 이 글 어디에도 후설 논문을 인용하거나 논문 제목을 밝힌 적이 단 한 줄도 없는데 무슨 소리야 / 글을 읽을 때는 그렇게 없는 내용을 네 마음대로 억지로 지어내서 신뢰성을 판단하면 절대로 안 되지 / 아..."
     },
     {
-      "index": 85,
+      "index": 57,
       "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b086.webp",
+      "image": "media/webtoon/p011_logic_husserl/acting/b081.webp",
       "startSec": 780.06,
-      "endSec": 790.35,
-      "title": "85컷 · 🎬 웹툰 · 헐 들켰다",
-      "caption": "헐 들켰다 / 아니 내 의식이 너무 열일하다 보니까 없는 논문도 막 만들어 냈나 봐, 데헷"
-    },
-    {
-      "index": 86,
-      "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b087.webp",
-      "startSec": 790.35,
       "endSec": 795.33,
-      "title": "86컷 · 🎬 웹툰 · 아이고 핑계도 참 좋다",
-      "caption": "아이고 핑계도 참 좋다 / 아무튼 오늘 아빠 설명 들어보니까 어때"
+      "title": "57컷 · 🎬 웹툰 · 헐 들켰다",
+      "caption": "헐 들켰다 / 아니 내 의식이 너무 열일하다 보니까 없는 논문도 막 만들어 냈나 봐, 데헷 / 아이고 핑계도 참 좋다 / 아무튼 오늘 아빠 설명 들어보니까 어때"
     },
     {
-      "index": 87,
+      "index": 58,
       "kind": "SLIDE",
       "image": "media/webtoon/p011_logic_husserl/slides/SL22.webp",
       "startSec": 795.33,
       "endSec": 806.33,
-      "title": "87컷 · 📊 슬라이드 · 한눈에 총정리 · 형식 논리학 vs 후설의 선험적 논리학",
+      "title": "58컷 · 📊 슬라이드 · 한눈에 총정리 · 형식 논리학 vs 후설의 선험적 논리학",
       "caption": "형식에 얽매이지 않고 우리 의식이 스스로 능동적으로 의미를 부여한다는 후설의 생각 / 진짜 멋지지 않아 / 어 솔직히 좀 멋있긴 했어 / 그렇지"
     },
     {
-      "index": 88,
+      "index": 59,
       "kind": "SLIDE",
       "image": "media/webtoon/p011_logic_husserl/slides/SL23.webp",
       "startSec": 806.33,
       "endSec": 836.08,
-      "title": "88컷 · 📊 슬라이드 · 오늘의 핵심 키워드 5초 복습 체크!",
+      "title": "59컷 · 📊 슬라이드 · 오늘의 핵심 키워드 5초 복습 체크!",
       "caption": "어쩌면 우리가 매일 똑같이 보는 지루한 세상도 / 네 의식이 어떻게 지향하고 직관하느냐에 따라 / 매일 매일 전혀 다른 새롭고 빛나는 의미의 세상으로 재구성될 수 있지 않을까 / 아빠는 우리 딸이 세상을 그렇게 주체적으로 바라봤으면 좋겠어 / 음 듣고 보니까 철학적인데 / 그래서 내 의식이 지금 아주 강력하게 지향성을 뿜어내면서 의미를 부여하고 있어 / 오 그래 우리 딸의 그 훌륭한 의식이 지금 무엇을 지향하고 있는데"
     },
     {
-      "index": 89,
+      "index": 60,
       "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b089.webp",
+      "image": "media/webtoon/p011_logic_husserl/acting/b086.webp",
       "startSec": 836.08,
-      "endSec": 851.66,
-      "title": "89컷 · 🎬 웹툰 · 이 세상의 본질은 바로 바삭한 양념반 후라이드반 치",
-      "caption": "이 세상의 본질은 바로 바삭한 양념반 후라이드반 치킨이다 / 아빠 내 직관이 지금 치킨을 너무너무 원하니까 당장 시켜줘 / 내가 먹고 싶다고 강력하게 정당화했으니까 이게 바로 완벽한 논리야, 알았지? / 아이고 내 팔자야"
+      "endSec": 849.76,
+      "title": "60컷 · 🎬 웹툰 · 이 세상의 본질은 바로 바삭한 양념반 후라이드반 치",
+      "caption": "이 세상의 본질은 바로 바삭한 양념반 후라이드반 치킨이다 / 아빠 내 직관이 지금 치킨을 너무너무 원하니까 당장 시켜줘 / 내가 먹고 싶다고 강력하게 정당화했으니까 이게 바로 완벽한 논리야, 알았지?"
     },
     {
-      "index": 90,
+      "index": 61,
       "kind": "ACTING",
-      "image": "media/webtoon/p011_logic_husserl/acting/b090.webp",
-      "startSec": 851.66,
+      "image": "media/webtoon/p011_logic_husserl/acting/b087.webp",
+      "startSec": 849.76,
       "endSec": 857.28,
-      "title": "90컷 · 🎬 웹툰 · 내가 진짜 말을 말아야지",
-      "caption": "내가 진짜 말을 말아야지 / 그놈의 기승전 치킨 / 알았어 알았어"
+      "title": "61컷 · 🎬 웹툰 · 아이고 내 팔자야",
+      "caption": "아이고 내 팔자야 / 내가 진짜 말을 말아야지 / 그놈의 기승전 치킨 / 알았어 알았어"
     },
     {
-      "index": 91,
+      "index": 62,
       "kind": "SLIDE",
       "image": "media/webtoon/p011_logic_husserl/slides/SL24.webp",
       "startSec": 857.28,
       "endSec": 865.04,
-      "title": "91컷 · 📊 슬라이드 · 엔딩 요약 · 가짜 논리에 속지 않는 주체적 사고 완성!",
+      "title": "62컷 · 📊 슬라이드 · 엔딩 요약 · 가짜 논리에 속지 않는 주체적 사고 완성!",
       "caption": "오늘 일타강사 수강료로 아빠가 치킨 쏜다, 쏴 / 아싸! / 역시 우리 아빠 짱 / 아빠 카드 최고 / 차은우 다음으로 사랑해"
     }
   ]
