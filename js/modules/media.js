@@ -113,6 +113,27 @@ const COMIC_VERSIONS = [
   { key: 'c300', label: '🤣🤣🤣 코믹 300 (초폭주)' },
 ];
 
+let readyStagesCache = null;
+async function loadReadyStagesSet() {
+  if (readyStagesCache) return readyStagesCache;
+  try {
+    const res = await fetch('data/webtoon/ready_stages.json', { cache: 'no-cache' });
+    if (res.ok) {
+      const json = await res.json();
+      readyStagesCache = new Map((json.episodes || []).map((e) => [e.id, e]));
+      return readyStagesCache;
+    }
+  } catch {}
+  readyStagesCache = new Map([
+    ['p009_sq3r', { ep: 1, id: 'p009_sq3r' }],
+    ['p011_logic_husserl', { ep: 2, id: 'p011_logic_husserl' }],
+    ['p013_fiction_walton', { ep: 3, id: 'p013_fiction_walton' }],
+    ['l001_theater', { ep: 4, id: 'l001_theater' }],
+    ['p017_current_density', { ep: 5, id: 'p017_current_density' }],
+  ]);
+  return readyStagesCache;
+}
+
 export function openPodcastModal(passage, allPassagesMeta, mountEl, onClose, onSelectPassageFile) {
   const m = passage.media || {};
   const versions = {
@@ -126,6 +147,7 @@ export function openPodcastModal(passage, allPassagesMeta, mountEl, onClose, onS
   let speed = 1.0;
   let autoContinue = true;
   let karaokeCtrl = null;
+  let readyMap = readyStagesCache || new Map();
 
   function onKeySkip(e) {
     const audioEl = document.getElementById('podAudioEl');
@@ -153,6 +175,12 @@ export function openPodcastModal(passage, allPassagesMeta, mountEl, onClose, onS
     const currentSrc = localOverrideSrc || (activeData && activeData.src) || '';
     const currentTitle = (activeData && activeData.title) || `듀공북스님 × 미니미니 | ${passage.title}`;
 
+    const curReady = readyMap.get(passage.id);
+    const readyCount = readyMap.size;
+    const previewHref = curReady
+      ? `stage_preview.html?id=${encodeURIComponent(passage.id)}`
+      : `stage_preview.html`;
+
     mountEl.innerHTML = `
       <div class="studio-modal">
         <div class="studio-modal-bar">
@@ -161,6 +189,9 @@ export function openPodcastModal(passage, allPassagesMeta, mountEl, onClose, onS
             <strong>${escapeHtml(passage.title)}</strong>
           </div>
           <div class="studio-bar-controls">
+            <a href="${previewHref}" target="_blank" rel="noopener" class="sm-btn primary" style="text-decoration:none;background:linear-gradient(135deg,#f97316,#ea580c);border-color:#fb923c;color:#fff;font-weight:800;">
+              ${curReady ? `🎬 녹화 레이아웃 미리보기·편집 (${curReady.ep}화)` : `🎬 준비된 녹화 미리보기·편집 (${readyCount}편)`}
+            </a>
             <label class="inline-check"><input type="checkbox" id="podAutoCheck" ${autoContinue ? 'checked' : ''} /> 다음 지문 연속 청취</label>
             <button class="sm-close-btn" id="podCloseBtn">✕ 닫기</button>
           </div>
@@ -173,6 +204,13 @@ export function openPodcastModal(passage, allPassagesMeta, mountEl, onClose, onS
                 ${v.label} ${versions[v.key]?.src ? '✅' : '(제작 대기)'}
               </button>`
             ).join('')}
+            ${
+              curReady
+                ? `<a href="${previewHref}" target="_blank" rel="noopener" class="sm-btn" style="text-decoration:none;background:#0f172a;color:#fde047;border:1.5px solid #f97316;font-weight:800;">
+                    🎬 녹화 레이아웃 미리보기 · 편집창 열기 ↗
+                  </a>`
+                : ''
+            }
           </div>
 
           <div class="podcast-hero">
@@ -207,14 +245,20 @@ export function openPodcastModal(passage, allPassagesMeta, mountEl, onClose, onS
           </div>
 
           <div class="playlist-strip">
-            <div class="playlist-title">🎧 팟캐스트 연속 청취 플레이리스트</div>
+            <div class="playlist-title" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+              <span>🎧 팟캐스트 연속 청취 플레이리스트 <small style="color:#f97316;font-weight:700;">(🎬 표시 = 녹화 레이아웃 준비 완료)</small></span>
+              <a href="${previewHref}" target="_blank" rel="noopener" style="font-size:12.5px;font-weight:800;color:#ea580c;text-decoration:none;">🎬 녹화 레이아웃 미리보기·편집 스튜디오 열기 ↗</a>
+            </div>
             <div class="playlist-items">
               ${allPassagesMeta
                 .map(
-                  (item) => `
+                  (item) => {
+                    const st = readyMap.get(item.id);
+                    return `
                 <button class="pl-item ${item.id === passage.id ? 'active' : ''}" data-pl-file="${item.file}">
-                  [${escapeHtml(item.code)}] ${escapeHtml(item.title)}
-                </button>`
+                  ${st ? '🎬 ' : ''}[${escapeHtml(item.code)}] ${escapeHtml(item.title)}
+                </button>`;
+                  }
                 )
                 .join('')}
             </div>
@@ -291,4 +335,10 @@ export function openPodcastModal(passage, allPassagesMeta, mountEl, onClose, onS
   }
 
   render();
+  if (!readyStagesCache) {
+    loadReadyStagesSet().then((map) => {
+      readyMap = map;
+      if (document.getElementById('podCloseBtn')) render();
+    });
+  }
 }
