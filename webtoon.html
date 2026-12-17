@@ -737,7 +737,7 @@
         currentPanelIdx = Math.max(0, Math.min(panels.length - 1, idx));
         const p = panels[currentPanelIdx];
         stageImg.src = p.image;
-        sceneBadge.textContent = `${p.index} / ${panels.length} ${viewMode === 'nlm' ? '쪽' : '컷'}`;
+        sceneBadge.textContent = `${p.index} / ${panels.length} ${viewMode === 'nlm' ? '쪽' : (p.kind === 'SLIDE' ? '📊 슬라이드' : '🎬 웹툰')}`;
         sceneTitle.textContent = p.title;
         sceneDesc.textContent = p.caption || '';
         if (resetZoom) setZoom(1);
@@ -961,8 +961,9 @@
           const btn = document.createElement('button');
           btn.type = 'button';
           btn.className = 'thumb-btn' + (i === 0 ? ' active' : '');
+          if (p.kind === 'SLIDE') btn.style.boxShadow = 'inset 0 0 0 2px #c084fc';
           btn.title = p.title;
-          btn.innerHTML = `<img src="${p.image}" alt="${escapeHtml(p.title)}" loading="lazy" /><span class="thumb-num">${p.index}</span>`;
+          btn.innerHTML = `<img src="${p.image}" alt="${escapeHtml(p.title)}" loading="lazy" /><span class="thumb-num">${p.kind === 'SLIDE' ? '📊' : ''}${p.index}</span>`;
           btn.addEventListener('click', () => {
             showPanel(i);
             audio.currentTime = p.startSec;
