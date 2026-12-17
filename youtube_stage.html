@@ -544,17 +544,35 @@
       };
 
       async function init() {
-        const wt = await (await fetch(`data/webtoon/${pid}.json`)).json();
-        panels = wt.panels || [];
+        const bust = `?v=${Date.now()}`;
+        const wt = await (await fetch(`data/webtoon/${pid}.json${bust}`, { cache: 'no-store' })).json();
+        panels = (wt.panels || []).map(p => ({ ...p, image: p.image + '?v=4' }));
         document.getElementById('epLabel').textContent = wt.title || wt.textbookRef;
-        const sub = await (await fetch(wt.subtitlePath)).json();
+        const sub = await (await fetch(wt.subtitlePath + bust, { cache: 'no-store' })).json();
         segs = sub.segments || [];
 
         // Preload first 6 images so opening is zero-hitch
         panels.slice(0, 6).forEach(p => { const im = new Image(); im.src = p.image; });
         showPanel(0);
 
-        audio.src = wt.audioPath;
+        const m4aUrl = wt.audioPath;
+        const oggUrl = m4aUrl.replace(/\.m4a$/i, '.ogg');
+        audio.innerHTML = '';
+        const canOgg = audio.canPlayType('audio/ogg; codecs="opus"');
+        const srcs = canOgg ? [
+          { src: oggUrl, type: 'audio/ogg; codecs="opus"' },
+          { src: m4aUrl, type: 'audio/mp4' },
+        ] : [
+          { src: m4aUrl, type: 'audio/mp4' },
+          { src: oggUrl, type: 'audio/ogg; codecs="opus"' },
+        ];
+        srcs.forEach(s => {
+          const el = document.createElement('source');
+          el.src = s.src;
+          el.type = s.type;
+          audio.appendChild(el);
+        });
+        audio.removeAttribute('src');
         audio.load();
         requestAnimationFrame(tick);
 
