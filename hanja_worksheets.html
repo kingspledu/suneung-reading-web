@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>듀공북스 미니미니 · EBS 수능특강 生活漢字 A4 무료 워크시트 자료실</title>
+<meta name="description" content="예비고3 수능 학부모가 자녀에게 추천하는 EBS 수능특강 독서 한자어 A4 무료 PDF 워크시트. 획순 따라쓰기, 연관 한자, 수능 원문 빈칸, 거꾸로 정답지까지 무료 다운로드!">
+<style>
+  :root {
+    --bg: #070B14;
+    --card: #0F172A;
+    --border: #1E293B;
+    --gold: #FACC15;
+    --teal: #0EA5E9;
+    --accent: #F97316;
+    --text: #F8FAFC;
+    --muted: #94A3B8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+    background: radial-gradient(circle at top, #0F233C 0%, var(--bg) 55%);
+    color: var(--text);
+    min-height: 100vh;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 28px 18px 64px; }
+
+  .hero {
+    background: linear-gradient(135deg, #0C4A6E 0%, #0F172A 75%);
+    border: 1.5px solid rgba(250, 204, 21, 0.35);
+    border-radius: 22px;
+    padding: 28px 26px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 22px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.45);
+  }
+  .hero-av {
+    width: 96px; height: 96px; border-radius: 50%;
+    border: 3px solid var(--gold); object-fit: cover; flex-shrink: 0;
+  }
+  .hero-text { flex: 1; min-width: 240px; }
+  .badge {
+    display: inline-block; background: var(--gold); color: #05070E;
+    font-size: 13px; font-weight: 900; padding: 5px 14px; border-radius: 999px; margin-bottom: 10px;
+  }
+  .hero h1 { font-size: 28px; font-weight: 900; line-height: 1.25; margin-bottom: 8px; }
+  .hero h1 span { color: var(--gold); }
+  .hero p { color: #CBD5E1; font-size: 15px; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 12px 20px; border-radius: 12px; font-weight: 900; font-size: 15px;
+    text-decoration: none; transition: transform .15s, opacity .15s; cursor: pointer; border: none;
+  }
+  .btn:hover { transform: translateY(-2px); opacity: 0.95; }
+  .btn-primary { background: linear-gradient(90deg, #FACC15, #F97316); color: #05070E; }
+  .btn-yt { background: #EF4444; color: #FFFFFF; }
+  .btn-ghost { background: rgba(255,255,255,0.1); color: #FFFFFF; border: 1px solid rgba(255,255,255,0.2); }
+
+  .sec-title {
+    margin: 34px 0 16px; font-size: 20px; font-weight: 900;
+    display: flex; align-items: center; gap: 10px;
+  }
+  .ep-card {
+    background: var(--card);
+    border: 1.5px solid var(--border);
+    border-radius: 20px;
+    padding: 24px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+  }
+  .ep-head {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 14px;
+    padding-bottom: 16px; border-bottom: 1px solid var(--border);
+  }
+  .ep-tag {
+    display: inline-block; background: #0284C7; color: #FFF; font-size: 12px; font-weight: 900;
+    padding: 4px 10px; border-radius: 8px; margin-bottom: 6px;
+  }
+  .ep-head h2 { font-size: 22px; font-weight: 900; }
+  .ep-meta { color: var(--muted); font-size: 14px; margin-top: 4px; }
+
+  .preview-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin: 20px 0;
+  }
+  .pv-item {
+    background: #1E293B; border-radius: 14px; padding: 10px; text-align: center;
+    border: 1px solid rgba(255,255,255,0.08);
+  }
+  .pv-item img { width: 100%; border-radius: 8px; display: block; box-shadow: 0 6px 16px rgba(0,0,0,0.4); }
+  .pv-cap { margin-top: 8px; font-size: 13px; font-weight: 800; color: #E2E8F0; }
+
+  .word-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 22px; }
+  .chip {
+    background: #1E293B; border: 1px solid #334155; color: #E2E8F0;
+    padding: 6px 12px; border-radius: 10px; font-size: 13px; font-weight: 700;
+  }
+  .chip.star { background: rgba(250, 204, 21, 0.14); border-color: rgba(250, 204, 21, 0.55); color: #FEF08A; }
+
+  .coming-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 14px;
+  }
+  .coming-card {
+    background: rgba(15, 23, 42, 0.65); border: 1px dashed #334155; border-radius: 14px; padding: 16px;
+    color: var(--muted); font-size: 14px;
+  }
+  .coming-card strong { color: #E2E8F0; display: block; margin-bottom: 4px; }
+
+  footer {
+    margin-top: 48px; text-align: center; color: var(--muted); font-size: 13px;
+    border-top: 1px solid var(--border); padding-top: 20px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <img class="hero-av" src="media/branding/sns/avatar_sns_1080x1080.jpg" alt="듀공북스 미니미니">
+    <div class="hero-text">
+      <div class="badge">예비고3 수능 학부모가 자녀에게 추천하는 무료 학습지</div>
+      <h1>듀공북스 미니미니 · <span>수능특강 生活漢字</span> A4 워크시트</h1>
+      <p>EBS 수능특강 독서 지문 속 필수 한자어를 <strong>1페이지 = 1한자어</strong> A4 양식으로 완벽 정리했습니다.<br>
+      정밀 획순 따라쓰기 · 연관 수능 한자 · 파생어 음 쓰기 · 수능특강 원문 빈칸 · 거꾸로 정답지까지 100% 무료로 인쇄해 활용하세요!</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="media/worksheets/ep01_p009_sq3r_hanja_worksheet.pdf" download>⬇️ 1화 전체 26쪽 A4 PDF 무료 다운로드</a>
+        <a class="btn btn-ghost" href="media/worksheets/ep01_p009_sq3r_hanja_worksheet.pdf" target="_blank" rel="noopener">📄 브라우저에서 바로 열기 / 인쇄</a>
+        <a class="btn btn-yt" href="https://www.youtube.com/@dugongminimini" target="_blank" rel="noopener">▶ 유튜브 본편 보러가기 (@dugongminimini)</a>
+      </div>
+    </div>
+  </header>
+
+  <h2 class="sec-title">📚 공개된 에피소드 워크시트</h2>
+
+  <article class="ep-card">
+    <div class="ep-head">
+      <div>
+        <span class="ep-tag">1화 · 배포 완료 · A4 26쪽 (3.2 MB)</span>
+        <h2>1화. SQ3R과 CSQ3R — 24개 한자어 완전 정복</h2>
+        <div class="ep-meta">2027 EBS 수능특강 독서 009~010쪽 (지문으로 이해하기 1) · 표지 1쪽 + 한자어 24쪽 + 총복습 테스트 1쪽</div>
+      </div>
+      <a class="btn btn-primary" href="media/worksheets/ep01_p009_sq3r_hanja_worksheet.pdf" download>⬇️ PDF 다운로드</a>
+    </div>
+
+    <div class="preview-grid">
+      <div class="pv-item">
+        <img src="media/worksheets/previews/ep01_cover.jpg" alt="1화 표지 미리보기">
+        <div class="pv-cap">P01 · 표지 &amp; 24어 목차 + 유튜브 QR</div>
+      </div>
+      <div class="pv-item">
+        <img src="media/worksheets/previews/ep01_sample_bangji.jpg" alt="방지 워크시트 미리보기">
+        <div class="pv-cap">P03 · 1페이지 1한자어 (획순·연관한자·원문빈칸·거꾸로정답)</div>
+      </div>
+      <div class="pv-item">
+        <img src="media/worksheets/previews/ep01_sample_review.jpg" alt="24어 총복습 테스트 미리보기">
+        <div class="pv-cap">P26 · 한 번에 끝내는 24어 총복습 테스트</div>
+      </div>
+    </div>
+
+    <div style="font-size:14px; font-weight:800; color:#CBD5E1; margin-top:6px;">수록 한자어 24개 (★ = 팟캐스트 핵심 어원 해설)</div>
+    <div class="word-chips">
+      <span class="chip">01 발생(發生)</span>
+      <span class="chip star">★ 02 방지(防止)</span>
+      <span class="chip">03 효율(效率)</span>
+      <span class="chip">04 전략(戰略)</span>
+      <span class="chip">05 활용(活用)</span>
+      <span class="chip star">★ 06 개관(槪觀)</span>
+      <span class="chip">07 예측(豫測)</span>
+      <span class="chip star">★ 08 토대(土臺)</span>
+      <span class="chip">09 생성(生成)</span>
+      <span class="chip">10 의도(意圖)</span>
+      <span class="chip star">★ 11 개념(槪念)</span>
+      <span class="chip">12 파악(把握)</span>
+      <span class="chip">13 명확(明確)</span>
+      <span class="chip">14 비교(比較)</span>
+      <span class="chip">15 비판(批判)</span>
+      <span class="chip">16 평가(評價)</span>
+      <span class="chip">17 변이(變異)</span>
+      <span class="chip">18 능동(能動)</span>
+      <span class="chip">19 전환(轉換)</span>
+      <span class="chip">20 분석(分析)</span>
+      <span class="chip">21 유연(柔軟)</span>
+      <span class="chip">22 인식(認識)</span>
+      <span class="chip star">★ 23 지향(志向)</span>
+      <span class="chip star">★ 24 통합(統合)</span>
+    </div>
+  </article>
+
+  <h2 class="sec-title">🚀 순차 공개 예정 에피소드</h2>
+  <div class="coming-grid">
+    <div class="coming-card"><strong>2화 · 형식 논리학과 후설의 선험적 논리학</strong>오류(誤謬)·타당(妥當)·전제(前提)·연역(演繹) 등 제작 예정</div>
+    <div class="coming-card"><strong>3화 · 허구 이야기와 믿는 체하기 놀이</strong>허구(虛構)·역설(逆說)·유예(猶豫)·명제(命題) 등 제작 예정</div>
+    <div class="coming-card"><strong>4화 · 만남의 예술로서 연극이 지닌 특성</strong>환영(幻影)·현장(現場)·매체(媒體)·지각(知覺) 등 제작 예정</div>
+    <div class="coming-card"><strong>5화 · 전류 밀도의 개념과 특징</strong>전하(電荷)·도선(導線)·표피(表皮)·저항(抵抗) 등 제작 예정</div>
+  </div>
+
+  <footer>
+    <strong>듀공북스 미니미니</strong> · EBS 수능특강 뽀개기 무료 배포 학습지 · 학교·학원·가정 내 자유 인쇄 및 태블릿 필기 가능 (상업적 재판매 금지)
+  </footer>
+</div>
+</body>
+</html>
