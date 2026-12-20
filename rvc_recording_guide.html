@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>듀공북스 × 미니미니 · RVC v2 목소리 학습용 녹음 가이드</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --bg-elev: #1e293b;
+      --bg-card: #162033;
+      --bg-card-done: #132524;
+      --border: #334155;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --green: #22c55e;
+      --amber: #f59e0b;
+      --script-size: 26px;
+      --script-lh: 1.72;
+      --shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+    }
+    [data-theme="light"] {
+      --bg: #f8fafc;
+      --bg-elev: #ffffff;
+      --bg-card: #ffffff;
+      --bg-card-done: #f0fdf4;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --accent: #2563eb;
+      --accent-soft: rgba(37, 99, 235, 0.1);
+      --green: #16a34a;
+      --amber: #d97706;
+      --shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    /* Sticky Top Studio Bar */
+    .studio-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: color-mix(in srgb, var(--bg-elev) 92%, transparent);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 12px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-badge {
+      background: linear-gradient(135deg, #2563eb, #9333ea);
+      color: #fff;
+      font-weight: 800;
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.02em;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    /* 4-Track Switcher */
+    .track-tabs {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 8px;
+    }
+    .track-tab {
+      border: 1.5px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 9px 12px;
+      cursor: pointer;
+      text-align: left;
+      transition: all 0.16s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .track-tab:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+    .track-tab.active {
+      border-color: var(--tab-color, var(--accent));
+      background: color-mix(in srgb, var(--tab-color, var(--accent)) 18%, var(--bg-card));
+      box-shadow: 0 0 0 1px var(--tab-color, var(--accent));
+    }
+    .track-tab .t-main {
+      font-weight: 800;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+    .track-tab .t-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .track-tab .t-pct {
+      font-weight: 700;
+      color: var(--green);
+      font-size: 11px;
+    }
+
+    /* Controls Bar */
+    .controls-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding-top: 6px;
+      border-top: 1px dashed var(--border);
+    }
+    .ctrl-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .ctrl-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-right: 2px;
+    }
+    .btn {
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .btn:hover { border-color: var(--accent); color: var(--accent); }
+    .btn.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .btn-sm { padding: 4px 8px; font-size: 12px; }
+    .size-slider {
+      width: 115px;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+    .size-readout {
+      min-width: 42px;
+      text-align: center;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 6px;
+      border-radius: 6px;
+    }
+
+    /* Timer Pill */
+    .timer-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 4px 8px;
+    }
+    .timer-display {
+      font-variant-numeric: tabular-nums;
+      font-weight: 800;
+      font-size: 14px;
+      min-width: 52px;
+      text-align: center;
+      color: var(--amber);
+    }
+
+    /* Main Container */
+    .main-wrap {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 20px 16px 80px;
+    }
+
+    /* Track Info & Progress Banner */
+    .track-banner {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .track-banner-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .track-title {
+      margin: 0 0 6px;
+      font-size: 22px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .file-pill {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
+    }
+    .track-desc {
+      margin: 0;
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+    .progress-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .progress-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .progress-bar {
+      height: 10px;
+      background: var(--bg);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #22c55e, #38bdf8);
+      transition: width 0.25s ease;
+    }
+
+    /* Collapsible Recording Guide */
+    details.guide-box {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      margin-bottom: 18px;
+      overflow: hidden;
+    }
+    details.guide-box summary {
+      padding: 13px 18px;
+      font-weight: 800;
+      font-size: 14px;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      user-select: none;
+    }
+    details.guide-box summary::-webkit-details-marker { display: none; }
+    .guide-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      padding: 0 18px 16px;
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+    }
+    .guide-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+    }
+    .guide-item h4 {
+      margin: 0 0 6px;
+      font-size: 13px;
+      color: var(--accent);
+    }
+    .guide-item p {
+      margin: 0;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    /* Part Jump Nav */
+    .part-nav {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 18px;
+      scrollbar-width: thin;
+    }
+    .part-pill {
+      white-space: nowrap;
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+      color: var(--text-muted);
+      border-radius: 999px;
+      padding: 6px 13px;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .part-pill:hover {
+      border-color: var(--accent);
+      color: var(--text);
+    }
+
+    /* Part Section */
+    .part-section {
+      margin-bottom: 28px;
+      scroll-margin-top: 165px;
+    }
+    .part-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--border);
+    }
+    .part-header h2 {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 800;
+    }
+    .part-header .part-goal {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    /* Script Card */
+    .script-card {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 14px;
+      transition: border-color 0.18s ease, background 0.18s ease;
+    }
+    .script-card.done {
+      background: var(--bg-card-done);
+      border-color: color-mix(in srgb, var(--green) 55%, var(--border));
+    }
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .card-badges {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .badge {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+    }
+    .badge-no {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: transparent;
+      font-weight: 800;
+    }
+    .badge-tone {
+      color: var(--text);
+    }
+    .done-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border);
+      background: var(--bg-elev);
+      color: var(--text-muted);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      user-select: none;
+      transition: all 0.15s ease;
+    }
+    .done-toggle:hover {
+      border-color: var(--green);
+      color: var(--text);
+    }
+    .script-card.done .done-toggle {
+      background: var(--green);
+      border-color: var(--green);
+      color: #fff;
+    }
+
+    /* THE TELEPROMPTER TEXT */
+    .script-text {
+      font-size: var(--script-size);
+      line-height: var(--script-lh);
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      word-break: keep-all;
+      margin: 0;
+      color: var(--text);
+    }
+    .script-text.en-text {
+      word-break: normal;
+      letter-spacing: 0;
+    }
+
+    /* Focus Teleprompter Mode */
+    .focus-stage {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .focus-card {
+      padding: 30px 28px;
+      min-height: 290px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: var(--shadow);
+    }
+    .focus-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .focus-nav .btn-lg {
+      padding: 12px 20px;
+      font-size: 15px;
+      border-radius: 12px;
+    }
+    .focus-hint {
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 760px) {
+      .track-tabs {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .header-inner { padding: 10px 12px; }
+      .script-card { padding: 16px; }
+      .focus-card { padding: 20px 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="studio-header">
+    <div class="header-inner">
+      <div class="top-row">
+        <div class="brand">
+          <span class="brand-badge">RVC v2 STUDIO</span>
+          <h1>듀공북스 × 미니미니 학습용 녹음 가이드</h1>
+        </div>
+        <div class="ctrl-group">
+          <div class="timer-box" title="녹음 시간 측정용 스톱워치">
+            <span class="timer-display" id="timerDisplay">00:00</span>
+            <button class="btn btn-sm" id="timerToggleBtn">▶ 시작</button>
+            <button class="btn btn-sm" id="timerResetBtn">↺</button>
+          </div>
+          <button class="btn btn-sm" id="themeBtn" title="다크/라이트 모드 전환">☀️ 라이트</button>
+        </div>
+      </div>
+
+      <!-- 4 Dataset Tabs -->
+      <div class="track-tabs" id="trackTabs" role="tablist" aria-label="RVC 학습 데이터셋 선택"></div>
+
+      <!-- Teleprompter Controls -->
+      <div class="controls-row">
+        <div class="ctrl-group">
+          <span class="ctrl-label">글자 크기</span>
+          <button class="btn btn-sm" id="fontDownBtn" aria-label="글자 작게">A−</button>
+          <input type="range" id="fontSlider" class="size-slider" min="18" max="52" step="1" value="26" aria-label="글자 크기 슬라이더" />
+          <button class="btn btn-sm" id="fontUpBtn" aria-label="글자 크게">A+</button>
+          <span class="size-readout" id="fontReadout">26px</span>
+          <button class="btn btn-sm preset-btn" data-size="20">보통</button>
+          <button class="btn btn-sm preset-btn" data-size="28">크게</button>
+          <button class="btn btn-sm preset-btn" data-size="38">프롬프터</button>
+          <button class="btn btn-sm preset-btn" data-size="46">초대형</button>
+        </div>
+
+        <div class="ctrl-group">
+          <button class="btn btn-sm" id="lineHeightBtn" title="줄 간격 전환">줄간격: 보통</button>
+          <button class="btn btn-sm active" id="modeScrollBtn">📜 전체 보기</button>
+          <button class="btn btn-sm" id="modeFocusBtn">🎯 1카드 집중</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-wrap">
+    <!-- Track Banner -->
+    <section class="track-banner" id="trackBanner"></section>
+
+    <!-- Recording Checklist Guide -->
+    <details class="guide-box">
+      <summary>
+        <span>🎙️ RVC v2 고품질 학습을 위한 필수 녹음 세팅 체크리스트 (클릭해서 펼치기)</span>
+        <span style="font-size:12px; color:var(--text-muted);">WAV 48kHz Mono · 트랙당 10~12분</span>
+      </summary>
+      <div class="guide-grid">
+        <div class="guide-item">
+          <h4>1. 녹음 포맷 & 파일명</h4>
+          <p><strong>WAV (48kHz, Mono, 16/24-bit)</strong>로 저장하세요. (MP3 금지)<br>4개 파일명: <code>dugong_ko_raw.wav</code>, <code>dugong_en_raw.wav</code>, <code>minimini_ko_raw.wav</code>, <code>minimini_en_raw.wav</code></p>
+        </div>
+        <div class="guide-item">
+          <h4>2. 마이크 거리 & 볼륨</h4>
+          <p>입에서 <strong>15~20cm(주먹 1.5개)</strong> 거리를 일정하게 유지하고, 팝필터를 대세요. 입력 피크는 <strong>-12dB ~ -6dB</strong> 사이가 가장 깨끗합니다.</p>
+        </div>
+        <div class="guide-item">
+          <h4>3. 소음·울림 제거</h4>
+          <p>에어컨·선풍기·공기청정기 OFF! 옷장 앞이나 커튼/이불이 있는 방에서 녹음하면 방 울림(리버브)이 확 줄어 RVC 품질이 수직 상승합니다.</p>
+        </div>
+        <div class="guide-item">
+          <h4>4. 실수했을 때 대처법</h4>
+          <p>발음이 꼬여도 녹음을 끄지 마세요! <strong>2초 숨 고른 뒤 그 문장만 처음부터</strong> 다시 읽으면 후반 자동 전처리에서 깔끔하게 잘라냅니다.</p>
+        </div>
+      </div>
+    </details>
+
+    <!-- Part Jump Pills (Scroll Mode) -->
+    <nav class="part-nav" id="partNav" aria-label="파트 바로가기"></nav>
+
+    <!-- Script Content Area -->
+    <div id="scriptContainer">
+      <p style="text-align:center; color:var(--text-muted); padding:40px 0;">대본 데이터를 불러오는 중...</p>
+    </div>
+  </main>
+
+  <script>
+    const STORAGE_KEY = 'dugong_rvc_guide_v1';
+    let appData = null;
+    let state = {
+      trackId: 'male_ko',
+      fontSize: 26,
+      wideLine: false,
+      theme: 'dark',
+      viewMode: 'scroll', // 'scroll' | 'focus'
+      focusIndex: 0,
+      done: {} // { cardId: true }
+    };
+
+    // Load persisted preferences
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+      state = { ...state, ...saved, done: saved.done || {} };
+    } catch (_) {}
+
+    function saveState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (_) {}
+    }
+
+    function applyTypography() {
+      document.documentElement.style.setProperty('--script-size', state.fontSize + 'px');
+      document.documentElement.style.setProperty('--script-lh', state.wideLine ? '2.05' : '1.72');
+      document.getElementById('fontSlider').value = state.fontSize;
+      document.getElementById('fontReadout').textContent = state.fontSize + 'px';
+      document.getElementById('lineHeightBtn').textContent = state.wideLine ? '줄간격: 넓게' : '줄간격: 보통';
+      document.getElementById('lineHeightBtn').classList.toggle('active', state.wideLine);
+      document.querySelectorAll('.preset-btn').forEach(b => {
+        b.classList.toggle('active', Number(b.dataset.size) === state.fontSize);
+      });
+    }
+
+    function applyTheme() {
+      document.documentElement.setAttribute('data-theme', state.theme);
+      document.getElementById('themeBtn').textContent = state.theme === 'dark' ? '☀️ 라이트' : '🌙 다크';
+    }
+
+    function getTrack() {
+      return appData.tracks.find(t => t.id === state.trackId) || appData.tracks[0];
+    }
+
+    function getFlatCards(track) {
+      const list = [];
+      let idx = 0;
+      for (const p of track.parts) {
+        for (const c of p.cards) {
+          idx += 1;
+          list.push({ ...c, num: idx, partNo: p.part_no, partTitle: p.title, partGoal: p.goal });
+        }
+      }
+      return list;
+    }
+
+    function formatSec(sec) {
+      const m = Math.floor(sec / 60);
+      const s = sec % 60;
+      return `${m}분 ${String(s).padStart(2, '0')}초`;
+    }
+
+    function renderTabs() {
+      const wrap = document.getElementById('trackTabs');
+      wrap.innerHTML = appData.tracks.map(t => {
+        const cards = getFlatCards(t);
+        const doneCount = cards.filter(c => state.done[c.id]).length;
+        const pct = Math.round((doneCount / cards.length) * 100);
+        const icon = t.id.startsWith('male') ? '👨' : '👩';
+        return `
+          <button class="track-tab ${t.id === state.trackId ? 'active' : ''}"
+                  style="--tab-color:${t.badge_color}"
+                  data-track="${t.id}" role="tab" aria-selected="${t.id === state.trackId}">
+            <span class="t-main">
+              <span>${icon} ${t.label}</span>
+              <span class="t-pct">${pct}%</span>
+            </span>
+            <span class="t-sub">
+              <span>${t.sublabel}</span>
+              <span>${doneCount}/${cards.length}</span>
+            </span>
+          </button>
+        `;
+      }).join('');
+
+      wrap.querySelectorAll('.track-tab').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.trackId = btn.dataset.track;
+          state.focusIndex = 0;
+          saveState();
+          renderAll();
+        });
+      });
+    }
+
+    function renderBanner() {
+      const t = getTrack();
+      const cards = getFlatCards(t);
+      const doneCards = cards.filter(c => state.done[c.id]);
+      const totalSec = cards.reduce((a, c) => a + c.est_sec, 0);
+      const doneSec = doneCards.reduce((a, c) => a + c.est_sec, 0);
+      const pct = Math.round((doneCards.length / cards.length) * 100);
+
+      const el = document.getElementById('trackBanner');
+      el.innerHTML = `
+        <div class="track-banner-head">
+          <div>
+            <h2 class="track-title">
+              <span>${t.label} · ${t.sublabel}</span>
+              <span class="file-pill">저장 파일명: ${t.filename}</span>
+            </h2>
+            <p class="track-desc">${t.description}</p>
+          </div>
+          <button class="btn btn-sm" id="resetTrackBtn" title="현재 트랙 완료 체크 초기화">🗑️ 이 트랙 체크 초기화</button>
+        </div>
+        <div class="progress-wrap">
+          <div class="progress-meta">
+            <span>진행률: ${doneCards.length} / ${cards.length} 카드 (${pct}%)</span>
+            <span>예상 녹음 시간: ${formatSec(doneSec)} / 약 ${formatSec(totalSec)}</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" style="width:${pct}%"></div></div>
+        </div>
+      `;
+
+      document.getElementById('resetTrackBtn').addEventListener('click', () => {
+        if (!confirm(`'${t.label}' 트랙의 완료 체크를 모두 초기화할까요?`)) return;
+        for (const c of cards) delete state.done[c.id];
+        saveState();
+        renderAll();
+      });
+    }
+
+    function renderPartNav() {
+      const nav = document.getElementById('partNav');
+      if (state.viewMode === 'focus') {
+        nav.style.display = 'none';
+        return;
+      }
+      nav.style.display = 'flex';
+      const t = getTrack();
+      nav.innerHTML = t.parts.map(p => `
+        <a class="part-pill" href="#part-${p.part_no}">Part ${p.part_no}. ${p.title}</a>
+      `).join('');
+    }
+
+    function toggleCardDone(cardId) {
+      if (state.done[cardId]) delete state.done[cardId];
+      else state.done[cardId] = true;
+      saveState();
+      renderAll();
+    }
+
+    function renderScripts() {
+      const container = document.getElementById('scriptContainer');
+      const t = getTrack();
+      const flat = getFlatCards(t);
+      const isEn = t.lang === 'en';
+
+      document.getElementById('modeScrollBtn').classList.toggle('active', state.viewMode === 'scroll');
+      document.getElementById('modeFocusBtn').classList.toggle('active', state.viewMode === 'focus');
+
+      if (state.viewMode === 'focus') {
+        if (state.focusIndex >= flat.length) state.focusIndex = flat.length - 1;
+        if (state.focusIndex < 0) state.focusIndex = 0;
+        const c = flat[state.focusIndex];
+        const isDone = !!state.done[c.id];
+
+        container.innerHTML = `
+          <div class="focus-stage">
+            <div class="script-card focus-card ${isDone ? 'done' : ''}">
+              <div class="card-top">
+                <div class="card-badges">
+                  <span class="badge badge-no">#${String(c.num).padStart(2, '0')} / ${flat.length}</span>
+                  <span class="badge">Part ${c.partNo}. ${c.partTitle}</span>
+                  <span class="badge badge-tone">${c.tone}</span>
+                  <span class="badge">약 ${c.est_sec}초</span>
+                </div>
+                <button class="done-toggle" id="focusDoneBtn">${isDone ? '✅ 녹음 완료' : '⬜ 완료 체크 (Space)'}</button>
+              </div>
+              <p class="script-text ${isEn ? 'en-text' : ''}">${c.text}</p>
+              <div style="margin-top:18px; font-size:12.5px; color:var(--text-muted); display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px;">
+                <span>출처/테마: ${c.source}</span>
+                <span>가이드: ${c.partGoal}</span>
+              </div>
+            </div>
+
+            <div class="focus-nav">
+              <button class="btn btn-lg" id="prevCardBtn" ${state.focusIndex === 0 ? 'disabled' : ''}>← 이전 카드</button>
+              <button class="btn btn-lg active" id="doneAndNextBtn">
+                ${state.focusIndex < flat.length - 1 ? '✅ 완료 & 다음 카드 →' : '🎉 마지막 카드 완료'}
+              </button>
+              <button class="btn btn-lg" id="nextCardBtn" ${state.focusIndex >= flat.length - 1 ? 'disabled' : ''}>다음 카드 →</button>
+            </div>
+            <div class="focus-hint">키보드 단축키: <strong>← / →</strong> 카드 이동 · <strong>Space</strong> 완료 체크 &amp; 다음 이동 · <strong>+ / −</strong> 글자 크기 조절</div>
+          </div>
+        `;
+
+        document.getElementById('focusDoneBtn').addEventListener('click', () => toggleCardDone(c.id));
+        document.getElementById('prevCardBtn').addEventListener('click', () => {
+          if (state.focusIndex > 0) { state.focusIndex--; saveState(); renderScripts(); }
+        });
+        document.getElementById('nextCardBtn').addEventListener('click', () => {
+          if (state.focusIndex < flat.length - 1) { state.focusIndex++; saveState(); renderScripts(); }
+        });
+        document.getElementById('doneAndNextBtn').addEventListener('click', () => {
+          state.done[c.id] = true;
+          if (state.focusIndex < flat.length - 1) state.focusIndex++;
+          saveState();
+          renderAll();
+        });
+        return;
+      }
+
+      // Full Scroll Mode
+      let num = 0;
+      container.innerHTML = t.parts.map(p => {
+        const cardsHtml = p.cards.map(c => {
+          num += 1;
+          const isDone = !!state.done[c.id];
+          return `
+            <article class="script-card ${isDone ? 'done' : ''}" data-card="${c.id}">
+              <div class="card-top">
+                <div class="card-badges">
+                  <span class="badge badge-no">#${String(num).padStart(2, '0')}</span>
+                  <span class="badge badge-tone">${c.tone}</span>
+                  <span class="badge">${c.source}</span>
+                  <span class="badge">약 ${c.est_sec}초</span>
+                </div>
+                <button class="done-toggle" data-toggle="${c.id}">${isDone ? '✅ 녹음 완료' : '⬜ 녹음 완료 체크'}</button>
+              </div>
+              <p class="script-text ${isEn ? 'en-text' : ''}">${c.text}</p>
+            </article>
+          `;
+        }).join('');
+
+        return `
+          <section class="part-section" id="part-${p.part_no}">
+            <div class="part-header">
+              <h2>Part ${p.part_no}. ${p.title}</h2>
+              <span class="part-goal">${p.goal}</span>
+            </div>
+            ${cardsHtml}
+          </section>
+        `;
+      }).join('');
+
+      container.querySelectorAll('[data-toggle]').forEach(btn => {
+        btn.addEventListener('click', () => toggleCardDone(btn.dataset.toggle));
+      });
+    }
+
+    function renderAll() {
+      renderTabs();
+      renderBanner();
+      renderPartNav();
+      renderScripts();
+    }
+
+    // Bind Typography & Mode Controls
+    function setFontSize(sz) {
+      state.fontSize = Math.max(18, Math.min(52, sz));
+      applyTypography();
+      saveState();
+    }
+    document.getElementById('fontDownBtn').addEventListener('click', () => setFontSize(state.fontSize - 2));
+    document.getElementById('fontUpBtn').addEventListener('click', () => setFontSize(state.fontSize + 2));
+    document.getElementById('fontSlider').addEventListener('input', e => setFontSize(Number(e.target.value)));
+    document.querySelectorAll('.preset-btn').forEach(b => {
+      b.addEventListener('click', () => setFontSize(Number(b.dataset.size)));
+    });
+    document.getElementById('lineHeightBtn').addEventListener('click', () => {
+      state.wideLine = !state.wideLine;
+      applyTypography();
+      saveState();
+    });
+    document.getElementById('themeBtn').addEventListener('click', () => {
+      state.theme = state.theme === 'dark' ? 'light' : 'dark';
+      applyTheme();
+      saveState();
+    });
+    document.getElementById('modeScrollBtn').addEventListener('click', () => {
+      state.viewMode = 'scroll';
+      saveState();
+      renderAll();
+    });
+    document.getElementById('modeFocusBtn').addEventListener('click', () => {
+      state.viewMode = 'focus';
+      saveState();
+      renderAll();
+    });
+
+    // Keyboard shortcuts
+    window.addEventListener('keydown', e => {
+      if (e.target && ['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName)) return;
+      if (e.key === '+' || e.key === '=') { setFontSize(state.fontSize + 2); }
+      else if (e.key === '-' || e.key === '_') { setFontSize(state.fontSize - 2); }
+      else if (state.viewMode === 'focus' && appData) {
+        const flat = getFlatCards(getTrack());
+        if (e.key === 'ArrowRight' && state.focusIndex < flat.length - 1) {
+          state.focusIndex++; saveState(); renderScripts();
+        } else if (e.key === 'ArrowLeft' && state.focusIndex > 0) {
+          state.focusIndex--; saveState(); renderScripts();
+        } else if (e.key === ' ') {
+          e.preventDefault();
+          const cur = flat[state.focusIndex];
+          state.done[cur.id] = true;
+          if (state.focusIndex < flat.length - 1) state.focusIndex++;
+          saveState();
+          renderAll();
+        }
+      }
+    });
+
+    // Stopwatch
+    let timerRunning = false;
+    let timerSec = 0;
+    let timerInterval = null;
+    function updateTimerUI() {
+      const m = Math.floor(timerSec / 60);
+      const s = timerSec % 60;
+      document.getElementById('timerDisplay').textContent =
+        `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+    }
+    document.getElementById('timerToggleBtn').addEventListener('click', () => {
+      timerRunning = !timerRunning;
+      const btn = document.getElementById('timerToggleBtn');
+      if (timerRunning) {
+        btn.textContent = '⏸ 일시정지';
+        btn.classList.add('active');
+        timerInterval = setInterval(() => { timerSec++; updateTimerUI(); }, 1000);
+      } else {
+        btn.textContent = '▶ 계속';
+        btn.classList.remove('active');
+        clearInterval(timerInterval);
+      }
+    });
+    document.getElementById('timerResetBtn').addEventListener('click', () => {
+      timerRunning = false;
+      clearInterval(timerInterval);
+      timerSec = 0;
+      updateTimerUI();
+      const btn = document.getElementById('timerToggleBtn');
+      btn.textContent = '▶ 시작';
+      btn.classList.remove('active');
+    });
+
+    // Boot
+    applyTheme();
+    applyTypography();
+    fetch('data/rvc_recording_scripts.json?v=1')
+      .then(r => {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.json();
+      })
+      .then(data => {
+        appData = data;
+        renderAll();
+      })
+      .catch(err => {
+        document.getElementById('scriptContainer').innerHTML =
+          `<p style="color:#f87171; text-align:center; padding:40px;">대본 로딩 실패: ${err.message}</p>`;
+      });
+  </script>
+</body>
+</html>

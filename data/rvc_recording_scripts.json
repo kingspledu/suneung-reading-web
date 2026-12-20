@@ -1,0 +1,898 @@
+{
+  "meta": {
+    "title": "듀공북스 × 미니미니 RVC v2 목소리 학습용 녹음 가이드",
+    "version": "1.0",
+    "target_duration_min": "10~12분 / 트랙",
+    "recommended_format": "WAV 48kHz, Mono, 16-bit 또는 24-bit"
+  },
+  "tracks": [
+    {
+      "id": "male_ko",
+      "label": "남자 한국어",
+      "sublabel": "듀공북스 (KO)",
+      "model_name": "Dugong_KO_v2",
+      "filename": "dugong_ko_raw.wav",
+      "lang": "ko",
+      "badge_color": "#2563eb",
+      "description": "따뜻하고 위트 있는 아빠 톤. 실제 듀공북스 에피소드 대사를 바탕으로 차분한 설명, 유머러스한 핀잔, 명쾌한 요약, 한국어 전 음소 커버리지까지 담았습니다.",
+      "parts": [
+        {
+          "part_no": 1,
+          "title": "시그니처 오프닝 & 일상 리액션",
+          "goal": "밝고 에너지 넘치는 도입부와 자연스러운 놀람·웃음 톤 확보",
+          "cards": [
+            {
+              "id": "mko_01",
+              "tone": "🔥 밝은 오프닝 · 에너지",
+              "source": "시그니처 & 1화 SQ3R",
+              "est_sec": 25,
+              "text": "듀공북스~! 안녕하세요, 여러분! 오늘도 거실 소파에서 시작되는 가장 유쾌한 수능특강 독서 시간입니다. 아이고, 깜짝이야! 아니, 소파에서 잘 읽고 있던 수능특강 국어 책은 갑자기 왜 바닥에 내동댕이를 치는 거야, 미니미니야?"
+            },
+            {
+              "id": "mko_02",
+              "tone": "😂 유쾌한 핀잔 · 반전",
+              "source": "2화 논리학(후설)",
+              "est_sec": 28,
+              "text": "허, 아이고 깜짝이야! 우리 미니미니야, 아빠 신문 보는데 왜 또 거실 소파에서 데굴데굴 구르면서 온갖 호들갑을 떨고 그래? 논리학이 당장 밥은 못 먹여줘도, 적어도 네가 밥 먹을 때 말도 안 되는 헛소리하는 건 완벽하게 막아줄 수 있단다."
+            },
+            {
+              "id": "mko_03",
+              "tone": "🤣 코믹 · 어이없음",
+              "source": "2화 논리학(후설)",
+              "est_sec": 28,
+              "text": "어휴, 내가 진짜 못 산다! 오리고기에 우유가 아니라 이 푼수야! 그 오류 할 때 '오' 자가 그릇될 오 자에, '류' 자가 그르칠 류 자를 쓰거든. 그러니까 바르지 못한 추리나 잘못된 생각을 뜻하는 거야. 오리고기가 왜 나와, 거기서! 하하하!"
+            },
+            {
+              "id": "mko_04",
+              "tone": "😆 황당 · 다정함",
+              "source": "3화 허구이론(월튼)",
+              "est_sec": 28,
+              "text": "바닥은 또 왜 이렇게 난장판이야? 휴지 조각이 무슨 함박눈 내린 것처럼 수북하네. 또 그 두꺼운 판타지 소설 읽고 우는 거야? 진정해, 미니미니야. 소설 속 가짜 인물 하나 죽었다고 현실의 눈물을 이렇게 한 바가지 흘리다니, 우리 딸 감수성이 아주 태평양이야."
+            }
+          ]
+        },
+        {
+          "part_no": 2,
+          "title": "차분한 핵심 개념 설명 (중저음 톤)",
+          "goal": "가장 많이 쓰이는 안정적 해설 보이스와 또렷한 전문 용어 발음",
+          "cards": [
+            {
+              "id": "mko_05",
+              "tone": "📘 차분한 위로 · 설명",
+              "source": "1화 SQ3R 독서법",
+              "est_sec": 28,
+              "text": "아휴, 호들갑은! 너무 자책할 필요 없어. 원래 복잡한 글을 읽을 때 중요한 내용을 놓치거나 방금 읽은 걸 기억 못 하는 건 아주 당연한 일이야. 우리 뇌가 에너지를 절약하려고 무의식적으로 방어 기제를 작동시키는 거거든."
+            },
+            {
+              "id": "mko_06",
+              "tone": "📘 명쾌한 개념 정리",
+              "source": "1화 SQ3R 독서법",
+              "est_sec": 30,
+              "text": "그래서 정보가 허공으로 증발하는 걸 딱 방지하고, 효율적으로 글을 읽기 위한 전략적 독서 방법이 필요한 거지. 바로 하버드 학습센터에서도 추천하는 SQ3R 독서법이야. 훑어보기, 질문하기, 정독하기, 암송하기, 복습하기의 다섯 단계로 이루어져 있거든."
+            },
+            {
+              "id": "mko_07",
+              "tone": "📘 논리적 해설",
+              "source": "2화 논리학(후설)",
+              "est_sec": 30,
+              "text": "그래, 그래, 우리 딸 아주 논리적이지. 그런데 사실 이 논리학이라는 건 우리가 사고하는 과정에서 생기는 오류를 피하기 위한 아주 훌륭한 학문이거든. 오늘 아빠가 철학 일타 강사로 빙의해서 논리학의 핵심 원리까지 아주 명쾌하게 쫙 알려줄 테니까 똑바로 앉아봐."
+            },
+            {
+              "id": "mko_08",
+              "tone": "📘 지적인 분석 톤",
+              "source": "3화 허구이론(월튼)",
+              "est_sec": 30,
+              "text": "진정하고 내 말 좀 들어봐. 네 슬픔이 가짜라고 한 적 없어. 다만 그 눈물이 도대체 어디서 연유한 건지, 그 슬픔의 실체가 논리적으로 어떻게 성립하는 건지 아빠가 아주 지적으로 분석해 줄게. 오늘 우리가 공부할 지문이 바로 월튼의 '믿는 체하기 놀이' 이론이거든."
+            }
+          ]
+        },
+        {
+          "part_no": 3,
+          "title": "질문 · 호기심 유발 & 반전 토크",
+          "goal": "끝음 상승(의문문), 강조 억양, 청취자의 집중을 끄는 리듬감",
+          "cards": [
+            {
+              "id": "mko_09",
+              "tone": "❓ 호기심 유발 · 질문",
+              "source": "어포던스 디자인",
+              "est_sec": 28,
+              "text": "아니, 지금 십 분째 냉장고 문만 열었다 닫았다 뭐 하는 거냐? 냉기 다 빠져나가게! 그런데 말이야, 네가 방금 아무 생각 없이 냉장고 손잡이를 꽉 잡아당긴 그 행동이, 지금 네가 펴 놓은 수능특강 독서 지문의 핵심 개념이랑 직결된다는 건 알고 있냐?"
+            },
+            {
+              "id": "mko_10",
+              "tone": "❓ 대화형 질문 · 전개",
+              "source": "소득·대체 효과",
+              "est_sec": 28,
+              "text": "아유, 우리 딸 또 소파에서 뒹굴거리면서 홈쇼핑 보고 있었어? 너 혹시 상품 소비량과 노동 공급을 결정하는 '소득 효과'랑 '대체 효과'라고 들어봤어? 간식 얘기가 아니라, 네가 물건을 사고 나중에 알바를 할 때 우리 뇌에서 어떤 결정이 내려지는지 알려주려는 거야."
+            },
+            {
+              "id": "mko_11",
+              "tone": "💡 반전 강조",
+              "source": "소득·대체 효과",
+              "est_sec": 28,
+              "text": "아니야, 들어보면 진짜 재밌어! 세로축이 가격이고 가로축이 수량인데, 소비자는 자기 만족을 최대로 하려고 하고, 생산자는 이윤을 최대로 남기려고 하잖아. 그런데 가격이 딱 변하는 순간, 우리 머릿속에서는 두 가지 계산이 동시에 돌아가기 시작하거든."
+            },
+            {
+              "id": "mko_12",
+              "tone": "❓ 생각할 거리 던지기",
+              "source": "연극과 미디어",
+              "est_sec": 28,
+              "text": "잠깐만, 3D 홀로그램 콘서트가 아무리 완벽해 보여도 거기엔 결정적으로 빠져 있는 게 하나 있어. 바로 '지금 여기'에서 배우와 관객이 같은 공기를 마시며 호흡하는 대체 불가능한 현장성이거든. 화면 너머로는 절대 복제할 수 없는 에너지가 있다는 거지, 그렇지 않니?"
+            }
+          ]
+        },
+        {
+          "part_no": 4,
+          "title": "스토리텔링 & 일상 비유 (따뜻한 중저음)",
+          "goal": "자연스러운 호흡, 쉼표 처리, 친근한 구어체 억양 학습",
+          "cards": [
+            {
+              "id": "mko_13",
+              "tone": "☕ 편안한 스토리텔링",
+              "source": "어포던스 디자인",
+              "est_sec": 30,
+              "text": "자, 네가 펴 놓은 지문의 첫 문단이 어떻게 시작하는지 한번 볼까? 사람들은 흔히 도서관에 가면 공부가 잘 된다고 하지. 책으로 가득한 공간, 아주 정숙한 분위기, 그리고 학문에 몰두하는 사람들이 가득한 환경이 우리 몸에 자연스럽게 신호를 보내기 때문이야."
+            },
+            {
+              "id": "mko_14",
+              "tone": "☕ 일상 비유 · 부드러움",
+              "source": "1화 SQ3R 독서법",
+              "est_sec": 28,
+              "text": "낯선 도시에 여행을 갔다고 상상해 봐. 지도도 안 보고 무작정 골목길로 뛰어들면 금방 길을 잃겠지? 글 읽기도 똑같아. 본격적으로 읽기 전에 제목과 소제목, 첫 문장과 끝 문장만 슬쩍 훑어봐도 머릿속에 커다란 지도가 먼저 그려진단다."
+            },
+            {
+              "id": "mko_15",
+              "tone": "☕ 따뜻한 격려",
+              "source": "듀공북스 클로징",
+              "est_sec": 28,
+              "text": "고등학생 친구들도, 예비 고3 학생들도, 처음엔 수능특강 비문학 지문만 보면 숨이 턱 막히잖아. 아빠도 그랬어. 하지만 어려운 한자어와 낯선 철학 용어를 우리 일상 이야기로 하나씩 풀어보면, 생각보다 훨씬 재미있는 이야기들이 숨어 있거든."
+            },
+            {
+              "id": "mko_16",
+              "tone": "☕ 잔잔한 마무리",
+              "source": "정의론(롤스·매킨타이어)",
+              "est_sec": 30,
+              "text": "결국 정의로운 사회를 만든다는 건, 내가 어떤 위치에 태어날지 전혀 모르는 '무지의 베일' 뒤에 서서 규칙을 정하는 것과 같아. 내가 가장 약한 자리에 놓이더라도 최소한의 존엄을 지킬 수 있도록 배려하는 마음, 그게 바로 철학이 우리에게 건네는 질문이지."
+            }
+          ]
+        },
+        {
+          "part_no": 5,
+          "title": "빠른 템포 요약 · 숫자 · 논리 연결",
+          "goal": "속도감 있는 정리 구간과 숫자·외래어·접속사 발음 안정화",
+          "cards": [
+            {
+              "id": "mko_17",
+              "tone": "⚡ 속도감 · 핵심 정리",
+              "source": "요약 브리핑",
+              "est_sec": 26,
+              "text": "자, 딱 삼십 초 만에 오늘 내용 세 줄로 정리해 줄게! 첫째, 모든 지문은 핵심 화제와 대립 구도를 먼저 잡아야 한다. 둘째, 접속사 '그러나', '따라서', '반면에' 뒤에는 무조건 출제 포인트가 숨어 있다. 셋째, 자기 말로 한 번 소리 내어 설명해 봐야 진짜 내 것이 된다!"
+            },
+            {
+              "id": "mko_18",
+              "tone": "⚡ 숫자 · 비교 분석",
+              "source": "경제·과학 지문 스타일",
+              "est_sec": 28,
+              "text": "예를 들어 보자. 커피 한 잔 가격이 사천 원에서 오천 원으로 이십오 퍼센트 올랐어. 이때 실질 소득이 줄어드는 게 소득 효과, 상대적으로 저렴한 홍차로 갈아타는 게 대체 효과야. 이 두 효과가 같은 방향으로 작용하면 수요량은 확실하게 줄어들게 되지."
+            },
+            {
+              "id": "mko_19",
+              "tone": "⚡ 또렷한 과학 해설",
+              "source": "전류 밀도 · 폐포 계면활성제",
+              "est_sec": 28,
+              "text": "우리 폐 속에는 수억 개의 아주 작은 폐포가 포도송이처럼 모여 있어. 표면장력 때문에 작은 폐포가 찌그러지려고 할 때, 계면활성제가 딱 등장해서 표면장력을 낮춰 주거든. 덕분에 우리가 매 순간 힘들이지 않고 편안하게 숨을 쉴 수 있는 거야."
+            },
+            {
+              "id": "mko_20",
+              "tone": "⚡ 유튜브 엔딩 콜투액션",
+              "source": "채널 엔딩",
+              "est_sec": 24,
+              "text": "오늘 이야기가 조금이라도 머리에 쏙 들어왔다면 좋아요와 구독, 알림 설정까지 꼭 부탁해! 설명란에 무료 한자 쓰기 노트 PDF 링크도 올려놨으니까, 출력해서 하루 딱 한 장씩만 따라 써 보자. 다음 시간에도 더 재밌는 지문으로 돌아올게. 안녕!"
+            }
+          ]
+        },
+        {
+          "part_no": 6,
+          "title": "한국어 전 음소·발음 정밀 커버리지",
+          "goal": "된소리·거센소리·받침 연음·모음 구분을 완벽히 학습시켜 뭉개짐 방지",
+          "cards": [
+            {
+              "id": "mko_21",
+              "tone": "🎯 발음 정밀 (파열음·된소리)",
+              "source": "음소 밸런스 1",
+              "est_sec": 26,
+              "text": "가방, 까치, 카드를 책상 위에 나란히 놓았다. 다람쥐가 따뜻한 딸기를 따서 타조에게 건넸다. 바닷가 바람이 빠르고 파랗게 불어왔다. 사자가 쌀밥을 싸서 자두, 짜장면, 차와 함께 맛있게 먹었다."
+            },
+            {
+              "id": "mko_22",
+              "tone": "🎯 발음 정밀 (받침 연음·유음화)",
+              "source": "음소 밸런스 2",
+              "est_sec": 26,
+              "text": "설날 아침에 신라의 역사와 광한루의 전설을 읽었다. 독립문 앞에서 국물 요리와 한국 문학을 이야기했다. 꽃잎이 흩날리는 숲속 길에서 맑은 물소리를 들으며 깊이 생각에 잠겼다."
+            },
+            {
+              "id": "mko_23",
+              "tone": "🎯 발음 정밀 (복합 모음·외래어)",
+              "source": "음소 밸런스 3",
+              "est_sec": 26,
+              "text": "의사 선생님이 회의실에서 여의도 야외 공연 계획을 논의했다. 웨이브, 플랫폼, 알고리즘, 인터페이스, 인공지능, 데이터베이스, 그리고 하버드 스탠퍼드 프로젝트까지 정확하게 발음해 본다."
+            },
+            {
+              "id": "mko_24",
+              "tone": "🎯 음역대 스윕 (저음→고음)",
+              "source": "음역대 확장",
+              "est_sec": 26,
+              "text": "(차분한 저음) 깊고 고요한 밤바다처럼 아주 낮고 묵직하게 말해 볼게요. (보통 톤) 평소 대화할 때 가장 편안한 중간 높이의 목소리입니다. (밝은 고음) 와! 진짜 대박이다! 드디어 녹음이 끝났어! 정말 수고 많으셨습니다!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "male_en",
+      "label": "남자 영어",
+      "sublabel": "듀공북스 (EN)",
+      "model_name": "Dugong_EN_v2",
+      "filename": "dugong_en_raw.wav",
+      "lang": "en",
+      "badge_color": "#0284c7",
+      "description": "영어 버전 듀공북스 RVC 학습용 스크립트. 자연스러운 미국/글로벌 팟캐스트 호스트 억양과 영어 핵심 음소(th, r/l, f/v, z, 연음)를 모두 커버합니다.",
+      "parts": [
+        {
+          "part_no": 1,
+          "title": "Signature Opening & Playful Reactions",
+          "goal": "Warm, energetic dad-host intro and natural English exclamations",
+          "cards": [
+            {
+              "id": "men_01",
+              "tone": "🔥 Energetic Opening",
+              "source": "Intro & Ep.1 SQ3R",
+              "est_sec": 25,
+              "text": "Dugongbooks! Welcome back, everyone, to the coziest reading podcast right here from our living room sofa. Whoa, hold on! Minimini, why on earth did you just toss your brand-new reading textbook straight onto the floor?"
+            },
+            {
+              "id": "men_02",
+              "tone": "😂 Teasing & Warm",
+              "source": "Ep.2 Logic (Husserl)",
+              "est_sec": 26,
+              "text": "Good grief, you scared me half to death! I'm just trying to read the morning paper, and you're rolling across the couch like the sky is falling. Sure, logic won't buy you fried chicken today, but it will stop you from saying ridiculous things at dinner!"
+            },
+            {
+              "id": "men_03",
+              "tone": "🤣 Comedic Pun Reaction",
+              "source": "Ep.2 Fallacy Joke",
+              "est_sec": 26,
+              "text": "Wait a second, did you seriously think a logical fallacy had something to do with roasted duck and milk? Come on! A fallacy simply means a flaw in reasoning—an argument that looks solid on the outside, yet falls apart the moment you inspect it."
+            },
+            {
+              "id": "men_04",
+              "tone": "😆 Gentle Amusement",
+              "source": "Ep.3 Fiction (Walton)",
+              "est_sec": 26,
+              "text": "Look at this living room floor—there are crumpled tissues everywhere like a sudden snowstorm! Are you crying over that thick fantasy novel again? Take a deep breath. Shedding real tears for a fictional hero actually raises a fascinating philosophical puzzle."
+            }
+          ]
+        },
+        {
+          "part_no": 2,
+          "title": "Calm Conceptual Explanations (Mid-Low Register)",
+          "goal": "Steady, authoritative yet friendly explanation voice",
+          "cards": [
+            {
+              "id": "men_05",
+              "tone": "📘 Reassuring & Clear",
+              "source": "Ep.1 SQ3R Method",
+              "est_sec": 28,
+              "text": "Hey, don't be so hard on yourself. Forgetting what you just read in a dense, complicated passage is completely normal. Your brain is wired to conserve energy, so whenever it hits a wall of unfamiliar vocabulary, it quietly switches onto autopilot."
+            },
+            {
+              "id": "men_06",
+              "tone": "📘 Structured Explanation",
+              "source": "Ep.1 SQ3R Method",
+              "est_sec": 28,
+              "text": "That's exactly why we need a strategic reading framework to lock information into long-term memory. Enter the famous SQ3R method—Survey, Question, Read, Recite, and Review. Five simple steps that turn passive skimming into active mastery."
+            },
+            {
+              "id": "men_07",
+              "tone": "📘 Logical Breakdown",
+              "source": "Ep.2 Logic (Husserl)",
+              "est_sec": 28,
+              "text": "All right, sit up straight and listen closely. Today your dad is stepping into the shoes of a philosophy professor. Formal logic isn't about wearing a tuxedo—it's about stripping away the surface details to see whether the skeleton of an argument truly holds."
+            },
+            {
+              "id": "men_08",
+              "tone": "📘 Analytical Tone",
+              "source": "Ep.3 Walton's Make-Believe",
+              "est_sec": 28,
+              "text": "I never said your sadness was fake. What philosopher Kendall Walton asked is much deeper: how can we feel genuine fear or grief toward characters we know don't exist? His answer is a brilliant concept called a game of make-believe."
+            }
+          ]
+        },
+        {
+          "part_no": 3,
+          "title": "Questions, Curiosity & Plot Twists",
+          "goal": "Natural rising intonation, rhetorical questions, dynamic pitch",
+          "cards": [
+            {
+              "id": "men_09",
+              "tone": "❓ Playful Question",
+              "source": "Affordance Design",
+              "est_sec": 26,
+              "text": "Excuse me, you've been opening and closing that refrigerator door for ten straight minutes! You're letting all the cold air out. Wait—did you realize that the way your hand instinctively pulls that handle is the exact topic of today's reading passage?"
+            },
+            {
+              "id": "men_10",
+              "tone": "❓ Curious Hook",
+              "source": "Income & Substitution Effect",
+              "est_sec": 26,
+              "text": "Have you ever wondered why a tiny price hike at your favorite cafe suddenly changes what everyone orders? Economists split that split-second decision into two invisible forces: the income effect and the substitution effect. Want to see how they clash?"
+            },
+            {
+              "id": "men_11",
+              "tone": "💡 Insightful Twist",
+              "source": "Income & Substitution Effect",
+              "est_sec": 26,
+              "text": "Here's the twist! On a standard graph, price sits on the vertical axis and quantity sits on the horizontal axis. Consumers chase maximum satisfaction, while producers chase maximum profit. Whenever prices shift, those two forces pull your wallet in surprising ways."
+            },
+            {
+              "id": "men_12",
+              "tone": "❓ Thought-Provoking",
+              "source": "Theater & Media",
+              "est_sec": 28,
+              "text": "Think about it for a moment. Even if a 3D hologram concert looks flawless in your bedroom, one irreplaceable ingredient is missing: live presence. Breathing the same air, feeling the crowd's hush right before the chorus—no screen can ever duplicate that."
+            }
+          ]
+        },
+        {
+          "part_no": 4,
+          "title": "Warm Storytelling & Everyday Analogies",
+          "goal": "Relaxed pacing, smooth linking, expressive pauses",
+          "cards": [
+            {
+              "id": "men_13",
+              "tone": "☕ Warm Analogy",
+              "source": "Ep.1 SQ3R Map Analogy",
+              "est_sec": 28,
+              "text": "Imagine landing in a brand-new city you've never visited before. If you sprint into the narrow alleys without glancing at a map, you'll get lost within five minutes. Reading a tough article is just the same—survey the headings first to build your mental map."
+            },
+            {
+              "id": "men_14",
+              "tone": "☕ Conversational Story",
+              "source": "Affordance Design",
+              "est_sec": 28,
+              "text": "People often say they focus twice as well inside a quiet library. It isn't magic—it's environmental design. Rows of books, soft lighting, and silent desks quietly invite your brain to settle down and dive into deep work."
+            },
+            {
+              "id": "men_15",
+              "tone": "☕ Encouraging Dad Voice",
+              "source": "Student Motivation",
+              "est_sec": 26,
+              "text": "I know how intimidating dense academic texts can feel at first glance. Honestly, I used to stare at those pages and sigh, too. But once you translate intimidating jargon into everyday stories, you'll be amazed at how clear and enjoyable they become."
+            },
+            {
+              "id": "men_16",
+              "tone": "☕ Reflective & Gentle",
+              "source": "Rawls' Veil of Ignorance",
+              "est_sec": 28,
+              "text": "Imagine designing the rules of society from behind a veil of ignorance—not knowing whether you'll be born rich or poor, strong or vulnerable. Wouldn't you naturally build a fair safety net for everyone? That simple thought experiment reshaped modern ethics."
+            }
+          ]
+        },
+        {
+          "part_no": 5,
+          "title": "Crisp Summaries, Numbers & Outro",
+          "goal": "Clean articulation at brisk podcast tempo with numbers and transitions",
+          "cards": [
+            {
+              "id": "men_17",
+              "tone": "⚡ Brisk 3-Point Recap",
+              "source": "Episode Recap",
+              "est_sec": 26,
+              "text": "Let's wrap this up in thirty seconds flat! Point one: identify the core topic and central contrast before anything else. Point two: circle transition words like however, therefore, and whereas. Point three: explain the main idea out loud in your own words."
+            },
+            {
+              "id": "men_18",
+              "tone": "⚡ Numbers & Contrast",
+              "source": "Economics Example",
+              "est_sec": 26,
+              "text": "Suppose a cup of coffee jumps twenty-five percent, from four dollars to five dollars. Feeling slightly poorer is the income effect; switching to a three-dollar iced tea instead is the substitution effect. Put both together, and demand drops right away."
+            },
+            {
+              "id": "men_19",
+              "tone": "⚡ Crisp Science Voice",
+              "source": "Alveoli & Surfactant",
+              "est_sec": 26,
+              "text": "Deep inside your lungs, hundreds of millions of tiny air sacs called alveoli work around the clock. Without a special molecule called surfactant to reduce surface tension, those microscopic balloons would collapse every single time you exhaled."
+            },
+            {
+              "id": "men_20",
+              "tone": "⚡ Friendly Outro",
+              "source": "Channel Closing",
+              "est_sec": 24,
+              "text": "If today's episode made a tricky concept click for you, hit that like button and subscribe for more! Grab the free printable vocabulary worksheet linked in the description below, and we'll see you right back on the sofa next time. Take care!"
+            }
+          ]
+        },
+        {
+          "part_no": 6,
+          "title": "English Phoneme Precision Coverage",
+          "goal": "Covers th, r/l, f/v, p/b, z/sh/ch, diphthongs & pitch range for clean RVC generalization",
+          "cards": [
+            {
+              "id": "men_21",
+              "tone": "🎯 Phonetics (TH / R / L)",
+              "source": "Phoneme Balance 1",
+              "est_sec": 25,
+              "text": "Three thoughtful authors gathered together on Thursday afternoon to read a thrilling thriller. Really lovely yellow lilies bloomed along the narrow rural railway tracks right by the river."
+            },
+            {
+              "id": "men_22",
+              "tone": "🎯 Phonetics (F / V / P / B)",
+              "source": "Phoneme Balance 2",
+              "est_sec": 25,
+              "text": "Five vivid violins played a very fine piece before the vibrant festival began. Bright blue pebbles bounced playfully past the purple backpack beside the peaceful pavilion."
+            },
+            {
+              "id": "men_23",
+              "tone": "🎯 Phonetics (S / Z / SH / CH / J)",
+              "source": "Phoneme Balance 3",
+              "est_sec": 25,
+              "text": "She chose fresh peaches, crunchy chips, and sizzling cheese pizza at the cozy plaza. Judges usually measure visual illusions with precision, patience, and genuine curiosity."
+            },
+            {
+              "id": "men_24",
+              "tone": "🎯 Pitch Range Sweep",
+              "source": "Range Calibration",
+              "est_sec": 25,
+              "text": "(Low calm) Speaking in a deep, grounded, relaxed midnight radio tone. (Mid natural) Returning to my everyday conversational voice right in the comfortable middle. (High bright) Whoa, awesome job! That's a wrap on the entire English recording session!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "female_ko",
+      "label": "여자 한국어",
+      "sublabel": "미니미니 (KO)",
+      "model_name": "Minimini_KO_v2",
+      "filename": "minimini_ko_raw.wav",
+      "lang": "ko",
+      "badge_color": "#ec4899",
+      "description": "발랄하고 호기심 많은 딸 '미니미니' 톤. 실제 에피소드 속 투정, 장난, 깜짝 놀람, 핵심 질문, 깔끔한 정리까지 폭넓은 감정과 음역대를 담았습니다.",
+      "parts": [
+        {
+          "part_no": 1,
+          "title": "시그니처 오프닝 & 하이텐션 리액션",
+          "goal": "미니미니 특유의 통통 튀는 밝은 에너지와 고음 리액션 확보",
+          "cards": [
+            {
+              "id": "fko_01",
+              "tone": "🔥 하이텐션 · 오프닝",
+              "source": "시그니처 & 1화 SQ3R",
+              "est_sec": 26,
+              "text": "미니미니~! 아니, 아빠 내 말 좀 들어봐! 내가 방금 막 엄청 길고 복잡한 비문학 글을 읽었거든? 근데 진짜 신기한 게 뭔지 알아? 다 읽고 고개를 딱 들었는데, 머릿속에 남은 게 '아, 배고프다' 이거 하나밖에 없어!"
+            },
+            {
+              "id": "fko_02",
+              "tone": "😆 귀엽게 투정 · 코믹",
+              "source": "2화 논리학(후설)",
+              "est_sec": 26,
+              "text": "아빠, 나 진짜 도저히 못 해 먹겠어! 머리 다 쥐어뜯었어, 지금! 아니, 나 이놈의 논리학이라는 걸 진짜 도저히 못 하겠다고! 논리가 나 밥 먹여줘? 어? 논리가 나한테 바삭한 치킨을 사 주냐고!"
+            },
+            {
+              "id": "fko_03",
+              "tone": "🤩 감탄 · 소름 리액션",
+              "source": "연극과 미디어",
+              "est_sec": 26,
+              "text": "와... 진짜 대박! 어? 완전 소름 쫙 돋았어! 아니, 이거 좀 봐봐! 내 방구석이 순식간에 초대형 공연장이 됐어! 카메라 워킹 미쳤고 표정 연기 살벌하고, 심지어 음 이탈 하나 없이 세 시간 내내 완벽하게 노래한다고!"
+            },
+            {
+              "id": "fko_04",
+              "tone": "😭 과장된 절규 · 연기 톤",
+              "source": "3화 허구이론(월튼)",
+              "est_sec": 26,
+              "text": "어우, 아빠 들어오지 마! 내 세상이 완전히 무너졌다고! 주인공이... 아, 우리 불쌍한 주인공이 방금 죽었어! 내가 1권부터 15권까지 밤새워가며 같이 모험을 했는데 어떻게 이럴 수가 있냐고!"
+            }
+          ]
+        },
+        {
+          "part_no": 2,
+          "title": "엉뚱한 말장난 & 발랄한 질문 (상승 억양)",
+          "goal": "미니미니의 시그니처 엉뚱 드립과 생동감 있는 질문 톤 학습",
+          "cards": [
+            {
+              "id": "fko_05",
+              "tone": "😂 엉뚱 드립 · 장난",
+              "source": "1화 SQ3R 독서법",
+              "est_sec": 26,
+              "text": "어, 방지? 아빠 지금 방어 지짐이 먹고 싶다는 거지? 아니면 저기 우리 집 앞 도로에 있는 과속방지턱 말하는 거야? 아, 그리고 SQ3R? 뭐야, 그 새로 나온 로봇청소기 모델명이야? 아니면 무슨 복잡한 수학 공식 같기도 하고!"
+            },
+            {
+              "id": "fko_06",
+              "tone": "😂 먹방 드립 · 기대감",
+              "source": "2화 논리학(후설)",
+              "est_sec": 26,
+              "text": "뭐? 헛소리? 아니 아빠, 지금 내가 평소에 헛소리를 한다는 거야 뭐야! 나 완전 논리적인 사람이거든? 어, 오류? 아빠 오늘 저녁 메뉴 오류야? 오리고기에 우유 마시는 거야? 와 대박, 나 오리 훈제 완전 좋아하는데!"
+            },
+            {
+              "id": "fko_07",
+              "tone": "❓ 호기심 폭발 질문",
+              "source": "2화 논리학(후설)",
+              "est_sec": 26,
+              "text": "아리스토텔레스? 아, 그 수염 길고 맨날 뭐 생각하는 그 할아버지? 근데 형식 논리학은 또 뭐야? 뭐 양복 쫙 빼입고 격식 차리는 그런 논리야? 아빠, 도대체 후설 아저씨는 왜 또 여기서 등장하는 건데?"
+            },
+            {
+              "id": "fko_08",
+              "tone": "😂 재치 있는 반박",
+              "source": "소득·대체 효과",
+              "est_sec": 26,
+              "text": "아, 나 지금 딱 용돈 떨어져서 내 소득을 대체할 간식 찾는 중인데 내 마음을 어떻게 알았어? 아빠 드디어 나한테 지갑 좀 열려고 빌드업하는 거야? 통상적 수요 곡선? 통상적... 통 큰 삼겹살! 와, 나 지금 막 침 고였어!"
+            }
+          ]
+        },
+        {
+          "part_no": 3,
+          "title": "공감 · 수다 & 일상 토크 (중간 편안한 톤)",
+          "goal": "자연스러운 일상 대화 톤과 리드미컬한 구어체 호흡",
+          "cards": [
+            {
+              "id": "fko_09",
+              "tone": "🗣️ 솔직한 하소연",
+              "source": "1화 SQ3R 독서법",
+              "est_sec": 26,
+              "text": "진짜 장난 아니야, 내 뇌가 완전 지우개인가 봐. 눈으로는 분명히 글자를 쫓아갔는데 뇌는 그냥 완전 파업 상태였다니까? 활자가 막 허공으로 증발하는 기분이야. 나만 그런 거 아니지? 다들 그렇잖아!"
+            },
+            {
+              "id": "fko_10",
+              "tone": "🗣️ 능청스러운 변명",
+              "source": "어포던스 디자인",
+              "est_sec": 28,
+              "text": "하아, 진짜... 냉장고 문을 열 때마다 무의식적으로 이 손잡이를 꽉 당기게 되네. 배도 안 고픈데 왜 자꾸 열어보는 거지? 이건 그냥 산만한 게 아니라고! 방금 냉장고 문을 열었다 닫았다 한 것도 백색 소음을 만들어서 도서관 공기 흐름을 재현하려는 고도의 전략이었다고!"
+            },
+            {
+              "id": "fko_11",
+              "tone": "🗣️ 살짝 삐짐 · 귀여움",
+              "source": "어포던스 디자인",
+              "est_sec": 26,
+              "text": "뻥치지 마! 도서관이랑 내 수능특강이 연결되어 있다고? 진짜로? 냉장고 백색 소음도 지문에 나와? 아, 아빠 또 나 놀리려고 그러지? 알았어, 알았어! 일단 책 펼칠 테니까 딱 오 분 안에 설명해 봐!"
+            },
+            {
+              "id": "fko_12",
+              "tone": "🗣️ 진지하게 집중",
+              "source": "연극과 미디어",
+              "est_sec": 26,
+              "text": "아, 아빠 쉿! 지금 내 최애가 클라이맥스 고음을 뽑아내고 있잖아! 예술에 대한 예의를 좀 지켜주시죠? 어? 근데 아빠 말 듣고 보니까, 진짜 콘서트장 가서 떼창할 때의 그 전율은 영상으로 볼 때랑 확실히 다르긴 하네."
+            }
+          ]
+        },
+        {
+          "part_no": 4,
+          "title": "아하! 깨달음 & 똑 부러지는 요약",
+          "goal": "차분하고 또렷한 전달력, 이해했을 때의 밝은 탄성",
+          "cards": [
+            {
+              "id": "fko_13",
+              "tone": "💡 아하! 깨달음",
+              "source": "1화 SQ3R 독서법",
+              "est_sec": 26,
+              "text": "오! 잠깐만, 이제 완전히 이해됐어! 그냥 처음부터 끝까지 멍하니 읽는 게 아니라, 먼저 제목이랑 큰 흐름을 훑어보고 스스로 질문을 던지면서 읽으면 뇌가 정답을 찾으려고 번쩍 깨어난다는 거구나!"
+            },
+            {
+              "id": "fko_14",
+              "tone": "📘 똑 부러지는 정리",
+              "source": "3화 허구이론(월튼)",
+              "est_sec": 28,
+              "text": "아하! 그러니까 내가 소설을 읽고 눈물을 흘린 건, 주인공이 진짜 살아 있다고 착각해서가 아니라 '믿는 체하기 놀이' 속에서 진심으로 몰입했기 때문이네? 와, 철학자들이 이런 것까지 다 이론으로 만들었다니 진짜 신기하다!"
+            },
+            {
+              "id": "fko_15",
+              "tone": "📘 명쾌한 핵심 짚기",
+              "source": "소득·대체 효과",
+              "est_sec": 28,
+              "text": "정리해 볼게! 떡볶이 가격이 오르면 내 용돈의 실질 가치가 줄어들어서 덜 사 먹게 되는 게 소득 효과, 떡볶이 대신 더 저렴한 어묵이나 순대로 갈아타는 게 대체 효과! 어때 아빠, 나 완전 경제학 천재 아니야?"
+            },
+            {
+              "id": "fko_16",
+              "tone": "📘 따뜻한 공감 & 응원",
+              "source": "시청자 응원 멘트",
+              "est_sec": 26,
+              "text": "사실 나도 처음엔 비문학 지문만 보면 졸리고 막막했거든. 근데 이렇게 아빠랑 수다 떨듯이 하나씩 뜯어보니까 머리에 쏙쏙 들어오더라! 공부하느라 지친 친구들도 우리랑 같이 부담 없이 들으면서 힘냈으면 좋겠어!"
+            }
+          ]
+        },
+        {
+          "part_no": 5,
+          "title": "빠른 템포 퀴즈 · 숫자 · 클로징",
+          "goal": "경쾌한 리듬, 숫자·외래어 발음, 쇼츠/엔딩 훅 톤",
+          "cards": [
+            {
+              "id": "fko_17",
+              "tone": "⚡ 경쾌한 쇼츠 훅",
+              "source": "쇼츠 오프닝 스타일",
+              "est_sec": 24,
+              "text": "잠깐! 지금 스크롤 멈춰봐! 수능특강 독서 지문, 세 번 읽어도 머리에 안 남는 사람 손 들어봐! 하버드 학습센터에서 공개한 딱 다섯 단계만 기억하면, 오늘부터 비문학 읽는 속도가 완전히 달라진다고!"
+            },
+            {
+              "id": "fko_18",
+              "tone": "⚡ 숫자 · 리스트 낭독",
+              "source": "5단계 체크",
+              "est_sec": 26,
+              "text": "하나, 삼십 초 만에 전체 구조를 훑어보기! 둘, 소제목을 질문으로 바꿔 보기! 셋, 답을 찾으며 핵심어에 밑줄 긋기! 넷, 책을 덮고 내 말로 소리 내어 말해보기! 다섯, 하루 뒤에 딱 한 번만 복습하기! 생각보다 엄청 간단하지?"
+            },
+            {
+              "id": "fko_19",
+              "tone": "⚡ 또렷한 과학·사회 용어",
+              "source": "수특 핵심 어휘",
+              "est_sec": 26,
+              "text": "어포던스, 계면활성제, 가상 메모리, 형식 논리학, 관계형 데이터베이스, 그리고 롤스의 무지의 베일까지! 이름만 들으면 외계어 같지만, 알고 보면 다 우리 스마트폰이랑 일상생활 속에 숨어 있는 개념들이라니까!"
+            },
+            {
+              "id": "fko_20",
+              "tone": "⚡ 상큼한 엔딩",
+              "source": "채널 엔딩",
+              "est_sec": 24,
+              "text": "오늘도 듀공북스 미니미니랑 함께해 줘서 정말 고마워! 무료 한자 쓰기 노트 PDF도 꼭 받아 가고, 궁금한 지문 있으면 댓글로 남겨줘! 구독이랑 좋아요 꾹 눌러주는 센스, 잊지 마! 다음 화에서 또 만나, 안녕~!"
+            }
+          ]
+        },
+        {
+          "part_no": 6,
+          "title": "한국어 전 음소·발음 정밀 커버리지",
+          "goal": "고음/중음 전 대역에서 자음·모음·받침 발음이 뭉개지지 않도록 정밀 보강",
+          "cards": [
+            {
+              "id": "fko_21",
+              "tone": "🎯 발음 정밀 (파열음·된소리)",
+              "source": "음소 밸런스 1",
+              "est_sec": 26,
+              "text": "가방, 까치, 카드를 책상 위에 나란히 놓았다. 다람쥐가 따뜻한 딸기를 따서 타조에게 건넸다. 바닷가 바람이 빠르고 파랗게 불어왔다. 사자가 쌀밥을 싸서 자두, 짜장면, 차와 함께 맛있게 먹었다."
+            },
+            {
+              "id": "fko_22",
+              "tone": "🎯 발음 정밀 (받침 연음·유음화)",
+              "source": "음소 밸런스 2",
+              "est_sec": 26,
+              "text": "설날 아침에 신라의 역사와 광한루의 전설을 읽었다. 독립문 앞에서 국물 요리와 한국 문학을 이야기했다. 꽃잎이 흩날리는 숲속 길에서 맑은 물소리를 들으며 깊이 생각에 잠겼다."
+            },
+            {
+              "id": "fko_23",
+              "tone": "🎯 발음 정밀 (복합 모음·외래어)",
+              "source": "음소 밸런스 3",
+              "est_sec": 26,
+              "text": "의사 선생님이 회의실에서 여의도 야외 공연 계획을 논의했다. 웨이브, 플랫폼, 알고리즘, 인터페이스, 인공지능, 데이터베이스, 그리고 하버드 스탠퍼드 프로젝트까지 또박또박 발음해 본다."
+            },
+            {
+              "id": "fko_24",
+              "tone": "🎯 음역대 스윕 (차분→하이텐션)",
+              "source": "음역대 확장",
+              "est_sec": 26,
+              "text": "(차분한 중저음) 조용한 밤에 라디오를 듣듯 나긋나긋하고 차분하게 말해 볼게요. (평소 톤) 지금이 제가 평소 가장 편하게 수다 떨 때의 목소리예요. (하이텐션 고음) 와아! 드디어 녹음 끝났다! 우리 진짜 최고야!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "female_en",
+      "label": "여자 영어",
+      "sublabel": "미니미니 (EN)",
+      "model_name": "Minimini_EN_v2",
+      "filename": "minimini_en_raw.wav",
+      "lang": "en",
+      "badge_color": "#9333ea",
+      "description": "영어 버전 미니미니 RVC 학습용 스크립트. 밝고 생동감 넘치는 코호스트 리액션, 엉뚱한 농담, 똑 부러지는 요약과 영어 전 음소 커버리지를 담았습니다.",
+      "parts": [
+        {
+          "part_no": 1,
+          "title": "High-Energy Opening & Fun Reactions",
+          "goal": "Bright, expressive daughter co-host energy and natural English exclamations",
+          "cards": [
+            {
+              "id": "fen_01",
+              "tone": "🔥 High-Energy Opening",
+              "source": "Intro & Ep.1 SQ3R",
+              "est_sec": 25,
+              "text": "Minimini! Dad, seriously, listen to me for one second! I literally just finished reading a super long, super dense nonfiction passage—and guess what stayed in my brain when I looked up? Just two words: I'm hungry!"
+            },
+            {
+              "id": "fen_02",
+              "tone": "😆 Playful Dramatic",
+              "source": "Ep.2 Logic (Husserl)",
+              "est_sec": 26,
+              "text": "Dad, I officially give up! I've been pulling my hair out for twenty minutes over this logic chapter! Like, does formal logic pay for my lunch? Huh? Is Aristotle going to walk through the front door and buy me crispy fried chicken?"
+            },
+            {
+              "id": "fen_03",
+              "tone": "🤩 Amazed & Excited",
+              "source": "Theater & Media",
+              "est_sec": 26,
+              "text": "Whoa... no way! I literally just got goosebumps! Come look at this right now! My tiny bedroom just turned into a massive stadium concert! The camera angles are unreal, the lighting is insane, and not a single note is out of tune!"
+            },
+            {
+              "id": "fen_04",
+              "tone": "😭 Over-the-Top Drama",
+              "source": "Ep.3 Fiction (Walton)",
+              "est_sec": 26,
+              "text": "Ugh, Dad, don't come in! My entire world just shattered into a million pieces! The main character—our sweet, brave hero—just died! I stayed up all night reading fifteen volumes together with him! How could the author do this to me?"
+            }
+          ]
+        },
+        {
+          "part_no": 2,
+          "title": "Witty Jokes & Curious Questions",
+          "goal": "Rising intonation, playful banter, expressive comedic timing",
+          "cards": [
+            {
+              "id": "fen_05",
+              "tone": "😂 Playful Wordplay",
+              "source": "Ep.1 SQ3R Method",
+              "est_sec": 26,
+              "text": "Wait, SQ3R? What on earth is that—the newest robot vacuum model, or some secret sci-fi spaceship code? Don't tell me it's another terrifying math formula, because my brain is already running on two percent battery!"
+            },
+            {
+              "id": "fen_06",
+              "tone": "😂 Cheeky Comeback",
+              "source": "Ep.2 Logic (Husserl)",
+              "est_sec": 26,
+              "text": "Excuse me? Nonsense? Are you implying that I normally talk nonsense, Dad? For your information, I am an extremely logical person! Wait—so formal logic doesn't mean wearing a fancy suit? Okay, now I'm actually curious!"
+            },
+            {
+              "id": "fen_07",
+              "tone": "❓ Rapid-Fire Curiosity",
+              "source": "Ep.2 Husserl",
+              "est_sec": 26,
+              "text": "Aristotle—oh, the bearded Greek philosopher who spent all day thinking? Got it. Wait, then why does Edmund Husserl suddenly show up two thousand years later? Did they actually disagree about how human logic works?"
+            },
+            {
+              "id": "fen_08",
+              "tone": "😂 Snack Banter",
+              "source": "Income & Substitution Effect",
+              "est_sec": 26,
+              "text": "Hold everything! Did you just say income effect and substitution effect? Because my allowance literally hit zero yesterday, so I'm actively searching for a snack substitute! Wait—is this your subtle way of offering to treat me to barbecue tonight?"
+            }
+          ]
+        },
+        {
+          "part_no": 3,
+          "title": "Relatable Chat & Everyday Banter",
+          "goal": "Natural mid-register conversational English with smooth rhythm",
+          "cards": [
+            {
+              "id": "fen_09",
+              "tone": "🗣️ Relatable Venting",
+              "source": "Ep.1 SQ3R Method",
+              "est_sec": 26,
+              "text": "I'm not even joking—my brain feels like a giant eraser sometimes. My eyes clearly scanned every single sentence from left to right, yet my mind went completely on strike. The words just evaporated into thin air! Tell me I'm not the only one!"
+            },
+            {
+              "id": "fen_10",
+              "tone": "🗣️ Playful Excuse",
+              "source": "Affordance Design",
+              "est_sec": 28,
+              "text": "Ugh, why do I keep pulling open this refrigerator handle when I'm not even hungry? And no, I'm not being distracted! Opening and closing the fridge door was my brilliant strategy to create gentle white noise—just like a peaceful study library!"
+            },
+            {
+              "id": "fen_11",
+              "tone": "🗣️ Skeptical → Intrigued",
+              "source": "Affordance Design",
+              "est_sec": 25,
+              "text": "No way, stop teasing me! Are you seriously telling me that a refrigerator door handle and a quiet library are connected to today's reading passage? Fine, fine—I'll open the book right now. You've got five minutes to convince me!"
+            },
+            {
+              "id": "fen_12",
+              "tone": "🗣️ Thoughtful Shift",
+              "source": "Theater & Media",
+              "est_sec": 26,
+              "text": "Shh, Dad, wait—my favorite singer is hitting the big high note right now! Show a little respect for art, please! Hmm... okay, now that you mention it, singing along with thousands of fans live in a real arena does feel completely different."
+            }
+          ]
+        },
+        {
+          "part_no": 4,
+          "title": "Aha! Moments & Sharp Summaries",
+          "goal": "Clear, bright articulation and confident explanatory tone",
+          "cards": [
+            {
+              "id": "fen_13",
+              "tone": "💡 Bright Aha Moment",
+              "source": "Ep.1 SQ3R Method",
+              "est_sec": 26,
+              "text": "Oh! Wait a minute—now it totally clicks! Instead of staring blankly from line one to the end, you skim the big picture first and turn headings into questions. That way your brain wakes up like a detective hunting for clues!"
+            },
+            {
+              "id": "fen_14",
+              "tone": "📘 Clear Recap",
+              "source": "Ep.3 Fiction (Walton)",
+              "est_sec": 26,
+              "text": "Aha! So when I cried over my fantasy novel, I wasn't tricked into thinking the hero was real—I was simply diving wholeheartedly into a game of make-believe! Who knew philosophers wrote entire books just to explain why we cry at stories?"
+            },
+            {
+              "id": "fen_15",
+              "tone": "📘 Confident Explanation",
+              "source": "Income & Substitution Effect",
+              "est_sec": 26,
+              "text": "Let me recap! If my favorite spicy rice cakes suddenly get pricier, buying less because my allowance feels smaller is the income effect—and switching to cheaper fish cakes instead is the substitution effect. Pretty sharp, right, Dad?"
+            },
+            {
+              "id": "fen_16",
+              "tone": "📘 Warm Encouragement",
+              "source": "Listener Support",
+              "est_sec": 26,
+              "text": "Honestly, tough academic passages used to make me sleepy in two seconds flat. But unpacking them together like a casual living-room chat makes everything stick so much better. If you're studying late tonight, hang in there—you've got this!"
+            }
+          ]
+        },
+        {
+          "part_no": 5,
+          "title": "Snappy Hooks, Numbers & Outro",
+          "goal": "Upbeat Shorts pacing, crisp numbers, and friendly sign-off",
+          "cards": [
+            {
+              "id": "fen_17",
+              "tone": "⚡ Snappy Shorts Hook",
+              "source": "Shorts Opening",
+              "est_sec": 24,
+              "text": "Hold on—stop scrolling for ten seconds! Raise your hand if you've ever read a textbook page three times and still remembered nothing! Just five tiny habits from Harvard's learning center can completely upgrade how fast you absorb tough texts!"
+            },
+            {
+              "id": "fen_18",
+              "tone": "⚡ Crisp Numbered List",
+              "source": "5-Step Checklist",
+              "est_sec": 26,
+              "text": "Step one: survey the structure in thirty seconds! Step two: turn every subheading into a question! Step three: read actively to hunt for answers! Step four: close the book and recite it out loud! Step five: review once tomorrow! Easy, right?"
+            },
+            {
+              "id": "fen_19",
+              "tone": "⚡ Academic Vocabulary",
+              "source": "Key Terms",
+              "est_sec": 26,
+              "text": "Affordance design, pulmonary surfactant, virtual memory, formal logic, relational databases, and John Rawls' veil of ignorance! They sound like alien sci-fi words at first, yet every single one hides right inside our everyday lives!"
+            },
+            {
+              "id": "fen_20",
+              "tone": "⚡ Bright Outro",
+              "source": "Channel Closing",
+              "est_sec": 24,
+              "text": "Thanks so much for hanging out with Dugongbooks and Minimini today! Don't forget to grab the free PDF worksheet down in the description, drop a comment with topics you want next, and hit like and subscribe! See you next time, bye!"
+            }
+          ]
+        },
+        {
+          "part_no": 6,
+          "title": "English Phoneme Precision Coverage",
+          "goal": "Full consonant/vowel clarity across bright female vocal range",
+          "cards": [
+            {
+              "id": "fen_21",
+              "tone": "🎯 Phonetics (TH / R / L)",
+              "source": "Phoneme Balance 1",
+              "est_sec": 25,
+              "text": "Three thoughtful authors gathered together on Thursday afternoon to read a thrilling thriller. Really lovely yellow lilies bloomed along the narrow rural railway tracks right by the river."
+            },
+            {
+              "id": "fen_22",
+              "tone": "🎯 Phonetics (F / V / P / B)",
+              "source": "Phoneme Balance 2",
+              "est_sec": 25,
+              "text": "Five vivid violins played a very fine piece before the vibrant festival began. Bright blue pebbles bounced playfully past the purple backpack beside the peaceful pavilion."
+            },
+            {
+              "id": "fen_23",
+              "tone": "🎯 Phonetics (S / Z / SH / CH / J)",
+              "source": "Phoneme Balance 3",
+              "est_sec": 25,
+              "text": "She chose fresh peaches, crunchy chips, and sizzling cheese pizza at the cozy plaza. Judges usually measure visual illusions with precision, patience, and genuine curiosity."
+            },
+            {
+              "id": "fen_24",
+              "tone": "🎯 Pitch Range Sweep",
+              "source": "Range Calibration",
+              "est_sec": 25,
+              "text": "(Calm low) Speaking softly and smoothly like a cozy late-night radio host. (Mid natural) Here is my relaxed everyday chatting voice right in the comfortable center. (Bright high) Yay! We officially finished the entire recording! High five!"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
