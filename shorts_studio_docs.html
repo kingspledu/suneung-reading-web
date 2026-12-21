@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>듀공북스 미니미니 — 3D 치비 키네틱 쇼츠 스튜디오 재현 아카이브</title>
+  <style>
+    :root {
+      --bg: #F6F4EE;
+      --card: #FFFFFF;
+      --ink: #14161C;
+      --muted: #5A6070;
+      --blue: #2563EB;
+      --coral: #E14D3A;
+      --border: rgba(20, 22, 28, 0.10);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Pretendard', 'Noto Sans KR', -apple-system, sans-serif;
+      background-color: var(--bg);
+      background-image: radial-gradient(rgba(20, 22, 28, 0.08) 1.2px, transparent 1.2px);
+      background-size: 22px 22px;
+      color: var(--ink);
+      line-height: 1.6;
+      padding: 36px 20px 80px;
+    }
+    .wrap { max-width: 1040px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px; }
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 28px 30px;
+      box-shadow: 0 10px 30px rgba(20, 22, 28, 0.06);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .eyebrow {
+      display: inline-flex; align-self: flex-start;
+      font-size: 11px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase;
+      padding: 4px 10px; border-radius: 6px;
+      background: rgba(37, 99, 235, 0.10); color: var(--blue);
+    }
+    h1 { font-size: clamp(24px, 3.6vw, 34px); font-weight: 900; letter-spacing: -0.03em; }
+    .lead { color: var(--muted); font-size: 15px; }
+    .cta-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 6px; }
+    .btn {
+      text-decoration: none; font-size: 13px; font-weight: 800;
+      padding: 10px 16px; border-radius: 10px; border: 1px solid var(--border);
+      background: var(--card); color: var(--ink); transition: all 0.15s ease;
+      cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+    }
+    .btn:hover { transform: translateY(-1px); border-color: var(--blue); }
+    .btn.primary { background: var(--blue); color: #fff; border-color: var(--blue); }
+    .btn.coral { background: var(--coral); color: #fff; border-color: var(--coral); }
+    section.card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 20px; padding: 24px 26px;
+      box-shadow: 0 8px 24px rgba(20, 22, 28, 0.05);
+      display: flex; flex-direction: column; gap: 16px;
+    }
+    h2 { font-size: 19px; font-weight: 900; letter-spacing: -0.02em; }
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+    figure {
+      border: 1px solid var(--border); border-radius: 14px; overflow: hidden;
+      background: #faf9f6; display: flex; flex-direction: column;
+    }
+    figure img { width: 100%; height: auto; display: block; }
+    figcaption { font-size: 12px; font-weight: 700; color: var(--muted); padding: 8px 12px; text-align: center; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { padding: 10px 10px; border-bottom: 1px solid var(--border); text-align: left; }
+    th { font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    code {
+      background: rgba(20, 22, 28, 0.06); padding: 2px 6px; border-radius: 5px;
+      font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 12px;
+    }
+    .copy-pill {
+      font-size: 11px; font-weight: 800; padding: 5px 10px; border-radius: 8px;
+      border: 1px solid rgba(37, 99, 235, 0.35); background: rgba(37, 99, 235, 0.08);
+      color: var(--blue); cursor: pointer;
+    }
+    .copy-pill:hover { background: var(--blue); color: #fff; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="eyebrow">DUOGONGBOOKS × MINIMINI · COMPLETE REPRODUCTION HUB</span>
+      <h1>3D 치비 키네틱 쇼츠 스튜디오 — 전체 리소스 & 재현 아카이브</h1>
+      <p class="lead">
+        코믹 300 팟캐스트 롱폼 유입용 쇼츠 제작에 사용된 <strong>웹 스튜디오, 13편 S-Tier 웃음 훅(5ms 싱크 검증), 3D 치비 36표정 모듈 스프라이트, 원본 3×2 시트, 파이썬/FFmpeg 재현 스크립트, 마스터 가이드</strong> 전체를 한곳에 공개 배포했습니다.
+      </p>
+      <div class="cta-row">
+        <a class="btn primary" href="shorts_kinetic_studio.html">🎬 통합 키네틱 쇼츠 스튜디오 열기</a>
+        <a class="btn coral" href="chibi_lipsync_6step.html">👄 6단계 바이심 단독 테스트</a>
+        <a class="btn" href="chibi_lipsync_4step.html">4단계 키네틱</a>
+        <a class="btn" href="chibi_lipsync_2step.html">2단계 PNGTuber</a>
+        <a class="btn" href="https://github.com/kingspledu/suneung-reading-web" target="_blank">📦 GitHub 저장소</a>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>1. 13편 S-Tier 웃음 쇼츠 — 원클릭 스튜디오 & OBS 직결 URL</h2>
+      <table>
+        <thead>
+          <tr><th>에피소드</th><th>스튜디오 바로 열기</th><th>OBS 풀스크린 자동재생 URL</th></tr>
+        </thead>
+        <tbody id="shortsTable"></tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>2. 3D 치비 캐릭터 마스터 & 36표정 모듈 리깅 에셋</h2>
+      <div class="grid-4">
+        <figure><img src="media/branding/chibi3d/chibi3d_dugongbooks.jpg" alt="듀공북스"><figcaption>듀공북스 3D 치비 마스터</figcaption></figure>
+        <figure><img src="media/branding/chibi3d/chibi3d_minimini.jpg" alt="미니미니"><figcaption>미니미니 3D 치비 마스터</figcaption></figure>
+        <figure><img src="media/branding/chibi3d/chibi3d_sofa_friend.jpg" alt="소파 친구"><figcaption>소파 친구 3D 치비 마스터</figcaption></figure>
+        <figure><img src="media/branding/chibi3d/chibi3d_trio_group.jpg" alt="3인 단체"><figcaption>3인 단체 디오라마</figcaption></figure>
+      </div>
+      <div class="grid-2">
+        <figure><img src="media/branding/chibi3d/sprites/_verify_18_sprites.png" alt="18종 입모양"><figcaption>하안면 18종 투명 RGBA 입모양 (6바이심 × 3인)</figcaption></figure>
+        <figure><img src="media/branding/chibi3d/sprites/_verify_eye_overlays_on_open_mouth.png" alt="18종 눈표정"><figcaption>상안면 18종 눈·눈썹 오버레이 조합 (36표정)</figcaption></figure>
+      </div>
+      <figure><img src="media/branding/chibi3d/banner_torn_paper_top.png" alt="Torn Paper 배너"><figcaption>최상단 Torn Paper 콜라주 배너 (투명 RGBA)</figcaption></figure>
+    </section>
+
+    <section class="card">
+      <h2>3. 재현에 필요한 문서 · 원본 시트 · 파이프라인 스크립트</h2>
+      <div class="cta-row">
+        <a class="btn" href="docs/shorts_studio/SHORTS_STUDIO_MASTER_GUIDE.md">📘 마스터 재현 가이드 (.md)</a>
+        <a class="btn" href="docs/shorts_studio/COMIC300_COMEDY_HOOKS_MASTER.md">😂 33편 전체 웃음포인트 카탈로그 (.md)</a>
+        <a class="btn" href="docs/shorts_studio/PLAN_SHORTS_KINETIC_STUDIO.md">🗺️ 스튜디오 아키텍처 계획서 (.md)</a>
+        <a class="btn" href="docs/shorts_studio/PLAN_3SEC_HOOK.md">⚡ 0~3초 후킹 리엔지니어링 계획서 (.md)</a>
+        <a class="btn" href="data/shorts_hooks/manifest.json">📄 manifest.json</a>
+        <a class="btn" href="data/shorts_hooks/comedy_hooks_catalog.json">📄 comedy_hooks_catalog.json</a>
+      </div>
+      <p class="lead" style="font-size:13px;">
+        • WhisperX 추출: <code>work/whisperx_to_lipsync.py</code><br />
+        • 자연 점프컷 & 5ms 싱크 빌더: <code>work/shorts_pipeline/build_smooth_jumpcut_shorts.py</code><br />
+        • 3×2 스프라이트 추출기: <code>work/shorts_pipeline/extract_chibi_sprites.py</code><br />
+        • 원본 3×2 소스 시트 7종: <code>media/branding/chibi3d/raw_sheets/</code>
+      </p>
+    </section>
+  </div>
+
+  <script>
+    fetch('data/shorts_hooks/manifest.json?t=' + Date.now())
+      .then(r => r.json())
+      .then(list => {
+        const base = new URL('shorts_kinetic_studio.html', window.location.href).href;
+        const tbody = document.getElementById('shortsTable');
+        tbody.innerHTML = list.map(it => {
+          const studioUrl = `${base}?script=${encodeURIComponent(it.json)}`;
+          const obsUrl = `${base}?script=${encodeURIComponent(it.json)}&obs=1&autoplay=1`;
+          return `<tr>
+            <td><strong>${it.label}</strong></td>
+            <td><a class="btn" style="padding:5px 10px;font-size:12px" href="${studioUrl}">▶ 열기</a></td>
+            <td><button class="copy-pill" data-url="${obsUrl}">📋 OBS URL 복사</button></td>
+          </tr>`;
+        }).join('');
+        tbody.querySelectorAll('.copy-pill').forEach(btn => {
+          btn.addEventListener('click', () => {
+            navigator.clipboard.writeText(btn.dataset.url);
+            btn.textContent = '✔ 복사됨!';
+            setTimeout(() => btn.textContent = '📋 OBS URL 복사', 1600);
+          });
+        });
+      });
+  </script>
+</body>
+</html>
