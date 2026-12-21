@@ -313,7 +313,7 @@
         const resp = await fetch(`data/nlm_comic/${pid}.json`);
         data = await resp.json();
         document.getElementById('comicTitle').textContent = data.title;
-        document.getElementById('comicSub').textContent = `${data.textbookRef} · 듀공북스님(머리 위 선글라스) × 미니미니 × 걸그룹 센터 친구`;
+        document.getElementById('comicSub').textContent = `${data.textbookRef} · 듀공북스님(검정 뿔테 안경) × 미니미니 × 소파 친구`;
         editionTabs.innerHTML = data.editions.map((ed, i) =>
           `<button class="pill ${i === 0 ? 'active' : ''}" type="button" data-ed="${i}">${ed.name}</button>`
         ).join('');
