@@ -11,11 +11,11 @@
       "name": "듀공북스님 (아빠)",
       "role": "40대 한국인 아빠 · 영어강사 / 프로그래머",
       "heightCm": 177,
-      "build": "177cm, noticeably chubby and stocky big-bear dad-bod build with broad shoulders, round soft belly, and warm fuller cheeks (177cm 통통하고 듬직한 곰 같은 푸근한 아빠 체격)",
-      "hair": "Korean two-block man bun hairstyle with crisp 3mm shaved/faded sides and back, longer dark-black top hair neatly tied back into a man bun, with stylish dark sunglasses pushed up resting on top of his head like a headband (옆머리 3mm 투블럭 맨번 + 선글라스를 머리띠처럼 머리 위에 올려 쓴 스타일)",
-      "face": "Early 40s friendly handsome chubby-cheeked Korean dad, 100% CLEAN-SHAVEN smooth jawline with ZERO beard and ZERO stubble, warm sharp eyes clearly visible (sunglasses resting on top of head, NEVER over eyes), charismatic warm smile or hilarious exasperated sitcom reaction (수염 전혀 없는 깔끔하고 부드러운 인상)",
-      "outfit": "Relaxed-fit black crewneck t-shirt (or cozy black hoodie) showing his chubby stocky torso, classic medium-blue denim jeans, polished brown leather loafers, dark sunglasses perched on top of his head like a headband (검정 라운드티/후드티 + 청바지 + 갈색 로퍼 + 머리 위 선글라스)",
-      "promptAnchor": "Early-40s friendly Korean dad 'Dugongbooks', 177cm tall noticeably chubby and stocky warm bear-like dad-bod build with broad shoulders, fuller round cheeks, 100% CLEAN-SHAVEN smooth face with ZERO beard, ZERO stubble, and ZERO facial hair, soft chubby belly, sharp two-block man bun hairstyle with 3mm closely shaved sides and dark hair tied in a neat back bun, ALWAYS wearing stylish dark sunglasses pushed up resting on top of his head like a headband (never covering his eyes), wearing a relaxed-fit black crewneck t-shirt (or black hoodie), classic blue jeans, and brown leather loafers"
+      "build": "177cm, healthy +10kg athletic-bulked sturdy Korean dad physique with broad shoulders, strong arms, and solid frame (177cm +10kg 건강하게 벌크업된 듬직한 아빠 체격)",
+      "hair": "Korean two-block man bun hairstyle with crisp 3mm shaved/faded sides and back, glossy dark brown-black top hair neatly tied back into a man bun with natural loose webtoon strands (옆머리 3mm 투블럭 맨번)",
+      "face": "Early 40s handsome-friendly Korean Naver Webtoon dad, 100% CLEAN-SHAVEN smooth jawline with ZERO beard and ZERO stubble, bright warm smile with subtle natural nasolabial laugh lines (옅은 팔자주름), wearing stylish matte black horn-rimmed eyeglasses (검정 뿔테 안경) with expressive eyes clearly visible (수염 0%·미소 옆 옅은 팔자주름·검정 뿔테 안경)",
+      "outfit": "Well-fitted matte black crewneck short-sleeve t-shirt (or relaxed matte black hoodie), medium-wash slim-straight blue denim jeans, polished brown leather loafers, stylish matte black horn-rimmed eyeglasses (검정 라운드티/후드티 + 청바지 + 갈색 로퍼 + 검정 뿔테 안경)",
+      "promptAnchor": "Early-40s handsome-friendly Korean Naver Webtoon dad 'Dugongbooks', 177cm tall healthy +10kg athletic-bulked sturdy build with broad shoulders and strong arms, 100% CLEAN-SHAVEN smooth face with ZERO beard, ZERO stubble, and ZERO facial hair, bright warm smile with ONLY subtle natural nasolabial smile lines (옅은 팔자주름), stylish matte black horn-rimmed eyeglasses (검정 뿔테 안경), sharp two-block man bun hairstyle with 3mm closely shaved sides and dark hair tied in a neat back bun, wearing a well-fitted matte black crewneck t-shirt (or matte black hoodie), medium-wash blue jeans, and brown leather loafers"
     },
     {
       "id": "minimini",
@@ -41,8 +41,8 @@
     }
   ],
   "heightComparison": {
-    "summary": "듀공북스님(177cm, 통통·듬직한 아빠 체격 · 머리 위 선글라스) vs 소파 친구(167cm, 정체 비밀 미스터리 초미녀) vs 미니미니(163cm, 발랄한 고1 딸) — 3인 확실한 체격·헤어·의상 대비",
-    "promptAnchor": "Clear 3-character contrast: Dugongbooks (177cm noticeably chubby stocky warm dad-bod build with fuller cheeks, 100% CLEAN-SHAVEN smooth face with ZERO beard or stubble, 3mm two-block man bun and stylish dark sunglasses perched on top of his head like a headband, wearing black tee, blue jeans, brown loafers), Sofa Friend (167cm slender mysterious beauty with long ash-brown wavy hair in pastel lavender cropped tweed cardigan), and Minimini (163cm lively high school girl with straight black hair in cream-and-coral cardigan)"
+    "summary": "듀공북스님(177cm, +10kg 벌크업 듬직한 체격·검정 뿔테 안경·옅은 팔자주름·수염 0%) vs 소파 친구(167cm, 정체 비밀 미스터리 초미녀) vs 미니미니(163cm, 발랄한 고1 딸) — 3인 확실한 체격·헤어·의상 대비",
+    "promptAnchor": "Clear 3-character contrast in authentic Korean Naver Webtoon style: Dugongbooks (177cm healthy +10kg athletic-bulked sturdy dad build, 100% CLEAN-SHAVEN smooth face with subtle natural nasolabial smile lines only, 3mm two-block man bun, stylish matte black horn-rimmed eyeglasses, matte black crewneck tee, blue jeans, brown loafers), Sofa Friend (167cm slender mysterious beauty with long ash-brown wavy hair in pastel lavender cropped tweed cardigan), and Minimini (163cm lively high school girl with straight black hair in cream-and-coral cardigan)"
   },
   "settingBible": {
     "primary": "따뜻하고 세련된 한국 아파트 거실 (패브릭 소파, 우드 거실 테이블, 2027 수능특강 독서 교재, 노트북, 커피 머그, 치킨/간식, 뒷면 책장)",
