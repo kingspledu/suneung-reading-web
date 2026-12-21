@@ -13,9 +13,9 @@
       "heightCm": 177,
       "build": "177cm, noticeably chubby and stocky big-bear dad-bod build with broad shoulders, round soft belly, and warm fuller cheeks (177cm 통통하고 듬직한 곰 같은 푸근한 아빠 체격)",
       "hair": "Korean two-block man bun hairstyle with crisp 3mm shaved/faded sides and back, longer dark-black top hair neatly tied back into a man bun, with stylish dark sunglasses pushed up resting on top of his head like a headband (옆머리 3mm 투블럭 맨번 + 선글라스를 머리띠처럼 머리 위에 올려 쓴 스타일)",
-      "face": "Early 40s friendly handsome chubby-cheeked Korean dad with light stubble, warm sharp eyes clearly visible (sunglasses resting on top of head, NEVER over eyes), charismatic warm smile or hilarious exasperated sitcom reaction",
+      "face": "Early 40s friendly handsome chubby-cheeked Korean dad, 100% CLEAN-SHAVEN smooth jawline with ZERO beard and ZERO stubble, warm sharp eyes clearly visible (sunglasses resting on top of head, NEVER over eyes), charismatic warm smile or hilarious exasperated sitcom reaction (수염 전혀 없는 깔끔하고 부드러운 인상)",
       "outfit": "Relaxed-fit black crewneck t-shirt (or cozy black hoodie) showing his chubby stocky torso, classic medium-blue denim jeans, polished brown leather loafers, dark sunglasses perched on top of his head like a headband (검정 라운드티/후드티 + 청바지 + 갈색 로퍼 + 머리 위 선글라스)",
-      "promptAnchor": "Early-40s friendly Korean dad 'Dugongbooks', 177cm tall noticeably chubby and stocky warm bear-like dad-bod build with broad shoulders, fuller round cheeks, light stubble, and a soft chubby belly, sharp two-block man bun hairstyle with 3mm closely shaved sides and dark hair tied in a neat back bun, ALWAYS wearing stylish dark sunglasses pushed up resting on top of his head like a headband (never covering his eyes), wearing a relaxed-fit black crewneck t-shirt (or black hoodie), classic blue jeans, and brown leather loafers"
+      "promptAnchor": "Early-40s friendly Korean dad 'Dugongbooks', 177cm tall noticeably chubby and stocky warm bear-like dad-bod build with broad shoulders, fuller round cheeks, 100% CLEAN-SHAVEN smooth face with ZERO beard, ZERO stubble, and ZERO facial hair, soft chubby belly, sharp two-block man bun hairstyle with 3mm closely shaved sides and dark hair tied in a neat back bun, ALWAYS wearing stylish dark sunglasses pushed up resting on top of his head like a headband (never covering his eyes), wearing a relaxed-fit black crewneck t-shirt (or black hoodie), classic blue jeans, and brown leather loafers"
     },
     {
       "id": "minimini",
@@ -42,7 +42,7 @@
   ],
   "heightComparison": {
     "summary": "듀공북스님(177cm, 통통·듬직한 아빠 체격 · 머리 위 선글라스) vs 소파 친구(167cm, 정체 비밀 미스터리 초미녀) vs 미니미니(163cm, 발랄한 고1 딸) — 3인 확실한 체격·헤어·의상 대비",
-    "promptAnchor": "Clear 3-character contrast: Dugongbooks (177cm noticeably chubby stocky warm dad-bod build with fuller cheeks, 3mm two-block man bun and stylish dark sunglasses perched on top of his head like a headband, wearing black tee, blue jeans, brown loafers), Sofa Friend (167cm slender mysterious beauty with long ash-brown wavy hair in pastel lavender cropped tweed cardigan), and Minimini (163cm lively high school girl with straight black hair in cream-and-coral cardigan)"
+    "promptAnchor": "Clear 3-character contrast: Dugongbooks (177cm noticeably chubby stocky warm dad-bod build with fuller cheeks, 100% CLEAN-SHAVEN smooth face with ZERO beard or stubble, 3mm two-block man bun and stylish dark sunglasses perched on top of his head like a headband, wearing black tee, blue jeans, brown loafers), Sofa Friend (167cm slender mysterious beauty with long ash-brown wavy hair in pastel lavender cropped tweed cardigan), and Minimini (163cm lively high school girl with straight black hair in cream-and-coral cardigan)"
   },
   "settingBible": {
     "primary": "따뜻하고 세련된 한국 아파트 거실 (패브릭 소파, 우드 거실 테이블, 2027 수능특강 독서 교재, 노트북, 커피 머그, 치킨/간식, 뒷면 책장)",
