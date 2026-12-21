@@ -1,0 +1,708 @@
+{
+  "id": "s11_p093_hume_miracles",
+  "episodeTitle": "흄의 기적론 · 죽은 치킨 부활 기적?!",
+  "audioSrc": "media/audio/shorts_hooks/s11_p093_hume_miracles.m4a",
+  "sourceRange": {
+    "start": 67.54,
+    "end": 112.61
+  },
+  "duration": 36.82,
+  "language": "ko",
+  "segments": [
+    {
+      "speaker": "minimini",
+      "start": 0.05,
+      "end": 2.21,
+      "text": "죽은 치킨이 살아나는 기적이 일어났다고",
+      "emotion": "surprised",
+      "fx": "🔥 드립폭발",
+      "words": [
+        {
+          "word": "죽은",
+          "start": 0.05,
+          "end": 0.57,
+          "speaker": "minimini"
+        },
+        {
+          "word": "치킨이",
+          "start": 0.57,
+          "end": 0.93,
+          "speaker": "minimini"
+        },
+        {
+          "word": "살아나는",
+          "start": 0.93,
+          "end": 1.31,
+          "speaker": "minimini"
+        },
+        {
+          "word": "기적이",
+          "start": 1.31,
+          "end": 1.73,
+          "speaker": "minimini"
+        },
+        {
+          "word": "일어났다고",
+          "start": 1.73,
+          "end": 2.21,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 2.21,
+      "end": 4.71,
+      "text": "이건 명백한 초자연적 사건이야",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "이건",
+          "start": 2.21,
+          "end": 2.79,
+          "speaker": "minimini"
+        },
+        {
+          "word": "명백한",
+          "start": 2.79,
+          "end": 3.49,
+          "speaker": "minimini"
+        },
+        {
+          "word": "초자연적",
+          "start": 3.49,
+          "end": 4.21,
+          "speaker": "minimini"
+        },
+        {
+          "word": "사건이야",
+          "start": 4.21,
+          "end": 4.71,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 4.945,
+      "end": 6.545,
+      "text": "미니미니야",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "미니미니야",
+          "start": 4.945,
+          "end": 6.545,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 6.545,
+      "end": 8.525,
+      "text": "거기 소파에 있는 친구 표정 좀 봐라",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "거기",
+          "start": 6.545,
+          "end": 6.865,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "소파에",
+          "start": 6.865,
+          "end": 7.325,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "있는",
+          "start": 7.325,
+          "end": 7.445,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "친구",
+          "start": 7.445,
+          "end": 7.665,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "표정",
+          "start": 7.665,
+          "end": 7.965,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "좀",
+          "start": 7.965,
+          "end": 8.105,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "봐라",
+          "start": 8.105,
+          "end": 8.525,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 8.72,
+      "end": 11.68,
+      "text": "쟤가 또 배가 고파서 헛것을 보나 하는 표정이 잖니",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "쟤가",
+          "start": 8.72,
+          "end": 9.14,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "또",
+          "start": 9.14,
+          "end": 9.38,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "배가",
+          "start": 9.38,
+          "end": 9.68,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "고파서",
+          "start": 9.68,
+          "end": 10.02,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "헛것을",
+          "start": 10.02,
+          "end": 10.48,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "보나",
+          "start": 10.48,
+          "end": 10.74,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "하는",
+          "start": 10.74,
+          "end": 11.0,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "표정이",
+          "start": 11.0,
+          "end": 11.3,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "잖니",
+          "start": 11.3,
+          "end": 11.68,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 11.875,
+      "end": 13.235,
+      "text": "네가 말하는 그 기적",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "네가",
+          "start": 11.875,
+          "end": 12.315,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "말하는",
+          "start": 12.315,
+          "end": 12.695,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "그",
+          "start": 12.695,
+          "end": 12.875,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "기적",
+          "start": 12.875,
+          "end": 13.235,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 13.43,
+      "end": 15.19,
+      "text": "아빠가 정확하게 팩트 체크를 해줄게",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "아빠가",
+          "start": 13.43,
+          "end": 13.87,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "정확하게",
+          "start": 13.87,
+          "end": 14.29,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "팩트",
+          "start": 14.29,
+          "end": 14.59,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "체크를",
+          "start": 14.59,
+          "end": 14.93,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "해줄게",
+          "start": 14.93,
+          "end": 15.19,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 15.385,
+      "end": 20.265,
+      "text": "그건 네가 어제 냉장고 저기 구석탱이 김치통 뒤에 야무지게 쑤셔 박아 놓은 걸",
+      "emotion": "smug",
+      "fx": "😏 팩폭",
+      "words": [
+        {
+          "word": "그건",
+          "start": 15.385,
+          "end": 15.825,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "네가",
+          "start": 15.825,
+          "end": 16.485,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "어제",
+          "start": 16.485,
+          "end": 16.685,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "냉장고",
+          "start": 16.685,
+          "end": 17.185,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "저기",
+          "start": 17.185,
+          "end": 17.365,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "구석탱이",
+          "start": 17.365,
+          "end": 18.125,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "김치통",
+          "start": 18.125,
+          "end": 18.725,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "뒤에",
+          "start": 18.725,
+          "end": 18.965,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "야무지게",
+          "start": 18.965,
+          "end": 19.485,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "쑤셔 박아",
+          "start": 19.485,
+          "end": 19.945,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "놓은",
+          "start": 19.945,
+          "end": 20.125,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "걸",
+          "start": 20.125,
+          "end": 20.265,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 20.46,
+      "end": 24.46,
+      "text": "내가 아까 반찬 꺼내다가 네가 찾기 쉽게 맨 앞으로 빼놓은 거란다",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "내가",
+          "start": 20.46,
+          "end": 20.9,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "아까",
+          "start": 20.9,
+          "end": 21.1,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "반찬",
+          "start": 21.1,
+          "end": 21.4,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "꺼내다가",
+          "start": 21.4,
+          "end": 21.84,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "네가",
+          "start": 21.84,
+          "end": 22.22,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "찾기",
+          "start": 22.22,
+          "end": 22.5,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "쉽게",
+          "start": 22.5,
+          "end": 22.76,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "맨",
+          "start": 22.76,
+          "end": 22.98,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "앞으로",
+          "start": 22.98,
+          "end": 23.2,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "빼놓은",
+          "start": 23.2,
+          "end": 23.6,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "거란다",
+          "start": 23.6,
+          "end": 24.46,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 24.75,
+      "end": 28.37,
+      "text": "도대체 언제 적 치킨을 부활이니 초자연적이니 하면서",
+      "emotion": "smug",
+      "fx": "😏 팩폭",
+      "words": [
+        {
+          "word": "도대체",
+          "start": 24.75,
+          "end": 25.25,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "언제 적",
+          "start": 25.25,
+          "end": 25.77,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "치킨을",
+          "start": 25.77,
+          "end": 26.31,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "부활이니",
+          "start": 26.31,
+          "end": 27.07,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "초자연적이니",
+          "start": 27.07,
+          "end": 28.15,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "하면서",
+          "start": 28.15,
+          "end": 28.37,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 28.37,
+      "end": 29.69,
+      "text": "호들갑을 떠는 거야",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "호들갑을",
+          "start": 28.37,
+          "end": 29.29,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "떠는",
+          "start": 29.29,
+          "end": 29.47,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "거야",
+          "start": 29.47,
+          "end": 29.69,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 29.925,
+      "end": 31.345,
+      "text": "헐 그런 거였어?",
+      "emotion": "surprised",
+      "fx": "❓ 진짜?!",
+      "words": [
+        {
+          "word": "헐",
+          "start": 29.925,
+          "end": 30.365,
+          "speaker": "minimini"
+        },
+        {
+          "word": "그런",
+          "start": 30.365,
+          "end": 30.805,
+          "speaker": "minimini"
+        },
+        {
+          "word": "거였어?",
+          "start": 30.805,
+          "end": 31.345,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 31.54,
+      "end": 33.42,
+      "text": "난 또 치킨의 신이 강림하셔서",
+      "emotion": "surprised",
+      "fx": "🔥 드립폭발",
+      "words": [
+        {
+          "word": "난",
+          "start": 31.54,
+          "end": 31.7,
+          "speaker": "minimini"
+        },
+        {
+          "word": "또",
+          "start": 31.7,
+          "end": 31.92,
+          "speaker": "minimini"
+        },
+        {
+          "word": "치킨의",
+          "start": 31.92,
+          "end": 32.5,
+          "speaker": "minimini"
+        },
+        {
+          "word": "신이",
+          "start": 32.5,
+          "end": 32.72,
+          "speaker": "minimini"
+        },
+        {
+          "word": "강림하셔서",
+          "start": 32.72,
+          "end": 33.42,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 33.42,
+      "end": 36.6,
+      "text": "나에게 일용할 양식을 리필해 주신 줄 알았지",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "나에게",
+          "start": 33.42,
+          "end": 34.32,
+          "speaker": "minimini"
+        },
+        {
+          "word": "일용할",
+          "start": 34.32,
+          "end": 34.76,
+          "speaker": "minimini"
+        },
+        {
+          "word": "양식을",
+          "start": 34.76,
+          "end": 35.28,
+          "speaker": "minimini"
+        },
+        {
+          "word": "리필해",
+          "start": 35.28,
+          "end": 35.68,
+          "speaker": "minimini"
+        },
+        {
+          "word": "주신",
+          "start": 35.68,
+          "end": 35.94,
+          "speaker": "minimini"
+        },
+        {
+          "word": "줄",
+          "start": 35.94,
+          "end": 36.06,
+          "speaker": "minimini"
+        },
+        {
+          "word": "알았지",
+          "start": 36.06,
+          "end": 36.6,
+          "speaker": "minimini"
+        }
+      ]
+    }
+  ],
+  "graphics": [
+    {
+      "type": "hook_title",
+      "eyebrow": "S-TIER #11 · 흄의 기적론",
+      "headline": "방금 내 눈앞에\n초자연적 기적이 일어났어!",
+      "highlight": "“죽은 치킨이 부활?!”",
+      "sub": "소파에 앉은 친구도 어이없어하는 배고픈 환각",
+      "start": 0.0,
+      "end": 10.31,
+      "highlightAt": 0.25
+    },
+    {
+      "type": "compare_split",
+      "eyebrow": "HUME'S CRITERION",
+      "title": "자연 법칙 vs 기적의 증거",
+      "left": {
+        "tag": "자연 법칙",
+        "heading": "인류의 균일한 경험",
+        "points": [
+          "반복 검증된 압도적 증거",
+          "죽은 치킨은 살아나지 않음"
+        ]
+      },
+      "right": {
+        "tag": "기적의 증언",
+        "heading": "더 강한 기적이어야 인정",
+        "points": [
+          "증언이 거짓일 확률 vs 기적",
+          "합리적 의심이 기본 태도"
+        ]
+      },
+      "start": 10.31,
+      "end": 22.83
+    },
+    {
+      "type": "myth_truth",
+      "eyebrow": "FACT CHECK",
+      "mythLabel": "미니미니의 주장",
+      "myth": "“내가 봤으니까 치킨 부활은 100% 기적이야!”",
+      "truthLabel": "흄의 경험론적 기준",
+      "truth": "증언이 거짓일 가능성이 기적보다\n낮을 때만 합리적으로 믿을 수 있다!",
+      "start": 22.83,
+      "end": 30.93,
+      "truthAt": 26.39
+    },
+    {
+      "type": "cta_bridge",
+      "eyebrow": "FULL PODCAST",
+      "title": "밤새 공부해서 100점 맞는 건 기적일까?\n흄의 기적론 명쾌한 해설",
+      "pill": "흄의 기적론 · 풀버전",
+      "cta": "👇 아래 [관련 동영상] 본편에서 지금 확인!",
+      "start": 30.93,
+      "end": 37.12
+    }
+  ],
+  "hookStyle": "직격컷",
+  "jumpCut": {
+    "style": "smooth_natural",
+    "threshold": 0.45,
+    "sameGap": 0.22,
+    "switchGap": 0.3,
+    "spans": 9
+  }
+}

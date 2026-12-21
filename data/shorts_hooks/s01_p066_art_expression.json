@@ -1,0 +1,746 @@
+{
+  "id": "s01_p066_art_expression",
+  "episodeTitle": "예술 표현론 · 양념치킨의 직관?!",
+  "audioSrc": "media/audio/shorts_hooks/s01_p066_art_expression.m4a",
+  "sourceRange": {
+    "start": 275.0,
+    "end": 316.67
+  },
+  "duration": 44.365,
+  "language": "ko",
+  "segments": [
+    {
+      "speaker": "minimini",
+      "start": 0.05,
+      "end": 4.25,
+      "text": "음 내 머릿속에 완벽한 양념치킨 그림이 완성됐어",
+      "emotion": "smug",
+      "fx": "⚡ 3초 훅!",
+      "words": [
+        {
+          "word": "음",
+          "start": 0.05,
+          "end": 0.85,
+          "speaker": "minimini"
+        },
+        {
+          "word": "내",
+          "start": 0.85,
+          "end": 1.35,
+          "speaker": "minimini"
+        },
+        {
+          "word": "머릿속에",
+          "start": 1.35,
+          "end": 1.93,
+          "speaker": "minimini"
+        },
+        {
+          "word": "완벽한",
+          "start": 1.93,
+          "end": 2.53,
+          "speaker": "minimini"
+        },
+        {
+          "word": "양념치킨",
+          "start": 2.53,
+          "end": 3.19,
+          "speaker": "minimini"
+        },
+        {
+          "word": "그림이",
+          "start": 3.19,
+          "end": 3.51,
+          "speaker": "minimini"
+        },
+        {
+          "word": "완성됐어",
+          "start": 3.51,
+          "end": 4.25,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 4.425,
+      "end": 9.905,
+      "text": "뭐야 그럼 화가가 붓은 안 들고 캔버스 앞에서 그냥 가만히 눈만 감고 앉아가지고",
+      "emotion": "surprised",
+      "fx": "❓ 진짜?!",
+      "words": [
+        {
+          "word": "뭐야",
+          "start": 4.425,
+          "end": 5.405,
+          "speaker": "minimini"
+        },
+        {
+          "word": "그럼",
+          "start": 5.405,
+          "end": 5.725,
+          "speaker": "minimini"
+        },
+        {
+          "word": "화가가",
+          "start": 5.725,
+          "end": 6.265,
+          "speaker": "minimini"
+        },
+        {
+          "word": "붓은",
+          "start": 6.265,
+          "end": 6.565,
+          "speaker": "minimini"
+        },
+        {
+          "word": "안",
+          "start": 6.565,
+          "end": 6.725,
+          "speaker": "minimini"
+        },
+        {
+          "word": "들고",
+          "start": 6.725,
+          "end": 6.865,
+          "speaker": "minimini"
+        },
+        {
+          "word": "캔버스",
+          "start": 6.865,
+          "end": 7.625,
+          "speaker": "minimini"
+        },
+        {
+          "word": "앞에서",
+          "start": 7.625,
+          "end": 7.905,
+          "speaker": "minimini"
+        },
+        {
+          "word": "그냥",
+          "start": 7.905,
+          "end": 8.165,
+          "speaker": "minimini"
+        },
+        {
+          "word": "가만히",
+          "start": 8.165,
+          "end": 8.825,
+          "speaker": "minimini"
+        },
+        {
+          "word": "눈만",
+          "start": 8.825,
+          "end": 9.085,
+          "speaker": "minimini"
+        },
+        {
+          "word": "감고",
+          "start": 9.085,
+          "end": 9.345,
+          "speaker": "minimini"
+        },
+        {
+          "word": "앉아가지고",
+          "start": 9.345,
+          "end": 9.905,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 9.905,
+      "end": 14.105,
+      "text": "음 내 머릿속에 완벽한 양념치킨 그림이 완성됐어",
+      "emotion": "smug",
+      "fx": "😏 팩폭",
+      "words": [
+        {
+          "word": "음",
+          "start": 9.905,
+          "end": 10.705,
+          "speaker": "minimini"
+        },
+        {
+          "word": "내",
+          "start": 10.705,
+          "end": 11.205,
+          "speaker": "minimini"
+        },
+        {
+          "word": "머릿속에",
+          "start": 11.205,
+          "end": 11.785,
+          "speaker": "minimini"
+        },
+        {
+          "word": "완벽한",
+          "start": 11.785,
+          "end": 12.385,
+          "speaker": "minimini"
+        },
+        {
+          "word": "양념치킨",
+          "start": 12.385,
+          "end": 13.045,
+          "speaker": "minimini"
+        },
+        {
+          "word": "그림이",
+          "start": 13.045,
+          "end": 13.365,
+          "speaker": "minimini"
+        },
+        {
+          "word": "완성됐어",
+          "start": 13.365,
+          "end": 14.105,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 14.105,
+      "end": 18.565,
+      "text": "윤기가 좌르르 흐르는 치킨의 직관이 끝났다 이러고 있으면 그게 예술이야?",
+      "emotion": "surprised",
+      "fx": "🔥 드립폭발",
+      "words": [
+        {
+          "word": "윤기가",
+          "start": 14.105,
+          "end": 14.665,
+          "speaker": "minimini"
+        },
+        {
+          "word": "좌르르",
+          "start": 14.665,
+          "end": 15.205,
+          "speaker": "minimini"
+        },
+        {
+          "word": "흐르는",
+          "start": 15.205,
+          "end": 15.545,
+          "speaker": "minimini"
+        },
+        {
+          "word": "치킨의",
+          "start": 15.545,
+          "end": 16.125,
+          "speaker": "minimini"
+        },
+        {
+          "word": "직관이",
+          "start": 16.125,
+          "end": 16.445,
+          "speaker": "minimini"
+        },
+        {
+          "word": "끝났다",
+          "start": 16.445,
+          "end": 17.085,
+          "speaker": "minimini"
+        },
+        {
+          "word": "이러고",
+          "start": 17.085,
+          "end": 17.385,
+          "speaker": "minimini"
+        },
+        {
+          "word": "있으면",
+          "start": 17.385,
+          "end": 17.585,
+          "speaker": "minimini"
+        },
+        {
+          "word": "그게",
+          "start": 17.585,
+          "end": 18.105,
+          "speaker": "minimini"
+        },
+        {
+          "word": "예술이야?",
+          "start": 18.105,
+          "end": 18.565,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 18.845,
+      "end": 20.285,
+      "text": "하하, 치킨의 직관",
+      "emotion": "smug",
+      "fx": "😏 팩폭",
+      "words": [
+        {
+          "word": "하하,",
+          "start": 18.845,
+          "end": 19.245,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "치킨의",
+          "start": 19.245,
+          "end": 19.925,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "직관",
+          "start": 19.925,
+          "end": 20.285,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 20.285,
+      "end": 22.265,
+      "text": "아니 완전 방구석 뇌 피셜 아니야?",
+      "emotion": "surprised",
+      "fx": "❓ 진짜?!",
+      "words": [
+        {
+          "word": "아니",
+          "start": 20.285,
+          "end": 20.885,
+          "speaker": "minimini"
+        },
+        {
+          "word": "완전",
+          "start": 20.885,
+          "end": 21.225,
+          "speaker": "minimini"
+        },
+        {
+          "word": "방구석",
+          "start": 21.225,
+          "end": 21.685,
+          "speaker": "minimini"
+        },
+        {
+          "word": "뇌",
+          "start": 21.685,
+          "end": 21.825,
+          "speaker": "minimini"
+        },
+        {
+          "word": "피셜",
+          "start": 21.825,
+          "end": 22.085,
+          "speaker": "minimini"
+        },
+        {
+          "word": "아니야?",
+          "start": 22.085,
+          "end": 22.265,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 22.465,
+      "end": 25.905,
+      "text": "내가 침대에 누워서 마라탕 레시피 막 상상하는 거랑 대체 뭐가 달라?",
+      "emotion": "surprised",
+      "fx": "🔥 드립폭발",
+      "words": [
+        {
+          "word": "내가",
+          "start": 22.465,
+          "end": 22.605,
+          "speaker": "minimini"
+        },
+        {
+          "word": "침대에",
+          "start": 22.605,
+          "end": 23.345,
+          "speaker": "minimini"
+        },
+        {
+          "word": "누워서",
+          "start": 23.345,
+          "end": 23.545,
+          "speaker": "minimini"
+        },
+        {
+          "word": "마라탕",
+          "start": 23.545,
+          "end": 23.965,
+          "speaker": "minimini"
+        },
+        {
+          "word": "레시피",
+          "start": 23.965,
+          "end": 24.265,
+          "speaker": "minimini"
+        },
+        {
+          "word": "막",
+          "start": 24.265,
+          "end": 24.585,
+          "speaker": "minimini"
+        },
+        {
+          "word": "상상하는",
+          "start": 24.585,
+          "end": 25.085,
+          "speaker": "minimini"
+        },
+        {
+          "word": "거랑",
+          "start": 25.085,
+          "end": 25.245,
+          "speaker": "minimini"
+        },
+        {
+          "word": "대체",
+          "start": 25.245,
+          "end": 25.445,
+          "speaker": "minimini"
+        },
+        {
+          "word": "뭐가",
+          "start": 25.445,
+          "end": 25.605,
+          "speaker": "minimini"
+        },
+        {
+          "word": "달라?",
+          "start": 25.605,
+          "end": 25.905,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 26.285,
+      "end": 28.745,
+      "text": "와 우리 미니 미니 폼 미쳤네",
+      "emotion": "frustrated",
+      "fx": "💢 멘붕!",
+      "words": [
+        {
+          "word": "와",
+          "start": 26.285,
+          "end": 26.905,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "우리",
+          "start": 26.905,
+          "end": 27.245,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "미니",
+          "start": 27.245,
+          "end": 27.485,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "미니",
+          "start": 27.485,
+          "end": 27.665,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "폼",
+          "start": 27.665,
+          "end": 28.105,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "미쳤네",
+          "start": 28.105,
+          "end": 28.745,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 29.115,
+      "end": 32.205,
+      "text": "니가 지금 농담처럼 던진 그 마라탕 상상 비유가",
+      "emotion": "smug",
+      "fx": "😏 팩폭",
+      "words": [
+        {
+          "word": "니가",
+          "start": 29.115,
+          "end": 29.565,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "지금",
+          "start": 29.565,
+          "end": 29.805,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "농담처럼",
+          "start": 29.805,
+          "end": 30.325,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "던진",
+          "start": 30.325,
+          "end": 30.665,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "그",
+          "start": 30.665,
+          "end": 30.805,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "마라탕",
+          "start": 30.805,
+          "end": 31.365,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "상상",
+          "start": 31.365,
+          "end": 31.725,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "비유가",
+          "start": 31.725,
+          "end": 32.205,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 32.205,
+      "end": 35.105,
+      "text": "콜링우드의 주장이랑 소름돋게 똑같아",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "콜링우드의",
+          "start": 32.205,
+          "end": 33.225,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "주장이랑",
+          "start": 33.225,
+          "end": 33.645,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "소름돋게",
+          "start": 33.645,
+          "end": 34.305,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "똑같아",
+          "start": 34.305,
+          "end": 35.105,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 35.365,
+      "end": 38.915,
+      "text": "콜링우드는 실제로 우리의 일상적 경험과 예술 간에",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "콜링우드는",
+          "start": 35.365,
+          "end": 36.105,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "실제로",
+          "start": 36.105,
+          "end": 36.545,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "우리의",
+          "start": 36.545,
+          "end": 37.025,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "일상적",
+          "start": 37.025,
+          "end": 37.525,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "경험과",
+          "start": 37.525,
+          "end": 38.025,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "예술",
+          "start": 38.025,
+          "end": 38.465,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "간에",
+          "start": 38.465,
+          "end": 38.915,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 39.245,
+      "end": 42.865,
+      "text": "본질적인 차이가 없다고 팍 꽂아서 주장했거든",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "본질적인",
+          "start": 39.245,
+          "end": 40.045,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "차이가",
+          "start": 40.045,
+          "end": 40.285,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "없다고",
+          "start": 40.285,
+          "end": 41.025,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "팍",
+          "start": 41.025,
+          "end": 41.645,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "꽂아서",
+          "start": 41.645,
+          "end": 42.145,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "주장했거든",
+          "start": 42.145,
+          "end": 42.865,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 42.865,
+      "end": 44.145,
+      "text": "헐 진짜?",
+      "emotion": "surprised",
+      "fx": "❓ 진짜?!",
+      "words": [
+        {
+          "word": "헐",
+          "start": 42.865,
+          "end": 43.505,
+          "speaker": "minimini"
+        },
+        {
+          "word": "진짜?",
+          "start": 43.505,
+          "end": 44.145,
+          "speaker": "minimini"
+        }
+      ]
+    }
+  ],
+  "graphics": [
+    {
+      "type": "hook_title",
+      "eyebrow": "S-TIER #1 · 예술 표현론",
+      "headline": "붓도 안 들고 눈 감으면\n그게 예술이라고?!",
+      "highlight": "“양념치킨의 직관!”",
+      "sub": "크로체의 직관=표현 이론에 빵 터진 미니미니",
+      "start": 0.0,
+      "end": 12.42,
+      "highlightAt": 0.25
+    },
+    {
+      "type": "myth_truth",
+      "eyebrow": "FACT CHECK",
+      "mythLabel": "미니미니의 오해",
+      "myth": "“침대에 누워 양념치킨·마라탕 상상하면 예술가네?!”",
+      "truthLabel": "크로체의 핵심",
+      "truth": "내면의 직관(마음속 형상) 자체가\n곧 예술적 표현이다!",
+      "start": 12.42,
+      "end": 25.74,
+      "truthAt": 18.28
+    },
+    {
+      "type": "compare_split",
+      "eyebrow": "INTUITION vs PHYSICAL",
+      "title": "머릿속 직관 vs 실제 제작",
+      "left": {
+        "tag": "크로체 (표현론)",
+        "heading": "내면의 직관이 본질",
+        "points": [
+          "캔버스·물감은 부차적",
+          "정신적 형상 완성 = 예술"
+        ]
+      },
+      "right": {
+        "tag": "치명적 한계",
+        "heading": "물리적 현실 무시",
+        "points": [
+          "실제 매체·기법의 가치 누락",
+          "“방구석 뇌피셜 아니야?!”"
+        ]
+      },
+      "start": 25.74,
+      "end": 36.38
+    },
+    {
+      "type": "cta_bridge",
+      "eyebrow": "FULL PODCAST",
+      "title": "치킨은 바삭하게 씹어야 예술!\n크로체 vs 콜링우드 완벽 비교",
+      "pill": "예술 표현론 · 5분 컷",
+      "cta": "👇 아래 [관련 동영상] 본편에서 지금 확인!",
+      "start": 36.38,
+      "end": 44.66
+    }
+  ],
+  "hookStyle": "콜드오픈",
+  "jumpCut": {
+    "style": "smooth_natural",
+    "threshold": 0.45,
+    "sameGap": 0.22,
+    "switchGap": 0.3,
+    "spans": 2
+  }
+}

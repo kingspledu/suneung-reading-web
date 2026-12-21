@@ -1,0 +1,567 @@
+{
+  "id": "s05_l006_eye_tracking",
+  "episodeTitle": "시선 추적 · 모스키토 진맥 짚기?!",
+  "audioSrc": "media/audio/shorts_hooks/s05_l006_eye_tracking.m4a",
+  "sourceRange": {
+    "start": 422.77,
+    "end": 470.79
+  },
+  "duration": 31.11,
+  "language": "ko",
+  "segments": [
+    {
+      "speaker": "minimini",
+      "start": 0.05,
+      "end": 4.93,
+      "text": "헐 문맥 모스키토 진맥 짚기 아니 모기 맥박을 왜 재, 아빠",
+      "emotion": "surprised",
+      "fx": "❓ 진짜?!",
+      "words": [
+        {
+          "word": "헐",
+          "start": 0.05,
+          "end": 0.61,
+          "speaker": "minimini"
+        },
+        {
+          "word": "문맥",
+          "start": 0.61,
+          "end": 1.23,
+          "speaker": "minimini"
+        },
+        {
+          "word": "모스키토",
+          "start": 1.23,
+          "end": 2.09,
+          "speaker": "minimini"
+        },
+        {
+          "word": "진맥",
+          "start": 2.09,
+          "end": 2.51,
+          "speaker": "minimini"
+        },
+        {
+          "word": "짚기",
+          "start": 2.51,
+          "end": 2.91,
+          "speaker": "minimini"
+        },
+        {
+          "word": "아니",
+          "start": 2.91,
+          "end": 3.37,
+          "speaker": "minimini"
+        },
+        {
+          "word": "모기",
+          "start": 3.37,
+          "end": 3.73,
+          "speaker": "minimini"
+        },
+        {
+          "word": "맥박을",
+          "start": 3.73,
+          "end": 4.23,
+          "speaker": "minimini"
+        },
+        {
+          "word": "왜",
+          "start": 4.23,
+          "end": 4.39,
+          "speaker": "minimini"
+        },
+        {
+          "word": "재,",
+          "start": 4.39,
+          "end": 4.63,
+          "speaker": "minimini"
+        },
+        {
+          "word": "아빠",
+          "start": 4.63,
+          "end": 4.93,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 5.165,
+      "end": 8.405,
+      "text": "하하하하 야 이 녀석아 모기가 여기서 왜 튀어나와",
+      "emotion": "happy",
+      "fx": "😂 빵터짐",
+      "words": [
+        {
+          "word": "하하하하",
+          "start": 5.165,
+          "end": 6.085,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "야",
+          "start": 6.085,
+          "end": 6.205,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "이",
+          "start": 6.205,
+          "end": 6.345,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "녀석아",
+          "start": 6.345,
+          "end": 6.785,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "모기가",
+          "start": 6.785,
+          "end": 7.365,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "여기서",
+          "start": 7.365,
+          "end": 7.625,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "왜",
+          "start": 7.625,
+          "end": 7.845,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "튀어나와",
+          "start": 7.845,
+          "end": 8.405,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 8.6,
+      "end": 14.08,
+      "text": "글문에 줄기 맥 문장 속에 들어있는 앞뒤의 맥락을 문맥이라고 하는 거야",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "글문에",
+          "start": 8.6,
+          "end": 9.32,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "줄기",
+          "start": 9.32,
+          "end": 9.9,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "맥",
+          "start": 9.9,
+          "end": 10.2,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "문장",
+          "start": 10.2,
+          "end": 11.08,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "속에",
+          "start": 11.08,
+          "end": 11.34,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "들어있는",
+          "start": 11.34,
+          "end": 11.78,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "앞뒤의",
+          "start": 11.78,
+          "end": 12.36,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "맥락을",
+          "start": 12.36,
+          "end": 12.96,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "문맥이라고",
+          "start": 12.96,
+          "end": 13.68,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "하는",
+          "start": 13.68,
+          "end": 13.88,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "거야",
+          "start": 13.88,
+          "end": 14.08,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 14.08,
+      "end": 17.12,
+      "text": "아 맥락 텍스트의 흐름 같은 거",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "아",
+          "start": 14.08,
+          "end": 14.76,
+          "speaker": "minimini"
+        },
+        {
+          "word": "맥락",
+          "start": 14.76,
+          "end": 15.56,
+          "speaker": "minimini"
+        },
+        {
+          "word": "텍스트의",
+          "start": 15.56,
+          "end": 16.38,
+          "speaker": "minimini"
+        },
+        {
+          "word": "흐름",
+          "start": 16.38,
+          "end": 16.64,
+          "speaker": "minimini"
+        },
+        {
+          "word": "같은",
+          "start": 16.64,
+          "end": 16.8,
+          "speaker": "minimini"
+        },
+        {
+          "word": "거",
+          "start": 16.8,
+          "end": 17.12,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 17.38,
+      "end": 19.84,
+      "text": "나 또 아빠가 모기 한의원 차린 줄 알았잖아",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "나",
+          "start": 17.38,
+          "end": 17.84,
+          "speaker": "minimini"
+        },
+        {
+          "word": "또",
+          "start": 17.84,
+          "end": 17.96,
+          "speaker": "minimini"
+        },
+        {
+          "word": "아빠가",
+          "start": 17.96,
+          "end": 18.32,
+          "speaker": "minimini"
+        },
+        {
+          "word": "모기",
+          "start": 18.32,
+          "end": 18.64,
+          "speaker": "minimini"
+        },
+        {
+          "word": "한의원",
+          "start": 18.64,
+          "end": 18.94,
+          "speaker": "minimini"
+        },
+        {
+          "word": "차린",
+          "start": 18.94,
+          "end": 19.22,
+          "speaker": "minimini"
+        },
+        {
+          "word": "줄",
+          "start": 19.22,
+          "end": 19.32,
+          "speaker": "minimini"
+        },
+        {
+          "word": "알았잖아",
+          "start": 19.32,
+          "end": 19.84,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 20.075,
+      "end": 20.995,
+      "text": "웃겨 정말",
+      "emotion": "happy",
+      "fx": "✨ 대박!",
+      "words": [
+        {
+          "word": "웃겨",
+          "start": 20.075,
+          "end": 20.615,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "정말",
+          "start": 20.615,
+          "end": 20.995,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 20.995,
+      "end": 23.555,
+      "text": "마지막으로 빈번이라는 단어가 있는데",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "마지막으로",
+          "start": 20.995,
+          "end": 22.035,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "빈번이라는",
+          "start": 22.035,
+          "end": 22.815,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "단어가",
+          "start": 22.815,
+          "end": 23.235,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "있는데",
+          "start": 23.235,
+          "end": 23.555,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 23.75,
+      "end": 27.65,
+      "text": "자주 빈에 번거로울 번을 써서 아주 잦다는 뜻이거든",
+      "emotion": "happy",
+      "fx": "💡 핵심!",
+      "words": [
+        {
+          "word": "자주",
+          "start": 23.75,
+          "end": 24.23,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "빈에",
+          "start": 24.23,
+          "end": 24.63,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "번거로울",
+          "start": 24.63,
+          "end": 25.57,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "번을",
+          "start": 25.57,
+          "end": 25.95,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "써서",
+          "start": 25.95,
+          "end": 26.45,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "아주",
+          "start": 26.45,
+          "end": 26.81,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "잦다는",
+          "start": 26.81,
+          "end": 27.19,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "뜻이거든",
+          "start": 27.19,
+          "end": 27.65,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 27.65,
+      "end": 30.15,
+      "text": "그럼 빈번하게 왔다 갔다 한다는 거야?",
+      "emotion": "curious",
+      "fx": "🤔 궁금",
+      "words": [
+        {
+          "word": "그럼",
+          "start": 27.65,
+          "end": 28.29,
+          "speaker": "minimini"
+        },
+        {
+          "word": "빈번하게",
+          "start": 28.29,
+          "end": 29.17,
+          "speaker": "minimini"
+        },
+        {
+          "word": "왔다",
+          "start": 29.17,
+          "end": 29.49,
+          "speaker": "minimini"
+        },
+        {
+          "word": "갔다",
+          "start": 29.49,
+          "end": 29.73,
+          "speaker": "minimini"
+        },
+        {
+          "word": "한다는",
+          "start": 29.73,
+          "end": 29.89,
+          "speaker": "minimini"
+        },
+        {
+          "word": "거야?",
+          "start": 29.89,
+          "end": 30.15,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 30.41,
+      "end": 30.89,
+      "text": "그렇지",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "그렇지",
+          "start": 30.41,
+          "end": 30.89,
+          "speaker": "dugongbooks"
+        }
+      ]
+    }
+  ],
+  "graphics": [
+    {
+      "type": "hook_title",
+      "eyebrow": "S-TIER #5 · 독서와 시선 추적",
+      "headline": "고수들은 ‘문맥’을\n파악한다는데…",
+      "highlight": "“모기 맥박을 왜 재?!”",
+      "sub": "문맥 = 모스키토 진맥 짚기?! 아빠 진심 폭소 터짐",
+      "start": 0.0,
+      "end": 8.71,
+      "highlightAt": 0.25
+    },
+    {
+      "type": "myth_truth",
+      "eyebrow": "HANJA CHECK",
+      "mythLabel": "미니미니식 아재드립",
+      "myth": "“문맥 = 모기(모스키토) 진맥 짚기?!”",
+      "truthLabel": "문맥(文脈)의 진짜 뜻",
+      "truth": "글 월 문(文) + 줄기 맥(脈)\n= 앞뒤 문장이 이어지는 흐름!",
+      "start": 8.71,
+      "end": 19.28,
+      "truthAt": 13.36
+    },
+    {
+      "type": "step_flow",
+      "eyebrow": "EYE TRACKING",
+      "title": "독서 고수들의 시선 이동 패턴",
+      "steps": [
+        {
+          "num": "01",
+          "label": "고정 (Fixation)",
+          "desc": "낯설고 어려운 핵심어에 집중"
+        },
+        {
+          "num": "02",
+          "label": "도약 (Saccade)",
+          "desc": "익숙한 단어는 빠르게 건너뜀"
+        },
+        {
+          "num": "03",
+          "label": "역행 (Regression)",
+          "desc": "문맥 확인 위해 앞 문장 재탐색"
+        }
+      ],
+      "start": 19.28,
+      "end": 26.14
+    },
+    {
+      "type": "cta_bridge",
+      "eyebrow": "FULL PODCAST",
+      "title": "마라탕 단어에만 10분 시선 고정?!\n시선 추적으로 본 1등급 독해법",
+      "pill": "시선 추적 지문 · 풀버전",
+      "cta": "👇 아래 [관련 동영상] 본편에서 지금 확인!",
+      "start": 26.14,
+      "end": 31.41
+    }
+  ],
+  "hookStyle": "직격컷",
+  "jumpCut": {
+    "style": "smooth_natural",
+    "threshold": 0.45,
+    "sameGap": 0.22,
+    "switchGap": 0.3,
+    "spans": 5
+  }
+}

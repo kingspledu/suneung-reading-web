@@ -1,0 +1,67 @@
+[
+  {
+    "id": "p009_sq3r_hook01",
+    "label": "🔥 [파일럿] 01화 · 독서의 전략 (SQ3R과 CSQ3R) (53s · 콜드오픈)",
+    "json": "data/shorts_hooks/p009_sq3r_hook01.json"
+  },
+  {
+    "id": "s01_p066_art_expression",
+    "label": "⚡ [S01] 예술 표현론 · 양념치킨의 직관?! (44s · 콜드오픈)",
+    "json": "data/shorts_hooks/s01_p066_art_expression.json"
+  },
+  {
+    "id": "s02_l002_income_sub_effect",
+    "label": "⚡ [S02] 소득·대체효과 · 통 큰 삼겹살?! (26s · 직격컷)",
+    "json": "data/shorts_hooks/s02_l002_income_sub_effect.json"
+  },
+  {
+    "id": "s03_p011_logic_husserl",
+    "label": "⚡ [S03] 형식논리학 · 명란젓 제육볶음?! (25s · 직격컷)",
+    "json": "data/shorts_hooks/s03_p011_logic_husserl.json"
+  },
+  {
+    "id": "s04_p088_speciesism",
+    "label": "⚡ [S04] 종차별주의 · 소돼지 켄타우로스?! (47s · 콜드오픈)",
+    "json": "data/shorts_hooks/s04_p088_speciesism.json"
+  },
+  {
+    "id": "s05_l006_eye_tracking",
+    "label": "⚡ [S05] 시선 추적 · 모스키토 진맥 짚기?! (31s · 직격컷)",
+    "json": "data/shorts_hooks/s05_l006_eye_tracking.json"
+  },
+  {
+    "id": "s06_p025_rawls_macintyre",
+    "label": "⚡ [S06] 롤스·매킨타이어 · 공유+이효리 주의?! (30s · 콜드오픈)",
+    "json": "data/shorts_hooks/s06_p025_rawls_macintyre.json"
+  },
+  {
+    "id": "s07_p062_natural_law",
+    "label": "⚡ [S07] 자연법 · 겨울 야구 스토브리그?! (43s · 직격컷)",
+    "json": "data/shorts_hooks/s07_p062_natural_law.json"
+  },
+  {
+    "id": "s08_p075_frege_russell",
+    "label": "⚡ [S08] 프레게·러셀 · 왈왈 개밥바라기?! (41s · 직격컷)",
+    "json": "data/shorts_hooks/s08_p075_frege_russell.json"
+  },
+  {
+    "id": "s09_p054_heidegger",
+    "label": "⚡ [S09] 하이데거 · 떡볶이 마지막 한 입?! (38s · 직격컷)",
+    "json": "data/shorts_hooks/s09_p054_heidegger.json"
+  },
+  {
+    "id": "s10_p070_aristotle_tragedy",
+    "label": "⚡ [S10] 아리스토텔레스 · 김치 싸대기 비극?! (39s · 콜드오픈)",
+    "json": "data/shorts_hooks/s10_p070_aristotle_tragedy.json"
+  },
+  {
+    "id": "s11_p093_hume_miracles",
+    "label": "⚡ [S11] 흄의 기적론 · 죽은 치킨 부활 기적?! (37s · 직격컷)",
+    "json": "data/shorts_hooks/s11_p093_hume_miracles.json"
+  },
+  {
+    "id": "s12_p009_sq3r_comedy",
+    "label": "⚡ [S12] 01화 SQ3R · 방어지짐이 & 로봇청소기?! (32s · 직격컷)",
+    "json": "data/shorts_hooks/s12_p009_sq3r_comedy.json"
+  }
+]

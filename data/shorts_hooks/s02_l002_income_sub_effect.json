@@ -1,0 +1,462 @@
+{
+  "id": "s02_l002_income_sub_effect",
+  "episodeTitle": "소득·대체효과 · 통 큰 삼겹살?!",
+  "audioSrc": "media/audio/shorts_hooks/s02_l002_income_sub_effect.m4a",
+  "sourceRange": {
+    "start": 89.5,
+    "end": 133.45
+  },
+  "duration": 25.695,
+  "language": "ko",
+  "segments": [
+    {
+      "speaker": "minimini",
+      "start": 0.05,
+      "end": 2.33,
+      "text": "통상적, 통 큰 삼겹살",
+      "emotion": "surprised",
+      "fx": "🔥 드립폭발",
+      "words": [
+        {
+          "word": "통상적,",
+          "start": 0.05,
+          "end": 0.85,
+          "speaker": "minimini"
+        },
+        {
+          "word": "통",
+          "start": 1.23,
+          "end": 1.53,
+          "speaker": "minimini"
+        },
+        {
+          "word": "큰",
+          "start": 1.53,
+          "end": 1.81,
+          "speaker": "minimini"
+        },
+        {
+          "word": "삼겹살",
+          "start": 1.81,
+          "end": 2.33,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 2.33,
+      "end": 5.93,
+      "text": "아빠, 나 삼겹살 사주려고 지금 이렇게 길게 밑밥 까는 거지",
+      "emotion": "surprised",
+      "fx": "🔥 드립폭발",
+      "words": [
+        {
+          "word": "아빠,",
+          "start": 2.33,
+          "end": 3.11,
+          "speaker": "minimini"
+        },
+        {
+          "word": "나",
+          "start": 3.23,
+          "end": 3.29,
+          "speaker": "minimini"
+        },
+        {
+          "word": "삼겹살",
+          "start": 3.29,
+          "end": 3.71,
+          "speaker": "minimini"
+        },
+        {
+          "word": "사주려고",
+          "start": 3.71,
+          "end": 4.09,
+          "speaker": "minimini"
+        },
+        {
+          "word": "지금",
+          "start": 4.09,
+          "end": 4.33,
+          "speaker": "minimini"
+        },
+        {
+          "word": "이렇게",
+          "start": 4.33,
+          "end": 4.63,
+          "speaker": "minimini"
+        },
+        {
+          "word": "길게",
+          "start": 4.63,
+          "end": 5.29,
+          "speaker": "minimini"
+        },
+        {
+          "word": "밑밥",
+          "start": 5.29,
+          "end": 5.51,
+          "speaker": "minimini"
+        },
+        {
+          "word": "까는",
+          "start": 5.51,
+          "end": 5.75,
+          "speaker": "minimini"
+        },
+        {
+          "word": "거지",
+          "start": 5.75,
+          "end": 5.93,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 5.93,
+      "end": 8.15,
+      "text": "와, 나 지금 막 침 고였어",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "와,",
+          "start": 5.93,
+          "end": 6.51,
+          "speaker": "minimini"
+        },
+        {
+          "word": "나",
+          "start": 6.67,
+          "end": 6.77,
+          "speaker": "minimini"
+        },
+        {
+          "word": "지금",
+          "start": 6.77,
+          "end": 7.01,
+          "speaker": "minimini"
+        },
+        {
+          "word": "막",
+          "start": 7.01,
+          "end": 7.11,
+          "speaker": "minimini"
+        },
+        {
+          "word": "침",
+          "start": 7.11,
+          "end": 7.31,
+          "speaker": "minimini"
+        },
+        {
+          "word": "고였어",
+          "start": 7.31,
+          "end": 8.15,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 8.385,
+      "end": 12.965,
+      "text": "통 큰 삼겹살이 아니라 통상적이라고 했잖아 우리 딸아",
+      "emotion": "smug",
+      "fx": "😏 팩폭",
+      "words": [
+        {
+          "word": "통",
+          "start": 8.385,
+          "end": 8.945,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "큰",
+          "start": 8.945,
+          "end": 9.325,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "삼겹살이",
+          "start": 9.325,
+          "end": 9.885,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "아니라",
+          "start": 9.885,
+          "end": 10.085,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "통상적이라고",
+          "start": 10.085,
+          "end": 11.305,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "했잖아",
+          "start": 11.305,
+          "end": 11.725,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "우리",
+          "start": 11.725,
+          "end": 12.085,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "딸아",
+          "start": 12.085,
+          "end": 12.965,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 12.965,
+      "end": 17.325,
+      "text": "통상적이 그 통 큰 삼겹살 굽는 냄새 상상하는 거 아니야?",
+      "emotion": "surprised",
+      "fx": "❓ 진짜?!",
+      "words": [
+        {
+          "word": "통상적이",
+          "start": 12.965,
+          "end": 14.465,
+          "speaker": "minimini"
+        },
+        {
+          "word": "그",
+          "start": 14.465,
+          "end": 14.645,
+          "speaker": "minimini"
+        },
+        {
+          "word": "통",
+          "start": 14.645,
+          "end": 15.045,
+          "speaker": "minimini"
+        },
+        {
+          "word": "큰",
+          "start": 15.045,
+          "end": 15.225,
+          "speaker": "minimini"
+        },
+        {
+          "word": "삼겹살",
+          "start": 15.225,
+          "end": 15.885,
+          "speaker": "minimini"
+        },
+        {
+          "word": "굽는",
+          "start": 15.885,
+          "end": 16.305,
+          "speaker": "minimini"
+        },
+        {
+          "word": "냄새",
+          "start": 16.305,
+          "end": 16.505,
+          "speaker": "minimini"
+        },
+        {
+          "word": "상상하는",
+          "start": 16.505,
+          "end": 17.065,
+          "speaker": "minimini"
+        },
+        {
+          "word": "거",
+          "start": 17.065,
+          "end": 17.185,
+          "speaker": "minimini"
+        },
+        {
+          "word": "아니야?",
+          "start": 17.185,
+          "end": 17.325,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 17.545,
+      "end": 18.545,
+      "text": "완전 대박인데",
+      "emotion": "happy",
+      "fx": "✨ 대박!",
+      "words": [
+        {
+          "word": "완전",
+          "start": 17.545,
+          "end": 17.785,
+          "speaker": "minimini"
+        },
+        {
+          "word": "대박인데",
+          "start": 17.785,
+          "end": 18.545,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 18.78,
+      "end": 22.98,
+      "text": "통할 통에 항상 상, 과녁 적 자를 써서",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "통할",
+          "start": 18.78,
+          "end": 19.3,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "통에",
+          "start": 19.3,
+          "end": 19.82,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "항상",
+          "start": 19.82,
+          "end": 20.36,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "상,",
+          "start": 20.36,
+          "end": 20.8,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "과녁",
+          "start": 21.14,
+          "end": 21.48,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "적 자를",
+          "start": 21.48,
+          "end": 21.98,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "써서",
+          "start": 21.98,
+          "end": 22.98,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 23.215,
+      "end": 25.475,
+      "text": "아, 뭐야, 완전 김샜어",
+      "emotion": "surprised",
+      "fx": "❓ 진짜?!",
+      "words": [
+        {
+          "word": "아,",
+          "start": 23.215,
+          "end": 23.615,
+          "speaker": "minimini"
+        },
+        {
+          "word": "뭐야,",
+          "start": 23.715,
+          "end": 24.055,
+          "speaker": "minimini"
+        },
+        {
+          "word": "완전",
+          "start": 24.295,
+          "end": 24.775,
+          "speaker": "minimini"
+        },
+        {
+          "word": "김샜어",
+          "start": 24.775,
+          "end": 25.475,
+          "speaker": "minimini"
+        }
+      ]
+    }
+  ],
+  "graphics": [
+    {
+      "type": "hook_title",
+      "eyebrow": "S-TIER #2 · 경제학 필수 개념",
+      "headline": "수능 경제 '통상적'이\n무슨 뜻이냐고?",
+      "highlight": "“통 큰 삼겹살?!”",
+      "sub": "경제학 수업 중 삼겹살 냄새 상상하는 고1 딸",
+      "start": 0.0,
+      "end": 7.2,
+      "highlightAt": 0.25
+    },
+    {
+      "type": "myth_truth",
+      "eyebrow": "HANJA CHECK",
+      "mythLabel": "미니미니식 오독",
+      "myth": "“통상적 = 통 큰 삼겹살 사주려고 밑밥 까는 거지?!”",
+      "truthLabel": "정확한 뜻 · 通常的",
+      "truth": "통할 통(通) + 항상 상(常)\n= 일반적이고 보편적인 경우!",
+      "start": 7.2,
+      "end": 15.42,
+      "truthAt": 10.82
+    },
+    {
+      "type": "metric_bar",
+      "eyebrow": "DEMAND CURVE",
+      "title": "가격이 내려가면 수요량은?",
+      "bars": [
+        {
+          "label": "가격 ↓ 하락",
+          "value": 30,
+          "unit": "%",
+          "tone": "coral"
+        },
+        {
+          "label": "수요량 ↑ 증가 (통상적 우하향)",
+          "value": 92,
+          "unit": "%",
+          "tone": "blue",
+          "note": "정상재 기준"
+        }
+      ],
+      "caption": "하지만 예외(기펜재)가 등장하는 순간 수능 킬러 문제!",
+      "start": 15.42,
+      "end": 21.58
+    },
+    {
+      "type": "cta_bridge",
+      "eyebrow": "FULL PODCAST",
+      "title": "한우(정상재) vs 썩은 고기(열등재)?!\n소득·대체효과 100% 정복",
+      "pill": "경제 킬러 지문 · 풀버전",
+      "cta": "👇 아래 [관련 동영상] 본편에서 지금 확인!",
+      "start": 21.58,
+      "end": 26.0
+    }
+  ],
+  "hookStyle": "직격컷",
+  "jumpCut": {
+    "style": "smooth_natural",
+    "threshold": 0.45,
+    "sameGap": 0.22,
+    "switchGap": 0.3,
+    "spans": 3
+  }
+}

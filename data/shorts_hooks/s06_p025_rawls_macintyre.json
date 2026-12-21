@@ -1,0 +1,594 @@
+{
+  "id": "s06_p025_rawls_macintyre",
+  "episodeTitle": "롤스·매킨타이어 · 공유+이효리 주의?!",
+  "audioSrc": "media/audio/shorts_hooks/s06_p025_rawls_macintyre.m4a",
+  "sourceRange": {
+    "start": 299.77,
+    "end": 349.23
+  },
+  "duration": 30.275,
+  "language": "ko",
+  "segments": [
+    {
+      "speaker": "dugongbooks",
+      "start": 0.05,
+      "end": 1.93,
+      "text": "공유랑 이효리가 왜 나와 거기서",
+      "emotion": "surprised",
+      "fx": "⚡ 3초 훅!",
+      "words": [
+        {
+          "word": "공유랑",
+          "start": 0.05,
+          "end": 0.75,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "이효리가",
+          "start": 0.75,
+          "end": 1.21,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "왜",
+          "start": 1.21,
+          "end": 1.33,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "나와",
+          "start": 1.33,
+          "end": 1.49,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "거기서",
+          "start": 1.49,
+          "end": 1.93,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 2.105,
+      "end": 3.285,
+      "text": "공효진 언니인가?",
+      "emotion": "curious",
+      "fx": "🤔 궁금",
+      "words": [
+        {
+          "word": "공효진",
+          "start": 2.105,
+          "end": 2.785,
+          "speaker": "minimini"
+        },
+        {
+          "word": "언니인가?",
+          "start": 2.785,
+          "end": 3.285,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 3.52,
+      "end": 5.0,
+      "text": "그럴 줄 알았다",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "그럴",
+          "start": 3.52,
+          "end": 4.1,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "줄",
+          "start": 4.1,
+          "end": 4.28,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "알았다",
+          "start": 4.28,
+          "end": 5.0,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 5.195,
+      "end": 8.315,
+      "text": "사회 전체의 이익 총량을 최고로 치는 사상이야",
+      "emotion": "happy",
+      "fx": "✨ 대박!",
+      "words": [
+        {
+          "word": "사회",
+          "start": 5.195,
+          "end": 6.015,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "전체의",
+          "start": 6.015,
+          "end": 6.615,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "이익",
+          "start": 6.615,
+          "end": 6.895,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "총량을",
+          "start": 6.895,
+          "end": 7.275,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "최고로",
+          "start": 7.275,
+          "end": 7.655,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "치는",
+          "start": 7.655,
+          "end": 7.835,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "사상이야",
+          "start": 7.835,
+          "end": 8.315,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 8.315,
+      "end": 10.195,
+      "text": "공유랑 이효리가 왜 나와 거기서",
+      "emotion": "surprised",
+      "fx": "❓ 진짜?!",
+      "words": [
+        {
+          "word": "공유랑",
+          "start": 8.315,
+          "end": 9.015,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "이효리가",
+          "start": 9.015,
+          "end": 9.475,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "왜",
+          "start": 9.475,
+          "end": 9.595,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "나와",
+          "start": 9.595,
+          "end": 9.755,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "거기서",
+          "start": 9.755,
+          "end": 10.195,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 10.43,
+      "end": 11.55,
+      "text": "완전 실망인데?",
+      "emotion": "curious",
+      "fx": "🤔 궁금",
+      "words": [
+        {
+          "word": "완전",
+          "start": 10.43,
+          "end": 10.77,
+          "speaker": "minimini"
+        },
+        {
+          "word": "실망인데?",
+          "start": 10.77,
+          "end": 11.55,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 11.93,
+      "end": 14.79,
+      "text": "그럼, 공리주의가 뭐 어때서 그래",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "그럼,",
+          "start": 11.93,
+          "end": 12.51,
+          "speaker": "minimini"
+        },
+        {
+          "word": "공리주의가",
+          "start": 12.75,
+          "end": 13.79,
+          "speaker": "minimini"
+        },
+        {
+          "word": "뭐",
+          "start": 13.79,
+          "end": 14.11,
+          "speaker": "minimini"
+        },
+        {
+          "word": "어때서",
+          "start": 14.11,
+          "end": 14.57,
+          "speaker": "minimini"
+        },
+        {
+          "word": "그래",
+          "start": 14.57,
+          "end": 14.79,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 14.79,
+      "end": 16.43,
+      "text": "다 같이 행복하면 좋은 거 아니야?",
+      "emotion": "surprised",
+      "fx": "❓ 진짜?!",
+      "words": [
+        {
+          "word": "다",
+          "start": 14.79,
+          "end": 15.21,
+          "speaker": "minimini"
+        },
+        {
+          "word": "같이",
+          "start": 15.21,
+          "end": 15.39,
+          "speaker": "minimini"
+        },
+        {
+          "word": "행복하면",
+          "start": 15.39,
+          "end": 15.85,
+          "speaker": "minimini"
+        },
+        {
+          "word": "좋은",
+          "start": 15.85,
+          "end": 16.05,
+          "speaker": "minimini"
+        },
+        {
+          "word": "거",
+          "start": 16.05,
+          "end": 16.23,
+          "speaker": "minimini"
+        },
+        {
+          "word": "아니야?",
+          "start": 16.23,
+          "end": 16.43,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 16.665,
+      "end": 17.665,
+      "text": "겉으론 좋아 보이지",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "겉으론",
+          "start": 16.665,
+          "end": 17.065,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "좋아",
+          "start": 17.065,
+          "end": 17.265,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "보이지",
+          "start": 17.265,
+          "end": 17.665,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 17.86,
+      "end": 20.04,
+      "text": "그 자리에 살던 소수 마을 사람들을",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "그",
+          "start": 17.86,
+          "end": 18.34,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "자리에",
+          "start": 18.34,
+          "end": 18.62,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "살던",
+          "start": 18.62,
+          "end": 18.92,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "소수",
+          "start": 18.92,
+          "end": 19.32,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "마을",
+          "start": 19.32,
+          "end": 19.62,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "사람들을",
+          "start": 19.62,
+          "end": 20.04,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 20.04,
+      "end": 21.26,
+      "text": "그냥 쫓아내는 식이지",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "그냥",
+          "start": 20.04,
+          "end": 20.26,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "쫓아내는",
+          "start": 20.26,
+          "end": 20.78,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "식이지",
+          "start": 20.78,
+          "end": 21.26,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 21.495,
+      "end": 24.435,
+      "text": "아, 방금 감수성 완전 폭발해서",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "아,",
+          "start": 21.495,
+          "end": 22.215,
+          "speaker": "minimini"
+        },
+        {
+          "word": "방금",
+          "start": 22.355,
+          "end": 22.735,
+          "speaker": "minimini"
+        },
+        {
+          "word": "감수성",
+          "start": 22.735,
+          "end": 23.395,
+          "speaker": "minimini"
+        },
+        {
+          "word": "완전",
+          "start": 23.395,
+          "end": 23.655,
+          "speaker": "minimini"
+        },
+        {
+          "word": "폭발해서",
+          "start": 23.655,
+          "end": 24.435,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 24.435,
+      "end": 26.115,
+      "text": "눈물 줄줄 흘릴 뻔 했잖아",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "눈물",
+          "start": 24.435,
+          "end": 24.915,
+          "speaker": "minimini"
+        },
+        {
+          "word": "줄줄",
+          "start": 24.915,
+          "end": 25.355,
+          "speaker": "minimini"
+        },
+        {
+          "word": "흘릴",
+          "start": 25.355,
+          "end": 25.575,
+          "speaker": "minimini"
+        },
+        {
+          "word": "뻔",
+          "start": 25.575,
+          "end": 25.755,
+          "speaker": "minimini"
+        },
+        {
+          "word": "했잖아",
+          "start": 25.755,
+          "end": 26.115,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 26.115,
+      "end": 30.055,
+      "text": "아니면 물이 줄어든다는 그 단수, 감수",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "아니면",
+          "start": 26.115,
+          "end": 26.955,
+          "speaker": "minimini"
+        },
+        {
+          "word": "물이",
+          "start": 26.955,
+          "end": 27.915,
+          "speaker": "minimini"
+        },
+        {
+          "word": "줄어든다는",
+          "start": 27.915,
+          "end": 28.515,
+          "speaker": "minimini"
+        },
+        {
+          "word": "그",
+          "start": 28.515,
+          "end": 28.695,
+          "speaker": "minimini"
+        },
+        {
+          "word": "단수,",
+          "start": 28.695,
+          "end": 29.195,
+          "speaker": "minimini"
+        },
+        {
+          "word": "감수",
+          "start": 29.415,
+          "end": 30.055,
+          "speaker": "minimini"
+        }
+      ]
+    }
+  ],
+  "graphics": [
+    {
+      "type": "hook_title",
+      "eyebrow": "S-TIER #6 · 정의론 & 공동체주의",
+      "headline": "‘공리주의’가 누구를\n따르는 사상이냐고?",
+      "highlight": "“공유 + 이효리?!”",
+      "sub": "공유 오빠가 아니라는 말에 진심 실망한 미니미니",
+      "start": 0.0,
+      "end": 8.48,
+      "highlightAt": 0.25
+    },
+    {
+      "type": "myth_truth",
+      "eyebrow": "HANJA CHECK",
+      "mythLabel": "연예인 팬심 해석",
+      "myth": "“공(공유) + 리(이효리) = 대한민국 톱스타 주의?!”",
+      "truthLabel": "공리주의(功利主義)",
+      "truth": "사회 전체의 이익(행복) 총량을\n극대화하는 것이 선(善)이다!",
+      "start": 8.48,
+      "end": 18.77,
+      "truthAt": 13.01
+    },
+    {
+      "type": "compare_split",
+      "eyebrow": "ETHICS BATTLE",
+      "title": "공리주의 vs 롤스 정의론",
+      "left": {
+        "tag": "공리주의",
+        "heading": "최대 다수의 최대 행복",
+        "points": [
+          "사회 전체 효용 총합 중시",
+          "소수 희생 정당화 우려"
+        ]
+      },
+      "right": {
+        "tag": "롤스 (비판)",
+        "heading": "최소 수혜자 우선 배려",
+        "points": [
+          "개인의 기본권 절대 불가침",
+          "공정으로서의 정의 강조"
+        ]
+      },
+      "start": 18.77,
+      "end": 25.43
+    },
+    {
+      "type": "cta_bridge",
+      "eyebrow": "FULL PODCAST",
+      "title": "공유 오빠 대신 롤스 & 매킨타이어!\n수능 윤리 단골 지문 5분 컷",
+      "pill": "롤스·매킨타이어 · 풀버전",
+      "cta": "👇 아래 [관련 동영상] 본편에서 지금 확인!",
+      "start": 25.43,
+      "end": 30.57
+    }
+  ],
+  "hookStyle": "콜드오픈",
+  "jumpCut": {
+    "style": "smooth_natural",
+    "threshold": 0.45,
+    "sameGap": 0.22,
+    "switchGap": 0.3,
+    "spans": 4
+  }
+}

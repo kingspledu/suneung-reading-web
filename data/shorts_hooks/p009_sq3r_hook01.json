@@ -1,0 +1,1030 @@
+{
+  "id": "p009_sq3r_hook01",
+  "episodeTitle": "01화 · 독서의 전략 (SQ3R과 CSQ3R)",
+  "audioSrc": "media/audio/shorts_hooks/p009_sq3r_hook01.m4a",
+  "audioOffset": 0.0,
+  "sourceRange": {
+    "start": 32.85,
+    "end": 86.1
+  },
+  "duration": 52.865,
+  "language": "ko",
+  "segments": [
+    {
+      "speaker": "minimini",
+      "start": 0.05,
+      "end": 2.73,
+      "text": "머릿 속에 남은 게 아, 배고프다.",
+      "words": [
+        {
+          "word": "머릿",
+          "start": 0.05,
+          "end": 0.77,
+          "speaker": "minimini"
+        },
+        {
+          "word": "속에",
+          "start": 0.77,
+          "end": 1.03,
+          "speaker": "minimini"
+        },
+        {
+          "word": "남은",
+          "start": 1.03,
+          "end": 1.27,
+          "speaker": "minimini"
+        },
+        {
+          "word": "게",
+          "start": 1.27,
+          "end": 1.43,
+          "speaker": "minimini"
+        },
+        {
+          "word": "아,",
+          "start": 1.43,
+          "end": 2.01,
+          "speaker": "minimini"
+        },
+        {
+          "word": "배고프다.",
+          "start": 2.17,
+          "end": 2.73,
+          "speaker": "minimini"
+        }
+      ],
+      "emotion": "frustrated",
+      "fx": "⚡ 3초 훅!"
+    },
+    {
+      "speaker": "minimini",
+      "start": 2.83,
+      "end": 3.63,
+      "text": "이거 하나밖에 없어.",
+      "words": [
+        {
+          "word": "이거",
+          "start": 2.83,
+          "end": 3.01,
+          "speaker": "minimini"
+        },
+        {
+          "word": "하나밖에",
+          "start": 3.01,
+          "end": 3.37,
+          "speaker": "minimini"
+        },
+        {
+          "word": "없어.",
+          "start": 3.37,
+          "end": 3.63,
+          "speaker": "minimini"
+        }
+      ],
+      "emotion": "frustrated",
+      "fx": "⚡ 3초 훅!"
+    },
+    {
+      "speaker": "minimini",
+      "start": 3.805,
+      "end": 5.105,
+      "text": "근데 진짜 신기한 게 뭔지 알아?",
+      "words": [
+        {
+          "word": "근데",
+          "start": 3.805,
+          "end": 3.945,
+          "speaker": "minimini"
+        },
+        {
+          "word": "진짜",
+          "start": 3.945,
+          "end": 4.165,
+          "speaker": "minimini"
+        },
+        {
+          "word": "신기한",
+          "start": 4.165,
+          "end": 4.565,
+          "speaker": "minimini"
+        },
+        {
+          "word": "게",
+          "start": 4.565,
+          "end": 4.645,
+          "speaker": "minimini"
+        },
+        {
+          "word": "뭔지",
+          "start": 4.645,
+          "end": 4.925,
+          "speaker": "minimini"
+        },
+        {
+          "word": "알아?",
+          "start": 4.925,
+          "end": 5.105,
+          "speaker": "minimini"
+        }
+      ],
+      "emotion": "surprised",
+      "fx": "❓ 진짜 신기해"
+    },
+    {
+      "speaker": "minimini",
+      "start": 5.3,
+      "end": 7.08,
+      "text": "다 읽고 고개를 딱 들었는데",
+      "words": [
+        {
+          "word": "다",
+          "start": 5.3,
+          "end": 5.5,
+          "speaker": "minimini"
+        },
+        {
+          "word": "읽고",
+          "start": 5.5,
+          "end": 5.94,
+          "speaker": "minimini"
+        },
+        {
+          "word": "고개를",
+          "start": 5.94,
+          "end": 6.34,
+          "speaker": "minimini"
+        },
+        {
+          "word": "딱",
+          "start": 6.34,
+          "end": 6.58,
+          "speaker": "minimini"
+        },
+        {
+          "word": "들었는데",
+          "start": 6.58,
+          "end": 7.08,
+          "speaker": "minimini"
+        }
+      ],
+      "emotion": "curious",
+      "fx": ""
+    },
+    {
+      "speaker": "minimini",
+      "start": 7.08,
+      "end": 9.76,
+      "text": "머릿 속에 남은 게 아, 배고프다.",
+      "words": [
+        {
+          "word": "머릿",
+          "start": 7.08,
+          "end": 7.8,
+          "speaker": "minimini"
+        },
+        {
+          "word": "속에",
+          "start": 7.8,
+          "end": 8.06,
+          "speaker": "minimini"
+        },
+        {
+          "word": "남은",
+          "start": 8.06,
+          "end": 8.3,
+          "speaker": "minimini"
+        },
+        {
+          "word": "게",
+          "start": 8.3,
+          "end": 8.46,
+          "speaker": "minimini"
+        },
+        {
+          "word": "아,",
+          "start": 8.46,
+          "end": 9.04,
+          "speaker": "minimini"
+        },
+        {
+          "word": "배고프다.",
+          "start": 9.2,
+          "end": 9.76,
+          "speaker": "minimini"
+        }
+      ],
+      "emotion": "frustrated",
+      "fx": "💧 기억 0%"
+    },
+    {
+      "speaker": "minimini",
+      "start": 9.86,
+      "end": 10.66,
+      "text": "이거 하나밖에 없어.",
+      "words": [
+        {
+          "word": "이거",
+          "start": 9.86,
+          "end": 10.04,
+          "speaker": "minimini"
+        },
+        {
+          "word": "하나밖에",
+          "start": 10.04,
+          "end": 10.4,
+          "speaker": "minimini"
+        },
+        {
+          "word": "없어.",
+          "start": 10.4,
+          "end": 10.66,
+          "speaker": "minimini"
+        }
+      ],
+      "emotion": "frustrated",
+      "fx": "💢 하나뿐?!"
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 10.895,
+      "end": 14.415,
+      "text": "뭐 배고픈 건 네 일상이니까 새삼스럽지도 않다만.",
+      "words": [
+        {
+          "word": "뭐",
+          "start": 10.895,
+          "end": 11.635,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "배고픈",
+          "start": 11.635,
+          "end": 12.195,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "건",
+          "start": 12.195,
+          "end": 12.335,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "네",
+          "start": 12.335,
+          "end": 12.555,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "일상이니까",
+          "start": 12.555,
+          "end": 13.255,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "새삼스럽지도",
+          "start": 13.255,
+          "end": 13.915,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "않다만.",
+          "start": 13.915,
+          "end": 14.415,
+          "speaker": "dugongbooks"
+        }
+      ],
+      "emotion": "smug",
+      "fx": "😏 팩폭"
+    },
+    {
+      "speaker": "minimini",
+      "start": 14.65,
+      "end": 16.31,
+      "text": "진짜 장난 아니야.",
+      "words": [
+        {
+          "word": "진짜",
+          "start": 14.65,
+          "end": 15.27,
+          "speaker": "minimini"
+        },
+        {
+          "word": "장난",
+          "start": 15.27,
+          "end": 15.95,
+          "speaker": "minimini"
+        },
+        {
+          "word": "아니야.",
+          "start": 15.95,
+          "end": 16.31,
+          "speaker": "minimini"
+        }
+      ],
+      "emotion": "frustrated",
+      "fx": "💢 진심이야!"
+    },
+    {
+      "speaker": "minimini",
+      "start": 16.505,
+      "end": 18.385,
+      "text": "내 뇌가 완전 지우개인가 봐.",
+      "words": [
+        {
+          "word": "내",
+          "start": 16.505,
+          "end": 16.705,
+          "speaker": "minimini"
+        },
+        {
+          "word": "뇌가",
+          "start": 16.705,
+          "end": 17.085,
+          "speaker": "minimini"
+        },
+        {
+          "word": "완전",
+          "start": 17.085,
+          "end": 17.445,
+          "speaker": "minimini"
+        },
+        {
+          "word": "지우개인가",
+          "start": 17.445,
+          "end": 18.165,
+          "speaker": "minimini"
+        },
+        {
+          "word": "봐.",
+          "start": 18.165,
+          "end": 18.385,
+          "speaker": "minimini"
+        }
+      ],
+      "emotion": "frustrated",
+      "fx": "💧 뇌 지우개"
+    },
+    {
+      "speaker": "minimini",
+      "start": 18.58,
+      "end": 20.68,
+      "text": "눈으로는 분명히 글자를 쫓아갔는데",
+      "words": [
+        {
+          "word": "눈으로는",
+          "start": 18.58,
+          "end": 19.14,
+          "speaker": "minimini"
+        },
+        {
+          "word": "분명히",
+          "start": 19.14,
+          "end": 19.6,
+          "speaker": "minimini"
+        },
+        {
+          "word": "글자를",
+          "start": 19.6,
+          "end": 19.94,
+          "speaker": "minimini"
+        },
+        {
+          "word": "쫓아갔는데",
+          "start": 19.94,
+          "end": 20.68,
+          "speaker": "minimini"
+        }
+      ],
+      "emotion": "curious",
+      "fx": ""
+    },
+    {
+      "speaker": "minimini",
+      "start": 20.68,
+      "end": 23.7,
+      "text": "뇌는 그냥 완전 파업 상태였다니까.",
+      "words": [
+        {
+          "word": "뇌는",
+          "start": 20.68,
+          "end": 21.78,
+          "speaker": "minimini"
+        },
+        {
+          "word": "그냥",
+          "start": 21.78,
+          "end": 22.04,
+          "speaker": "minimini"
+        },
+        {
+          "word": "완전",
+          "start": 22.04,
+          "end": 22.46,
+          "speaker": "minimini"
+        },
+        {
+          "word": "파업",
+          "start": 22.46,
+          "end": 22.98,
+          "speaker": "minimini"
+        },
+        {
+          "word": "상태였다니까.",
+          "start": 22.98,
+          "end": 23.7,
+          "speaker": "minimini"
+        }
+      ],
+      "emotion": "frustrated",
+      "fx": "💢 뇌 파업!"
+    },
+    {
+      "speaker": "minimini",
+      "start": 23.895,
+      "end": 26.375,
+      "text": "활자가 막 허공으로 증발하는 기분이야.",
+      "words": [
+        {
+          "word": "활자가",
+          "start": 23.895,
+          "end": 24.315,
+          "speaker": "minimini"
+        },
+        {
+          "word": "막",
+          "start": 24.315,
+          "end": 24.675,
+          "speaker": "minimini"
+        },
+        {
+          "word": "허공으로",
+          "start": 24.675,
+          "end": 25.375,
+          "speaker": "minimini"
+        },
+        {
+          "word": "증발하는",
+          "start": 25.375,
+          "end": 25.895,
+          "speaker": "minimini"
+        },
+        {
+          "word": "기분이야.",
+          "start": 25.895,
+          "end": 26.375,
+          "speaker": "minimini"
+        }
+      ],
+      "emotion": "frustrated",
+      "fx": "💧 활자 증발"
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 26.515,
+      "end": 29.435,
+      "text": "아휴, 호들갑은 너무 자책할 필요 없어.",
+      "words": [
+        {
+          "word": "아휴,",
+          "start": 26.515,
+          "end": 26.915,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "호들갑은",
+          "start": 26.915,
+          "end": 27.655,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "너무",
+          "start": 27.655,
+          "end": 28.575,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "자책할",
+          "start": 28.575,
+          "end": 28.995,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "필요",
+          "start": 28.995,
+          "end": 29.095,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "없어.",
+          "start": 29.095,
+          "end": 29.435,
+          "speaker": "dugongbooks"
+        }
+      ],
+      "emotion": "smug",
+      "fx": "😌 안심해"
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 29.63,
+      "end": 31.13,
+      "text": "원래 복잡한 글을 읽을 때",
+      "words": [
+        {
+          "word": "원래",
+          "start": 29.63,
+          "end": 29.89,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "복잡한",
+          "start": 29.89,
+          "end": 30.49,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "글을",
+          "start": 30.49,
+          "end": 30.63,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "읽을",
+          "start": 30.63,
+          "end": 30.97,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "때",
+          "start": 30.97,
+          "end": 31.13,
+          "speaker": "dugongbooks"
+        }
+      ],
+      "emotion": "neutral",
+      "fx": ""
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 31.57,
+      "end": 34.61,
+      "text": "중요한 내용을 놓치거나 방금 읽은 걸 기억 못 하는 건",
+      "words": [
+        {
+          "word": "중요한",
+          "start": 31.57,
+          "end": 31.97,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "내용을",
+          "start": 31.97,
+          "end": 32.43,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "놓치거나",
+          "start": 32.43,
+          "end": 32.91,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "방금",
+          "start": 32.91,
+          "end": 33.47,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "읽은",
+          "start": 33.47,
+          "end": 33.75,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "걸",
+          "start": 33.75,
+          "end": 33.85,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "기억",
+          "start": 33.85,
+          "end": 34.03,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "못",
+          "start": 34.03,
+          "end": 34.25,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "하는",
+          "start": 34.25,
+          "end": 34.47,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "건",
+          "start": 34.47,
+          "end": 34.61,
+          "speaker": "dugongbooks"
+        }
+      ],
+      "emotion": "neutral",
+      "fx": ""
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 34.61,
+      "end": 35.65,
+      "text": "아주 당연한 일이야.",
+      "words": [
+        {
+          "word": "아주",
+          "start": 34.61,
+          "end": 34.89,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "당연한",
+          "start": 34.89,
+          "end": 35.29,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "일이야.",
+          "start": 35.29,
+          "end": 35.65,
+          "speaker": "dugongbooks"
+        }
+      ],
+      "emotion": "happy",
+      "fx": "✨ 당연한 일!"
+    },
+    {
+      "speaker": "minimini",
+      "start": 35.97,
+      "end": 38.23,
+      "text": "어, 진짜? 나 안 멍청한 거야?",
+      "words": [
+        {
+          "word": "어,",
+          "start": 35.97,
+          "end": 36.15,
+          "speaker": "minimini"
+        },
+        {
+          "word": "진짜?",
+          "start": 36.21,
+          "end": 36.63,
+          "speaker": "minimini"
+        },
+        {
+          "word": "나",
+          "start": 37.19,
+          "end": 37.47,
+          "speaker": "minimini"
+        },
+        {
+          "word": "안",
+          "start": 37.47,
+          "end": 37.67,
+          "speaker": "minimini"
+        },
+        {
+          "word": "멍청한",
+          "start": 37.67,
+          "end": 38.11,
+          "speaker": "minimini"
+        },
+        {
+          "word": "거야?",
+          "start": 38.11,
+          "end": 38.23,
+          "speaker": "minimini"
+        }
+      ],
+      "emotion": "surprised",
+      "fx": "❓ 어 진짜?!"
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 38.61,
+      "end": 41.47,
+      "text": "그럼. 우리 뇌가 에너지를 절약하려고",
+      "words": [
+        {
+          "word": "그럼.",
+          "start": 38.61,
+          "end": 38.97,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "우리",
+          "start": 39.65,
+          "end": 39.85,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "뇌가",
+          "start": 39.85,
+          "end": 40.23,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "에너지를",
+          "start": 40.23,
+          "end": 40.69,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "절약하려고",
+          "start": 40.69,
+          "end": 41.47,
+          "speaker": "dugongbooks"
+        }
+      ],
+      "emotion": "happy",
+      "fx": "💡 에너지 절약"
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 41.47,
+      "end": 44.19,
+      "text": "무의식적으로 방어 기제를 작동시키는 거거든.",
+      "words": [
+        {
+          "word": "무의식적으로",
+          "start": 41.47,
+          "end": 42.29,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "방어",
+          "start": 42.29,
+          "end": 42.56,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "기제를",
+          "start": 42.56,
+          "end": 42.97,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "작동시키는",
+          "start": 42.97,
+          "end": 43.65,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "거거든.",
+          "start": 43.65,
+          "end": 44.19,
+          "speaker": "dugongbooks"
+        }
+      ],
+      "emotion": "curious",
+      "fx": "🧠 방어 기제"
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 44.385,
+      "end": 46.845,
+      "text": "그래서 이렇게 정보가 증발하는 걸",
+      "words": [
+        {
+          "word": "그래서",
+          "start": 44.385,
+          "end": 44.825,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "이렇게",
+          "start": 44.825,
+          "end": 45.565,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "정보가",
+          "start": 45.565,
+          "end": 46.085,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "증발하는",
+          "start": 46.085,
+          "end": 46.605,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "걸",
+          "start": 46.605,
+          "end": 46.845,
+          "speaker": "dugongbooks"
+        }
+      ],
+      "emotion": "neutral",
+      "fx": ""
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 46.845,
+      "end": 50.165,
+      "text": "딱 방지하고 효율적으로 글을 읽기 위한",
+      "words": [
+        {
+          "word": "딱",
+          "start": 46.845,
+          "end": 47.385,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "방지하고",
+          "start": 47.385,
+          "end": 48.165,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "효율적으로",
+          "start": 48.165,
+          "end": 49.245,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "글을",
+          "start": 49.245,
+          "end": 49.545,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "읽기",
+          "start": 49.545,
+          "end": 49.865,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "위한",
+          "start": 49.865,
+          "end": 50.165,
+          "speaker": "dugongbooks"
+        }
+      ],
+      "emotion": "happy",
+      "fx": "✨ 딱 방지!"
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 50.165,
+      "end": 52.645,
+      "text": "전략적 독서 방법이 필요한 거지.",
+      "words": [
+        {
+          "word": "전략적",
+          "start": 50.165,
+          "end": 51.345,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "독서",
+          "start": 51.345,
+          "end": 51.705,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "방법이",
+          "start": 51.705,
+          "end": 52.125,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "필요한",
+          "start": 52.125,
+          "end": 52.465,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "거지.",
+          "start": 52.465,
+          "end": 52.645,
+          "speaker": "dugongbooks"
+        }
+      ],
+      "emotion": "happy",
+      "fx": "🔥 SQ3R 공개!"
+    }
+  ],
+  "graphics": [
+    {
+      "start": 0.0,
+      "end": 7.54,
+      "type": "hook_title",
+      "eyebrow": "2027 EBS 수능특강 독서 · 1화",
+      "headline": "긴 비문학 지문을\n다 읽고 남은 건?",
+      "highlight": "“아, 배고프다.”",
+      "highlightAt": 0.25,
+      "sub": "수험생 99%가 겪는 독서 직후 기억 증발 현상"
+    },
+    {
+      "start": 7.54,
+      "end": 16.58,
+      "type": "metric_bar",
+      "eyebrow": "READER DIAGNOSTIC",
+      "title": "방금 읽은 비문학, 기억은 얼마나 남을까?",
+      "bars": [
+        {
+          "label": "눈으로 쫓아간 글자",
+          "value": 100,
+          "unit": "%",
+          "tone": "ink"
+        },
+        {
+          "label": "머릿속에 남은 핵심",
+          "value": 4,
+          "unit": "%",
+          "tone": "coral",
+          "note": "뇌 지우개 상태"
+        }
+      ],
+      "caption": "글자를 끝까지 읽어도 머리는 비어있는 이유"
+    },
+    {
+      "start": 16.58,
+      "end": 25.41,
+      "type": "compare_split",
+      "eyebrow": "EYE vs BRAIN",
+      "title": "눈과 뇌의 극단적 불일치",
+      "left": {
+        "tag": "EYES · 눈",
+        "heading": "정상 주행 중",
+        "points": [
+          "문장 끝까지 시선 이동",
+          "활자는 분명히 다 읽음"
+        ],
+        "tone": "neutral"
+      },
+      "right": {
+        "tag": "BRAIN · 뇌",
+        "heading": "완전 파업 상태",
+        "points": [
+          "정보 처리 전면 중단",
+          "활자가 허공으로 증발"
+        ],
+        "tone": "accent"
+      }
+    },
+    {
+      "start": 25.41,
+      "end": 37.73,
+      "type": "myth_truth",
+      "eyebrow": "FACT CHECK",
+      "mythLabel": "흔한 오해",
+      "myth": "“내가 멍청해서 방금 읽은 걸 까먹나 봐…”",
+      "truthLabel": "실제 진실",
+      "truth": "복잡한 글에서 기억을 놓치는 건\n지극히 당연한 정상 반응!",
+      "truthAt": 30.83
+    },
+    {
+      "start": 37.73,
+      "end": 44.29,
+      "type": "step_flow",
+      "eyebrow": "BRAIN MECHANISM",
+      "title": "뇌가 정보를 지워버리는 3단계",
+      "steps": [
+        {
+          "num": "01",
+          "label": "복잡한 비문학",
+          "desc": "정보량 급증"
+        },
+        {
+          "num": "02",
+          "label": "에너지 절약",
+          "desc": "뇌 부하 차단"
+        },
+        {
+          "num": "03",
+          "label": "방어 기제 작동",
+          "desc": "기억 자동 증발"
+        }
+      ]
+    },
+    {
+      "start": 44.29,
+      "end": 53.16,
+      "type": "cta_bridge",
+      "eyebrow": "SOLUTION PREVIEW",
+      "title": "정보 증발을 꽉 막는\n단 하나의 전략적 독서법",
+      "pill": "SQ3R · CSQ3R 5단계 공식",
+      "cta": "👇 아래 [관련 동영상] 본편에서 지금 확인!"
+    }
+  ],
+  "hookStyle": "콜드오픈",
+  "jumpCut": {
+    "style": "smooth_natural",
+    "threshold": 0.45,
+    "sameGap": 0.22,
+    "switchGap": 0.3,
+    "spans": 10
+  }
+}

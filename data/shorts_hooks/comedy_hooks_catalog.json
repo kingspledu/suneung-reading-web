@@ -1,0 +1,98 @@
+[
+  {
+    "rank": 1,
+    "tier": "S",
+    "ep": "p066_art_expression",
+    "start": 275.0,
+    "end": 316.5,
+    "punchline": "양념치킨의 직관 = 방구석 뇌피셜 예술?!"
+  },
+  {
+    "rank": 2,
+    "tier": "S",
+    "ep": "l002_income_sub_effect",
+    "start": 91.5,
+    "end": 133.5,
+    "punchline": "통상적 = 통 큰 삼겹살?!"
+  },
+  {
+    "rank": 3,
+    "tier": "S",
+    "ep": "p011_logic_husserl",
+    "start": 168.0,
+    "end": 208.5,
+    "punchline": "명제 논리 = 명란젓 제육볶음?!"
+  },
+  {
+    "rank": 4,
+    "tier": "S",
+    "ep": "p088_speciesism",
+    "start": 908.5,
+    "end": 950.0,
+    "punchline": "종중첩 = 소돼지 켄타우로스?!"
+  },
+  {
+    "rank": 5,
+    "tier": "S",
+    "ep": "l006_eye_tracking",
+    "start": 428.0,
+    "end": 470.0,
+    "punchline": "문맥 = 모스키토 진맥 짚기?!"
+  },
+  {
+    "rank": 6,
+    "tier": "S",
+    "ep": "p025_rawls_macintyre",
+    "start": 303.0,
+    "end": 345.0,
+    "punchline": "공리주의 = 공유 오빠 + 이효리 언니?!"
+  },
+  {
+    "rank": 7,
+    "tier": "S",
+    "ep": "p062_natural_law",
+    "start": 292.5,
+    "end": 334.5,
+    "punchline": "스토아학파 = 겨울 야구 스토브리그?!"
+  },
+  {
+    "rank": 8,
+    "tier": "S",
+    "ep": "p075_frege_russell",
+    "start": 140.5,
+    "end": 182.0,
+    "punchline": "개밥바라기 = 개가 밥 바라고 짖는 왈왈?!"
+  },
+  {
+    "rank": 9,
+    "tier": "S",
+    "ep": "p054_heidegger",
+    "start": 364.0,
+    "end": 404.5,
+    "punchline": "하이데거 유한성 = 철판 떡볶이 마지막 한 입!"
+  },
+  {
+    "rank": 10,
+    "tier": "S",
+    "ep": "p070_aristotle_tragedy",
+    "start": 285.0,
+    "end": 327.0,
+    "punchline": "비극의 핵심 = 시어머니 김치 싸대기?!"
+  },
+  {
+    "rank": 11,
+    "tier": "S",
+    "ep": "p093_hume_miracles",
+    "start": 67.5,
+    "end": 109.5,
+    "punchline": "죽은 치킨이 살아나는 기적 (+소파 친구 표정)!"
+  },
+  {
+    "rank": 12,
+    "tier": "S",
+    "ep": "p009_sq3r",
+    "start": 86.0,
+    "end": 125.0,
+    "punchline": "방지=방어지짐이 / SQ3R=로봇청소기?!"
+  }
+]

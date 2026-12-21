@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>듀공북스 미니미니 — 키네틱 쇼츠 OBS 통합 스튜디오 (파일럿 1화)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Gamja+Flower&family=Nanum+Brush+Script&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="shorts_kinetic_studio.css" />
+</head>
+<body>
+  <div id="obsToast" class="obs-exit-toast">OBS 풀스크린 캡처 모드 (1080×1920) · ESC 키로 편집 UI 복귀</div>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand-header">
+        <div class="brand-title">
+          🎬 키네틱 쇼츠 스튜디오
+          <span class="badge-pilot">S-TIER 13편</span>
+        </div>
+        <div class="brand-sub">상단 NotebookLM 인포그래픽 × 중앙 노래방 자막 × 하단 3D 치비 립싱크</div>
+      </div>
+
+      <div class="panel-card">
+        <div class="panel-label"><span>🔥 쇼츠 에피소드 선택 (클릭 즉시 전환)</span></div>
+        <select id="episodeSelect" class="ep-select"></select>
+      </div>
+
+      <div class="panel-card">
+        <div class="panel-label">
+          <span>재생 & 타임라인</span>
+          <span id="timeLabel">0.00s / 53.25s</span>
+        </div>
+        <div class="btn-row">
+          <button id="playBtn" class="primary" style="flex:1">▶ 파일럿 쇼츠 재생</button>
+          <button id="resetBtn">↺ 처음</button>
+        </div>
+        <input id="seekSlider" type="range" min="0" max="53.25" step="0.01" value="0" />
+        <div class="btn-row">
+          <label class="file-btn" style="flex:1">
+            📄 훅 JSON 교체
+            <input id="jsonFileInput" type="file" accept=".json" />
+          </label>
+          <label class="file-btn" style="flex:1">
+            🎵 오디오 교체
+            <input id="audioFileInput" type="file" accept="audio/*" />
+          </label>
+        </div>
+        <div id="statusLine" class="status-line">파일럿 1화(p009_sq3r) 로딩 중...</div>
+      </div>
+
+      <div class="panel-card">
+        <div class="panel-label"><span>상단 키네틱 그래픽 비트 (클릭해 점프)</span></div>
+        <div id="beatList" class="beat-list"></div>
+      </div>
+
+      <div class="panel-card">
+        <div class="panel-label"><span>립싱크 모드 & 그래픽 톤</span></div>
+        <div class="btn-row">
+          <button class="pill" data-mode="2step">2단계 PNGTuber</button>
+          <button class="pill" data-mode="4step">4단계 키네틱</button>
+          <button class="pill active" data-mode="6step">6단계 바이심</button>
+        </div>
+        <div class="btn-row">
+          <button class="pill active" data-theme="theme-light">☀️ 라이트 에디토리얼</button>
+          <button class="pill" data-theme="theme-dark">🌙 다크 미니멀</button>
+        </div>
+        <div class="btn-row">
+          <button class="pill active" data-toggle-char="dugongbooks">듀공북스</button>
+          <button class="pill active" data-toggle-char="minimini">미니미니</button>
+          <button class="pill active" data-toggle-char="sofa_friend">소파 친구</button>
+        </div>
+        <div class="slider-row">
+          <span>캐릭터 크기</span>
+          <input id="sizeSlider" type="range" min="110" max="210" value="152" />
+          <span id="sizeVal" class="slider-val">152px</span>
+        </div>
+        <div class="slider-row">
+          <span>발화 확대 배율</span>
+          <input id="liftSlider" type="range" min="1.05" max="1.45" step="0.02" value="1.26" />
+          <span id="liftVal" class="slider-val">1.26x</span>
+        </div>
+        <div class="btn-row">
+          <button id="bannerToggle" class="pill active">📰 배너</button>
+          <button id="karaokeToggle" class="pill active">🎤 자막</button>
+          <button id="fxToggle" class="pill active">✨ FX</button>
+          <button id="sfxToggle" class="pill active">🔊 효과음</button>
+          <button id="blinkToggle" class="pill active">👁️ 깜빡임</button>
+        </div>
+      </div>
+
+      <div class="panel-card">
+        <div class="panel-label"><span>OBS 원클릭 캡처</span></div>
+        <button id="obsModeBtn" class="obs-btn">🎥 OBS 풀스크린 캡처 모드 (ESC 복귀)</button>
+        <button id="copyObsUrlBtn" style="width:100%">📋 OBS Browser Source URL 복사 (?obs=1&autoplay=1)</button>
+      </div>
+    </aside>
+
+    <main class="stage-viewport">
+      <div id="shortsStage" class="shorts-stage theme-light">
+        <div class="top-progress-track"><div id="topProgressFill" class="top-progress-fill"></div></div>
+
+        <!-- TOP HOOK BANNER: Torn Paper Collage -->
+        <header id="tornBannerWrap" class="torn-banner-wrap">
+          <img class="torn-banner-img" src="media/branding/chibi3d/banner_torn_paper_top.png?v1" alt="예비 고3 주목! 국어·문해력 올리려면 꼭 봐야 할 영상" />
+        </header>
+
+        <div class="stage-top-meta">
+          <span id="epChip" class="ep-chip">01화 · 독서의 전략 (SQ3R과 CSQ3R)</span>
+          <span id="beatCounter" class="beat-counter">01 / 06</span>
+        </div>
+
+        <!-- ZONE 1: NotebookLM Minimalist Kinetic Graphic Canvas -->
+        <section id="kineticStage" class="kinetic-stage"></section>
+
+        <!-- TOP-MOST FLOATING HANDWRITTEN CTA OVERLAY (z-index: 90, never clipped, glides down over 3s after dialogue ends) -->
+        <div id="ctaFloatOverlay" class="cta-float-overlay"></div>
+
+        <!-- ZONE 2: WhisperX Karaoke Subtitles -->
+        <section id="karaokeWrap" class="karaoke-wrap">
+          <div id="speakerPill" class="speaker-pill">미니미니</div>
+          <div id="karaokeLine" class="karaoke-line"></div>
+        </section>
+
+        <!-- ZONE 3: Bottom 3D Chibi Lip-Sync Dock (Match & Move + 36-Expression Modular Rig) -->
+        <section id="chibiDock" class="chibi-dock">
+          <div class="chibi-slot idle" data-char="dugongbooks">
+            <div class="emo-fx-badge"></div>
+            <div class="chibi-sprite-stack">
+              <img class="chibi-sprite chibi-mouth" src="media/branding/chibi3d/sprites/dugongbooks/0_closed.png?v3" alt="듀공북스" />
+              <img class="chibi-sprite chibi-eyes" src="" alt="" />
+            </div>
+          </div>
+          <div class="chibi-slot idle" data-char="minimini">
+            <div class="emo-fx-badge"></div>
+            <div class="chibi-sprite-stack">
+              <img class="chibi-sprite chibi-mouth" src="media/branding/chibi3d/sprites/minimini/0_closed.png?v3" alt="미니미니" />
+              <img class="chibi-sprite chibi-eyes" src="" alt="" />
+            </div>
+          </div>
+          <div class="chibi-slot idle" data-char="sofa_friend">
+            <div class="emo-fx-badge"></div>
+            <div class="chibi-sprite-stack">
+              <img class="chibi-sprite chibi-mouth" src="media/branding/chibi3d/sprites/sofa_friend/0_closed.png?v3" alt="소파 친구" />
+              <img class="chibi-sprite chibi-eyes" src="" alt="" />
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="shorts_kinetic_studio.js"></script>
+  <script>window.initShortsKineticStudio('data/shorts_hooks/p009_sq3r_hook01.json');</script>
+</body>
+</html>

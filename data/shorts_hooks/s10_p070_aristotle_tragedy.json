@@ -1,0 +1,665 @@
+{
+  "id": "s10_p070_aristotle_tragedy",
+  "episodeTitle": "아리스토텔레스 · 김치 싸대기 비극?!",
+  "audioSrc": "media/audio/shorts_hooks/s10_p070_aristotle_tragedy.m4a",
+  "sourceRange": {
+    "start": 285.03,
+    "end": 327.16
+  },
+  "duration": 38.575,
+  "language": "ko",
+  "segments": [
+    {
+      "speaker": "minimini",
+      "start": 0.05,
+      "end": 3.78,
+      "text": "김치로 뺨 맞고 바닥 구르는 그 시각적인 충격이 장난 아니었거든",
+      "emotion": "surprised",
+      "fx": "⚡ 3초 훅!",
+      "words": [
+        {
+          "word": "김치로",
+          "start": 0.05,
+          "end": 0.47,
+          "speaker": "minimini"
+        },
+        {
+          "word": "뺨",
+          "start": 0.47,
+          "end": 0.69,
+          "speaker": "minimini"
+        },
+        {
+          "word": "맞고",
+          "start": 0.69,
+          "end": 1.03,
+          "speaker": "minimini"
+        },
+        {
+          "word": "바닥 구르는",
+          "start": 1.03,
+          "end": 1.75,
+          "speaker": "minimini"
+        },
+        {
+          "word": "그",
+          "start": 1.75,
+          "end": 1.99,
+          "speaker": "minimini"
+        },
+        {
+          "word": "시각적인",
+          "start": 1.99,
+          "end": 2.65,
+          "speaker": "minimini"
+        },
+        {
+          "word": "충격이",
+          "start": 2.65,
+          "end": 3.09,
+          "speaker": "minimini"
+        },
+        {
+          "word": "장난",
+          "start": 3.09,
+          "end": 3.31,
+          "speaker": "minimini"
+        },
+        {
+          "word": "아니었거든",
+          "start": 3.31,
+          "end": 3.78,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 3.955,
+      "end": 6.235,
+      "text": "비극의 6요소 중에서",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "비극의",
+          "start": 3.955,
+          "end": 5.175,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "6요소",
+          "start": 5.175,
+          "end": 5.635,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "중에서",
+          "start": 5.635,
+          "end": 6.235,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 6.235,
+      "end": 9.175,
+      "text": "아리스토텔레스가 제일 중요하다고 강조한 게 뭔지 알겠어?",
+      "emotion": "surprised",
+      "fx": "❓ 진짜?!",
+      "words": [
+        {
+          "word": "아리스토텔레스가",
+          "start": 6.235,
+          "end": 7.215,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "제일",
+          "start": 7.215,
+          "end": 7.615,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "중요하다고",
+          "start": 7.615,
+          "end": 8.195,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "강조한",
+          "start": 8.195,
+          "end": 8.635,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "게",
+          "start": 8.635,
+          "end": 8.695,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "뭔지",
+          "start": 8.695,
+          "end": 8.935,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "알겠어?",
+          "start": 8.935,
+          "end": 9.175,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 9.435,
+      "end": 13.595,
+      "text": "음 비극의 요소면 당연히 눈으로 보는 시각적인 화려함 아니야?",
+      "emotion": "surprised",
+      "fx": "❓ 진짜?!",
+      "words": [
+        {
+          "word": "음",
+          "start": 9.435,
+          "end": 10.035,
+          "speaker": "minimini"
+        },
+        {
+          "word": "비극의",
+          "start": 10.035,
+          "end": 10.655,
+          "speaker": "minimini"
+        },
+        {
+          "word": "요소면",
+          "start": 10.655,
+          "end": 10.975,
+          "speaker": "minimini"
+        },
+        {
+          "word": "당연히",
+          "start": 10.975,
+          "end": 11.555,
+          "speaker": "minimini"
+        },
+        {
+          "word": "눈으로",
+          "start": 11.555,
+          "end": 12.015,
+          "speaker": "minimini"
+        },
+        {
+          "word": "보는",
+          "start": 12.015,
+          "end": 12.315,
+          "speaker": "minimini"
+        },
+        {
+          "word": "시각적인",
+          "start": 12.315,
+          "end": 13.035,
+          "speaker": "minimini"
+        },
+        {
+          "word": "화려함",
+          "start": 13.035,
+          "end": 13.435,
+          "speaker": "minimini"
+        },
+        {
+          "word": "아니야?",
+          "start": 13.435,
+          "end": 13.595,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 13.79,
+      "end": 16.37,
+      "text": "방금 내가 본 것도 여주인공이 시어머니한테",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "방금",
+          "start": 13.79,
+          "end": 14.33,
+          "speaker": "minimini"
+        },
+        {
+          "word": "내가",
+          "start": 14.33,
+          "end": 14.45,
+          "speaker": "minimini"
+        },
+        {
+          "word": "본",
+          "start": 14.45,
+          "end": 14.65,
+          "speaker": "minimini"
+        },
+        {
+          "word": "것도",
+          "start": 14.65,
+          "end": 14.91,
+          "speaker": "minimini"
+        },
+        {
+          "word": "여주인공이",
+          "start": 14.91,
+          "end": 15.81,
+          "speaker": "minimini"
+        },
+        {
+          "word": "시어머니한테",
+          "start": 15.81,
+          "end": 16.37,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 16.37,
+      "end": 20.1,
+      "text": "김치로 뺨 맞고 바닥 구르는 그 시각적인 충격이 장난 아니었거든",
+      "emotion": "surprised",
+      "fx": "🔥 드립폭발",
+      "words": [
+        {
+          "word": "김치로",
+          "start": 16.37,
+          "end": 16.79,
+          "speaker": "minimini"
+        },
+        {
+          "word": "뺨",
+          "start": 16.79,
+          "end": 17.01,
+          "speaker": "minimini"
+        },
+        {
+          "word": "맞고",
+          "start": 17.01,
+          "end": 17.35,
+          "speaker": "minimini"
+        },
+        {
+          "word": "바닥 구르는",
+          "start": 17.35,
+          "end": 18.07,
+          "speaker": "minimini"
+        },
+        {
+          "word": "그",
+          "start": 18.07,
+          "end": 18.31,
+          "speaker": "minimini"
+        },
+        {
+          "word": "시각적인",
+          "start": 18.31,
+          "end": 18.97,
+          "speaker": "minimini"
+        },
+        {
+          "word": "충격이",
+          "start": 18.97,
+          "end": 19.41,
+          "speaker": "minimini"
+        },
+        {
+          "word": "장난",
+          "start": 19.41,
+          "end": 19.63,
+          "speaker": "minimini"
+        },
+        {
+          "word": "아니었거든",
+          "start": 19.63,
+          "end": 20.1,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 20.1,
+      "end": 23.0,
+      "text": "진짜 맨날 자극적인 것만 찾는구나",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "진짜",
+          "start": 20.1,
+          "end": 21.22,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "맨날",
+          "start": 21.22,
+          "end": 21.76,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "자극적인",
+          "start": 21.76,
+          "end": 22.3,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "것만",
+          "start": 22.3,
+          "end": 22.52,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "찾는구나",
+          "start": 22.52,
+          "end": 23.0,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 23.195,
+      "end": 27.655,
+      "text": "시각적인 요소가 아니라 가장 중요하게 꼽은 건 바로 플롯이야",
+      "emotion": "happy",
+      "fx": "💡 핵심!",
+      "words": [
+        {
+          "word": "시각적인",
+          "start": 23.195,
+          "end": 23.875,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "요소가",
+          "start": 23.875,
+          "end": 24.195,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "아니라",
+          "start": 24.195,
+          "end": 24.355,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "가장",
+          "start": 24.355,
+          "end": 25.455,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "중요하게",
+          "start": 25.455,
+          "end": 26.055,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "꼽은",
+          "start": 26.055,
+          "end": 26.395,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "건",
+          "start": 26.395,
+          "end": 26.535,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "바로",
+          "start": 26.535,
+          "end": 27.075,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "플롯이야",
+          "start": 27.075,
+          "end": 27.655,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 28.015,
+      "end": 31.215,
+      "text": "플롯? 그 이야기 뼈대나 줄거리 같은 거",
+      "emotion": "curious",
+      "fx": "🤔 궁금",
+      "words": [
+        {
+          "word": "플롯?",
+          "start": 28.015,
+          "end": 28.515,
+          "speaker": "minimini"
+        },
+        {
+          "word": "그",
+          "start": 29.115,
+          "end": 29.235,
+          "speaker": "minimini"
+        },
+        {
+          "word": "이야기",
+          "start": 29.235,
+          "end": 29.715,
+          "speaker": "minimini"
+        },
+        {
+          "word": "뼈대나",
+          "start": 29.715,
+          "end": 30.355,
+          "speaker": "minimini"
+        },
+        {
+          "word": "줄거리",
+          "start": 30.355,
+          "end": 30.795,
+          "speaker": "minimini"
+        },
+        {
+          "word": "같은",
+          "start": 30.795,
+          "end": 30.975,
+          "speaker": "minimini"
+        },
+        {
+          "word": "거",
+          "start": 30.975,
+          "end": 31.215,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 31.215,
+      "end": 33.835,
+      "text": "화려한 구경거리보다 그게 더 중요해?",
+      "emotion": "curious",
+      "fx": "🤔 궁금",
+      "words": [
+        {
+          "word": "화려한",
+          "start": 31.215,
+          "end": 32.315,
+          "speaker": "minimini"
+        },
+        {
+          "word": "구경거리보다",
+          "start": 32.315,
+          "end": 32.955,
+          "speaker": "minimini"
+        },
+        {
+          "word": "그게",
+          "start": 32.955,
+          "end": 33.155,
+          "speaker": "minimini"
+        },
+        {
+          "word": "더",
+          "start": 33.155,
+          "end": 33.295,
+          "speaker": "minimini"
+        },
+        {
+          "word": "중요해?",
+          "start": 33.295,
+          "end": 33.835,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 33.875,
+      "end": 34.195,
+      "text": "맞아",
+      "emotion": "happy",
+      "fx": "💡 핵심!",
+      "words": [
+        {
+          "word": "맞아",
+          "start": 33.875,
+          "end": 34.195,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 34.195,
+      "end": 38.355,
+      "text": "근데 이야기 뼈대라고 해서 아무거나 늘어놓는 게 아니야",
+      "emotion": "surprised",
+      "fx": "❓ 진짜?!",
+      "words": [
+        {
+          "word": "근데",
+          "start": 34.195,
+          "end": 35.195,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "이야기",
+          "start": 35.195,
+          "end": 36.035,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "뼈대라고",
+          "start": 36.035,
+          "end": 36.655,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "해서",
+          "start": 36.655,
+          "end": 36.915,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "아무거나",
+          "start": 36.915,
+          "end": 37.595,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "늘어놓는",
+          "start": 37.595,
+          "end": 38.075,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "게",
+          "start": 38.075,
+          "end": 38.155,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "아니야",
+          "start": 38.155,
+          "end": 38.355,
+          "speaker": "dugongbooks"
+        }
+      ]
+    }
+  ],
+  "graphics": [
+    {
+      "type": "hook_title",
+      "eyebrow": "S-TIER #10 · 아리스토텔레스 시학",
+      "headline": "비극에서 제일 중요한\n핵심 요소는 뭐게?",
+      "highlight": "“시어머니 김치 싸대기?!”",
+      "sub": "막장 드라마 시각적 충격으로 비극을 해석한 미니미니",
+      "start": 0.0,
+      "end": 10.8,
+      "highlightAt": 0.25
+    },
+    {
+      "type": "myth_truth",
+      "eyebrow": "POETICS CHECK",
+      "mythLabel": "미니미니의 오답",
+      "myth": "“눈으로 보는 화려한 시각적 충격(김치 싸대기)이 1등!”",
+      "truthLabel": "아리스토텔레스의 정답",
+      "truth": "시각(장경)은 가장 부차적!\n비극의 영혼은 ‘플롯(사건의 짜임)’!",
+      "start": 10.8,
+      "end": 23.92,
+      "truthAt": 16.57
+    },
+    {
+      "type": "step_flow",
+      "eyebrow": "6 ELEMENTS OF TRAGEDY",
+      "title": "아리스토텔레스 비극 중요도 순위",
+      "steps": [
+        {
+          "num": "01",
+          "label": "플롯 (Mythos) · 최우선!",
+          "desc": "필연적·개연적 인과관계 설계"
+        },
+        {
+          "num": "02",
+          "label": "성격 & 사상",
+          "desc": "인물의 도덕적 선택과 논리"
+        },
+        {
+          "num": "06",
+          "label": "장경 (시각 효과) · 최하위",
+          "desc": "무대 장치보다 탄탄한 서사!"
+        }
+      ],
+      "start": 23.92,
+      "end": 32.4
+    },
+    {
+      "type": "cta_bridge",
+      "eyebrow": "FULL PODCAST",
+      "title": "연민과 공포, 그리고 카타르시스!\n아리스토텔레스 시학 완전 정복",
+      "pill": "아리스토텔레스 비극 · 풀버전",
+      "cta": "👇 아래 [관련 동영상] 본편에서 지금 확인!",
+      "start": 32.4,
+      "end": 38.88
+    }
+  ],
+  "hookStyle": "콜드오픈",
+  "jumpCut": {
+    "style": "smooth_natural",
+    "threshold": 0.45,
+    "sameGap": 0.22,
+    "switchGap": 0.3,
+    "spans": 4
+  }
+}

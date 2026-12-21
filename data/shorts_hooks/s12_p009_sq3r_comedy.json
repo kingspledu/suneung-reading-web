@@ -1,0 +1,642 @@
+{
+  "id": "s12_p009_sq3r_comedy",
+  "episodeTitle": "01화 SQ3R · 방어지짐이 & 로봇청소기?!",
+  "audioSrc": "media/audio/shorts_hooks/s12_p009_sq3r_comedy.m4a",
+  "sourceRange": {
+    "start": 86.07,
+    "end": 125.03
+  },
+  "duration": 32.18,
+  "language": "ko",
+  "segments": [
+    {
+      "speaker": "minimini",
+      "start": 0.05,
+      "end": 1.01,
+      "text": "어, 방지.",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "어,",
+          "start": 0.05,
+          "end": 0.25,
+          "speaker": "minimini"
+        },
+        {
+          "word": "방지.",
+          "start": 0.49,
+          "end": 1.01,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 1.27,
+      "end": 3.27,
+      "text": "아빠 지금 방어 지짐이 먹고 싶다는 거지.",
+      "emotion": "surprised",
+      "fx": "🔥 드립폭발",
+      "words": [
+        {
+          "word": "아빠",
+          "start": 1.27,
+          "end": 1.47,
+          "speaker": "minimini"
+        },
+        {
+          "word": "지금",
+          "start": 1.47,
+          "end": 1.75,
+          "speaker": "minimini"
+        },
+        {
+          "word": "방어",
+          "start": 1.75,
+          "end": 2.21,
+          "speaker": "minimini"
+        },
+        {
+          "word": "지짐이",
+          "start": 2.21,
+          "end": 2.63,
+          "speaker": "minimini"
+        },
+        {
+          "word": "먹고",
+          "start": 2.63,
+          "end": 2.77,
+          "speaker": "minimini"
+        },
+        {
+          "word": "싶다는",
+          "start": 2.77,
+          "end": 3.09,
+          "speaker": "minimini"
+        },
+        {
+          "word": "거지.",
+          "start": 3.09,
+          "end": 3.27,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 3.465,
+      "end": 6.125,
+      "text": "아니면 저기 우리 집 앞 도로에 있는 과속방지턱 말하는 거야?",
+      "emotion": "curious",
+      "fx": "🤔 궁금",
+      "words": [
+        {
+          "word": "아니면",
+          "start": 3.465,
+          "end": 3.705,
+          "speaker": "minimini"
+        },
+        {
+          "word": "저기",
+          "start": 3.705,
+          "end": 3.925,
+          "speaker": "minimini"
+        },
+        {
+          "word": "우리",
+          "start": 3.925,
+          "end": 4.185,
+          "speaker": "minimini"
+        },
+        {
+          "word": "집",
+          "start": 4.185,
+          "end": 4.365,
+          "speaker": "minimini"
+        },
+        {
+          "word": "앞",
+          "start": 4.365,
+          "end": 4.465,
+          "speaker": "minimini"
+        },
+        {
+          "word": "도로에",
+          "start": 4.465,
+          "end": 4.805,
+          "speaker": "minimini"
+        },
+        {
+          "word": "있는",
+          "start": 4.805,
+          "end": 4.925,
+          "speaker": "minimini"
+        },
+        {
+          "word": "과속방지턱",
+          "start": 4.925,
+          "end": 5.725,
+          "speaker": "minimini"
+        },
+        {
+          "word": "말하는",
+          "start": 5.725,
+          "end": 5.985,
+          "speaker": "minimini"
+        },
+        {
+          "word": "거야?",
+          "start": 5.985,
+          "end": 6.125,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 6.36,
+      "end": 9.24,
+      "text": "뭔 소리야. 기승전 먹는 거 아니면 엉뚱한 소리구나.",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "뭔",
+          "start": 6.36,
+          "end": 6.56,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "소리야.",
+          "start": 6.56,
+          "end": 6.88,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "기승전",
+          "start": 6.98,
+          "end": 7.56,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "먹는",
+          "start": 7.56,
+          "end": 7.94,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "거",
+          "start": 7.94,
+          "end": 8.18,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "아니면",
+          "start": 8.18,
+          "end": 8.36,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "엉뚱한",
+          "start": 8.36,
+          "end": 8.9,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "소리구나.",
+          "start": 8.9,
+          "end": 9.24,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 9.435,
+      "end": 11.075,
+      "text": "여기서 방지는 그런 뜻이 아니야.",
+      "emotion": "surprised",
+      "fx": "❓ 진짜?!",
+      "words": [
+        {
+          "word": "여기서",
+          "start": 9.435,
+          "end": 9.755,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "방지는",
+          "start": 9.755,
+          "end": 10.255,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "그런",
+          "start": 10.255,
+          "end": 10.655,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "뜻이",
+          "start": 10.655,
+          "end": 10.895,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "아니야.",
+          "start": 10.895,
+          "end": 11.075,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 11.27,
+      "end": 14.27,
+      "text": "막을 방 자에 그칠 지 자를 써서",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "막을",
+          "start": 11.27,
+          "end": 11.77,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "방",
+          "start": 11.77,
+          "end": 12.02,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "자에",
+          "start": 12.02,
+          "end": 12.52,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "그칠",
+          "start": 12.52,
+          "end": 13.02,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "지",
+          "start": 13.02,
+          "end": 13.27,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "자를",
+          "start": 13.27,
+          "end": 13.77,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "써서",
+          "start": 13.77,
+          "end": 14.27,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 14.27,
+      "end": 16.43,
+      "text": "어떤 일이나 현상이 일어나지 못하게",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "어떤",
+          "start": 14.27,
+          "end": 14.65,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "일이나",
+          "start": 14.65,
+          "end": 15.13,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "현상이",
+          "start": 15.13,
+          "end": 15.57,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "일어나지",
+          "start": 15.57,
+          "end": 16.05,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "못하게",
+          "start": 16.05,
+          "end": 16.43,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 16.43,
+      "end": 18.11,
+      "text": "꽉 막는다는 뜻이라고.",
+      "emotion": "happy",
+      "fx": "💡 핵심!",
+      "words": [
+        {
+          "word": "꽉",
+          "start": 16.43,
+          "end": 16.85,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "막는다는",
+          "start": 16.85,
+          "end": 17.53,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "뜻이라고.",
+          "start": 17.53,
+          "end": 18.11,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 18.47,
+      "end": 21.35,
+      "text": "아하, 정보가 날아가는 걸 막는다고?",
+      "emotion": "curious",
+      "fx": "🤔 궁금",
+      "words": [
+        {
+          "word": "아하,",
+          "start": 18.47,
+          "end": 19.11,
+          "speaker": "minimini"
+        },
+        {
+          "word": "정보가",
+          "start": 19.47,
+          "end": 20.13,
+          "speaker": "minimini"
+        },
+        {
+          "word": "날아가는",
+          "start": 20.13,
+          "end": 20.65,
+          "speaker": "minimini"
+        },
+        {
+          "word": "걸",
+          "start": 20.65,
+          "end": 20.89,
+          "speaker": "minimini"
+        },
+        {
+          "word": "막는다고?",
+          "start": 20.89,
+          "end": 21.35,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 21.35,
+      "end": 24.11,
+      "text": "그렇지. 그래서 오늘 아빠가",
+      "emotion": "happy",
+      "fx": "💡 핵심!",
+      "words": [
+        {
+          "word": "그렇지.",
+          "start": 21.35,
+          "end": 22.01,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "그래서",
+          "start": 22.73,
+          "end": 22.95,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "오늘",
+          "start": 22.95,
+          "end": 23.15,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "아빠가",
+          "start": 23.15,
+          "end": 24.11,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 24.11,
+      "end": 26.19,
+      "text": "아주 유용한 독서 전략 하나 알려줄게.",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "아주",
+          "start": 24.11,
+          "end": 24.35,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "유용한",
+          "start": 24.35,
+          "end": 24.87,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "독서",
+          "start": 24.87,
+          "end": 25.23,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "전략",
+          "start": 25.23,
+          "end": 25.51,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "하나",
+          "start": 25.51,
+          "end": 25.69,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "알려줄게.",
+          "start": 25.69,
+          "end": 26.19,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 26.385,
+      "end": 27.705,
+      "text": "SQ3R이라고 들어봤니?",
+      "emotion": "curious",
+      "fx": "🤔 궁금",
+      "words": [
+        {
+          "word": "SQ3R이라고",
+          "start": 26.385,
+          "end": 27.225,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "들어봤니?",
+          "start": 27.225,
+          "end": 27.705,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 27.94,
+      "end": 28.78,
+      "text": "SQ3R?",
+      "emotion": "curious",
+      "fx": "🤔 궁금",
+      "words": [
+        {
+          "word": "SQ3R?",
+          "start": 27.94,
+          "end": 28.78,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 29.2,
+      "end": 31.96,
+      "text": "뭐야, 그 새로 나온 로봇청소기 모델명이야?",
+      "emotion": "surprised",
+      "fx": "❓ 진짜?!",
+      "words": [
+        {
+          "word": "뭐야,",
+          "start": 29.2,
+          "end": 29.48,
+          "speaker": "minimini"
+        },
+        {
+          "word": "그",
+          "start": 29.76,
+          "end": 29.82,
+          "speaker": "minimini"
+        },
+        {
+          "word": "새로",
+          "start": 29.76,
+          "end": 30.12,
+          "speaker": "minimini"
+        },
+        {
+          "word": "나온",
+          "start": 30.12,
+          "end": 30.36,
+          "speaker": "minimini"
+        },
+        {
+          "word": "로봇청소기",
+          "start": 30.36,
+          "end": 31.26,
+          "speaker": "minimini"
+        },
+        {
+          "word": "모델명이야?",
+          "start": 31.26,
+          "end": 31.96,
+          "speaker": "minimini"
+        }
+      ]
+    }
+  ],
+  "graphics": [
+    {
+      "type": "hook_title",
+      "eyebrow": "S-TIER #12 · 01화 레전드 오독",
+      "headline": "수능 필수 어휘 ‘방지’가\n무슨 뜻이냐고?",
+      "highlight": "“방어 지짐이?!”",
+      "sub": "방어 지짐이 → 과속방지턱 → 로봇청소기 3단 콤보",
+      "start": 0.0,
+      "end": 9.66,
+      "highlightAt": 0.25
+    },
+    {
+      "type": "myth_truth",
+      "eyebrow": "HANJA CHECK",
+      "mythLabel": "미니미니 2단 오독",
+      "myth": "“방어 지짐이 아니면 집 앞 도로 과속방지턱?!”",
+      "truthLabel": "방지(防止)의 진짜 뜻",
+      "truth": "막을 방(防) + 그칠 지(止)\n= 정보 증발을 꽉 막는다!",
+      "start": 9.66,
+      "end": 19.95,
+      "truthAt": 14.19
+    },
+    {
+      "type": "compare_split",
+      "eyebrow": "SQ3R MYSTERY",
+      "title": "SQ3R이 로봇청소기라고?!",
+      "left": {
+        "tag": "미니미니 상상",
+        "heading": "신상 로봇청소기 모델명",
+        "points": [
+          "왠지 집 바닥 밀어줄 것 같은",
+          "최신 가전제품 이름 느낌?!"
+        ]
+      },
+      "right": {
+        "tag": "실제 정체",
+        "heading": "전설의 5단계 독서 전략",
+        "points": [
+          "Survey → Question",
+          "Read → Recite → Review"
+        ]
+      },
+      "start": 19.95,
+      "end": 27.04
+    },
+    {
+      "type": "cta_bridge",
+      "eyebrow": "FULL PODCAST",
+      "title": "로봇청소기 대신 머릿속 싹 정리!\nSQ3R·CSQ3R 5단계 공식",
+      "pill": "01화 SQ3R · 본편 풀버전",
+      "cta": "👇 아래 [관련 동영상] 본편에서 지금 확인!",
+      "start": 27.04,
+      "end": 32.48
+    }
+  ],
+  "hookStyle": "직격컷",
+  "jumpCut": {
+    "style": "smooth_natural",
+    "threshold": 0.45,
+    "sameGap": 0.22,
+    "switchGap": 0.3,
+    "spans": 7
+  }
+}

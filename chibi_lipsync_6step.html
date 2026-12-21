@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>6단계 정밀 바이심(Viseme) 립싱크 — 듀공북스 미니미니 OBS 스튜디오</title>
+  <link rel="stylesheet" href="chibi_lipsync.css" />
+</head>
+<body>
+  <div id="obsToast" class="obs-exit-toast">OBS 캡처 모드 활성화 · ESC 키로 편집 UI 복귀</div>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand-header">
+        <div class="brand-title">
+          🎬 3D 치비 립싱크 스튜디오
+          <span class="mode-badge" style="color:#f472b6;border-color:rgba(244,114,182,.4);background:rgba(244,114,182,.14)">6단계 바이심</span>
+        </div>
+        <div class="page-switcher">
+          <a class="page-tab" href="chibi_lipsync_2step.html">2단계 PNGTuber</a>
+          <a class="page-tab" href="chibi_lipsync_4step.html">4단계 키네틱</a>
+          <a class="page-tab active" href="chibi_lipsync_6step.html">6단계 바이심</a>
+        </div>
+      </div>
+
+      <div class="panel-card">
+        <div class="panel-label">
+          <span>재생 & WhisperX 동기화</span>
+          <span id="timeLabel">0.00s / 14.20s</span>
+        </div>
+        <div class="btn-row">
+          <button id="playBtn" class="primary" style="flex:1">▶ 재생 / 데모</button>
+          <button id="resetBtn">↺ 처음으로</button>
+        </div>
+        <div class="timeline-box">
+          <input id="seekSlider" type="range" min="0" max="14.2" step="0.01" value="0" />
+        </div>
+        <div class="btn-row">
+          <label class="file-btn" style="flex:1">
+            📄 WhisperX JSON
+            <input id="jsonFileInput" type="file" accept=".json" />
+          </label>
+          <label class="file-btn" style="flex:1">
+            🎵 오디오 파일
+            <input id="audioFileInput" type="file" accept="audio/*" />
+          </label>
+        </div>
+        <div id="statusLine" class="status-line">
+          6단계 모드: WhisperX 단어의 한글 모음(ㅏ/ㅓ·ㅗ/ㅣ/ㅜ)을 음절 단위로 분해해 정밀 립싱크하며 묵음에서는 입을 닫습니다.
+        </div>
+      </div>
+
+      <div class="panel-card">
+        <div class="panel-label"><span>쇼츠 하단 배치 & 배경</span></div>
+        <div class="btn-row">
+          <button class="pill-toggle active" data-bg="bg-preview">다크 프리뷰</button>
+          <button class="pill-toggle" data-bg="bg-checker">투명 격자</button>
+          <button class="pill-toggle" data-bg="bg-chroma">크로마키</button>
+        </div>
+        <div class="btn-row">
+          <button class="pill-toggle active" data-toggle-char="dugongbooks">듀공북스</button>
+          <button class="pill-toggle active" data-toggle-char="minimini">미니미니</button>
+          <button class="pill-toggle active" data-toggle-char="sofa_friend">소파 친구</button>
+        </div>
+        <div class="slider-row">
+          <span>캐릭터 크기</span>
+          <input id="sizeSlider" type="range" min="100" max="240" value="155" />
+          <span id="sizeVal" class="slider-val">155px</span>
+        </div>
+        <div class="slider-row">
+          <span>하단 여백</span>
+          <input id="bottomSlider" type="range" min="0" max="180" value="0" />
+          <span id="bottomVal" class="slider-val">0px</span>
+        </div>
+        <div class="slider-row">
+          <span>턴 팝업 높이</span>
+          <input id="bounceSlider" type="range" min="0" max="2" step="0.1" value="1.0" />
+          <span id="bounceVal" class="slider-val">100%</span>
+        </div>
+        <div class="btn-row">
+          <button id="karaokeToggle" class="pill-toggle active">🎤 노래방 자막 ON/OFF</button>
+        </div>
+      </div>
+
+      <div class="panel-card">
+        <div class="panel-label"><span>입모양 수동 테스트 (6단계 바이심)</span></div>
+        <div class="btn-row">
+          <button class="pill-toggle active" data-test-char="dugongbooks">듀공북스</button>
+          <button class="pill-toggle" data-test-char="minimini">미니미니</button>
+          <button class="pill-toggle" data-test-char="sofa_friend">소파 친구</button>
+        </div>
+        <div class="viseme-pad">
+          <button class="viseme-btn" data-viseme="0_closed">묵음(닫힘)</button>
+          <button class="viseme-btn" data-viseme="1_a">아 (ㅏ/ㅑ)</button>
+          <button class="viseme-btn" data-viseme="2_eo">어·오 (ㅓ/ㅗ)</button>
+          <button class="viseme-btn" data-viseme="3_i">이 (ㅣ)</button>
+          <button class="viseme-btn" data-viseme="4_u">우 (ㅜ/ㅡ)</button>
+          <button class="viseme-btn" data-viseme="5_reaction">웃음·강조</button>
+        </div>
+      </div>
+
+      <div class="panel-card">
+        <div class="panel-label"><span>OBS 캡처 녹화</span></div>
+        <button id="obsModeBtn" class="obs-btn">🎥 OBS 투명 캡처 모드 전환 (ESC 복귀)</button>
+        <button id="copyObsUrlBtn" style="width:100%">📋 OBS Browser Source URL 복사 (?obs=1)</button>
+      </div>
+    </aside>
+
+    <main class="stage-viewport">
+      <div id="shortsStage" class="shorts-stage bg-preview">
+        <div class="shorts-safe-hint">
+          <span class="hint-chip">9:16 SHORTS · 6단계 정밀 바이심</span>
+          <span id="hudViseme" class="hint-chip live-viseme-hud">대기 중</span>
+        </div>
+
+        <div id="karaokeWrap" class="karaoke-wrap">
+          <div id="speakerPill" class="speaker-pill">듀공북스</div>
+          <div id="karaokeLine" class="karaoke-line"></div>
+        </div>
+
+        <div id="chibiDock" class="chibi-dock">
+          <div class="chibi-slot idle" data-char="dugongbooks">
+            <img class="chibi-sprite" src="media/branding/chibi3d/sprites/dugongbooks/0_closed.png?v3" alt="듀공북스" />
+          </div>
+          <div class="chibi-slot idle" data-char="minimini">
+            <img class="chibi-sprite" src="media/branding/chibi3d/sprites/minimini/0_closed.png?v3" alt="미니미니" />
+          </div>
+          <div class="chibi-slot idle" data-char="sofa_friend">
+            <img class="chibi-sprite" src="media/branding/chibi3d/sprites/sofa_friend/0_closed.png?v3" alt="소파 친구" />
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="chibi_lipsync_engine.js"></script>
+  <script>window.initChibiStage({ mode: '6step' });</script>
+</body>
+</html>

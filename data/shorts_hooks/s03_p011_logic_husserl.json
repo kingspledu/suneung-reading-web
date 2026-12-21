@@ -1,0 +1,495 @@
+{
+  "id": "s03_p011_logic_husserl",
+  "episodeTitle": "형식논리학 · 명란젓 제육볶음?!",
+  "audioSrc": "media/audio/shorts_hooks/s03_p011_logic_husserl.m4a",
+  "sourceRange": {
+    "start": 163.36,
+    "end": 208.79
+  },
+  "duration": 24.595,
+  "language": "ko",
+  "segments": [
+    {
+      "speaker": "minimini",
+      "start": 0.05,
+      "end": 1.27,
+      "text": "명제?",
+      "emotion": "curious",
+      "fx": "🤔 궁금",
+      "words": [
+        {
+          "word": "명제?",
+          "start": 0.05,
+          "end": 1.27,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 1.465,
+      "end": 4.845,
+      "text": "헐 대박! 아빠, 명란젓 제육볶음 말하는 거지?",
+      "emotion": "happy",
+      "fx": "✨ 대박!",
+      "words": [
+        {
+          "word": "헐",
+          "start": 1.465,
+          "end": 1.635,
+          "speaker": "minimini"
+        },
+        {
+          "word": "대박!",
+          "start": 1.635,
+          "end": 2.145,
+          "speaker": "minimini"
+        },
+        {
+          "word": "아빠,",
+          "start": 2.145,
+          "end": 2.645,
+          "speaker": "minimini"
+        },
+        {
+          "word": "명란젓",
+          "start": 2.645,
+          "end": 3.155,
+          "speaker": "minimini"
+        },
+        {
+          "word": "제육볶음",
+          "start": 3.155,
+          "end": 3.835,
+          "speaker": "minimini"
+        },
+        {
+          "word": "말하는",
+          "start": 3.835,
+          "end": 4.335,
+          "speaker": "minimini"
+        },
+        {
+          "word": "거지?",
+          "start": 4.335,
+          "end": 4.845,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 5.04,
+      "end": 7.86,
+      "text": "와 나 명란젓 제육볶음 진짜 너무 먹고 싶었는데",
+      "emotion": "surprised",
+      "fx": "🔥 드립폭발",
+      "words": [
+        {
+          "word": "와",
+          "start": 5.04,
+          "end": 5.19,
+          "speaker": "minimini"
+        },
+        {
+          "word": "나",
+          "start": 5.19,
+          "end": 5.34,
+          "speaker": "minimini"
+        },
+        {
+          "word": "명란젓",
+          "start": 5.34,
+          "end": 5.78,
+          "speaker": "minimini"
+        },
+        {
+          "word": "제육볶음",
+          "start": 5.78,
+          "end": 6.38,
+          "speaker": "minimini"
+        },
+        {
+          "word": "진짜",
+          "start": 6.38,
+          "end": 6.67,
+          "speaker": "minimini"
+        },
+        {
+          "word": "너무",
+          "start": 6.67,
+          "end": 6.97,
+          "speaker": "minimini"
+        },
+        {
+          "word": "먹고",
+          "start": 6.97,
+          "end": 7.27,
+          "speaker": "minimini"
+        },
+        {
+          "word": "싶었는데",
+          "start": 7.27,
+          "end": 7.86,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 8.055,
+      "end": 9.035,
+      "text": "침 나온다, 추릅",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "침",
+          "start": 8.055,
+          "end": 8.195,
+          "speaker": "minimini"
+        },
+        {
+          "word": "나온다,",
+          "start": 8.195,
+          "end": 8.755,
+          "speaker": "minimini"
+        },
+        {
+          "word": "추릅",
+          "start": 8.755,
+          "end": 9.035,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 9.035,
+      "end": 10.735,
+      "text": "야 이 녀석아",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "야",
+          "start": 9.035,
+          "end": 9.715,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "이",
+          "start": 9.715,
+          "end": 9.915,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "녀석아",
+          "start": 9.915,
+          "end": 10.735,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 10.735,
+      "end": 13.055,
+      "text": "제발 기승전 먹는 걸로 좀 끝내지 마",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "제발",
+          "start": 10.735,
+          "end": 11.175,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "기승전",
+          "start": 11.175,
+          "end": 11.795,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "먹는",
+          "start": 11.795,
+          "end": 12.055,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "걸로",
+          "start": 12.055,
+          "end": 12.295,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "좀",
+          "start": 12.295,
+          "end": 12.515,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "끝내지",
+          "start": 12.515,
+          "end": 12.835,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "마",
+          "start": 12.835,
+          "end": 13.055,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 13.25,
+      "end": 17.91,
+      "text": "명란젓이 아니라 이름 명 자에 제목 제 자를 쓰는 명제라고",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "명란젓이",
+          "start": 13.25,
+          "end": 14.06,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "아니라",
+          "start": 14.06,
+          "end": 14.67,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "이름",
+          "start": 14.67,
+          "end": 15.07,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "명",
+          "start": 15.07,
+          "end": 15.28,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "자에",
+          "start": 15.28,
+          "end": 15.68,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "제목",
+          "start": 15.68,
+          "end": 16.09,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "제",
+          "start": 16.09,
+          "end": 16.29,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "자를",
+          "start": 16.29,
+          "end": 16.69,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "쓰는",
+          "start": 16.69,
+          "end": 17.1,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "명제라고",
+          "start": 17.1,
+          "end": 17.91,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 18.105,
+      "end": 21.385,
+      "text": "참과 거짓을 명확하게 판단할 수 있는 하나의 문장을 말하는 거야",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "참과",
+          "start": 18.105,
+          "end": 18.625,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "거짓을",
+          "start": 18.625,
+          "end": 19.065,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "명확하게",
+          "start": 19.065,
+          "end": 19.585,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "판단할",
+          "start": 19.585,
+          "end": 20.005,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "수",
+          "start": 20.005,
+          "end": 20.105,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "있는",
+          "start": 20.105,
+          "end": 20.245,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "하나의",
+          "start": 20.245,
+          "end": 20.625,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "문장을",
+          "start": 20.625,
+          "end": 20.865,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "말하는",
+          "start": 20.865,
+          "end": 21.185,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "거야",
+          "start": 21.185,
+          "end": 21.385,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 21.62,
+      "end": 23.54,
+      "text": "아, 명란젓이 아니라고?",
+      "emotion": "curious",
+      "fx": "🤔 궁금",
+      "words": [
+        {
+          "word": "아,",
+          "start": 21.62,
+          "end": 21.97,
+          "speaker": "minimini"
+        },
+        {
+          "word": "명란젓이",
+          "start": 21.97,
+          "end": 22.67,
+          "speaker": "minimini"
+        },
+        {
+          "word": "아니라고?",
+          "start": 22.67,
+          "end": 23.54,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 23.735,
+      "end": 24.375,
+      "text": "실망인데",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "실망인데",
+          "start": 23.735,
+          "end": 24.375,
+          "speaker": "minimini"
+        }
+      ]
+    }
+  ],
+  "graphics": [
+    {
+      "type": "hook_title",
+      "eyebrow": "S-TIER #3 · 형식논리학 & 후설",
+      "headline": "수능 비문학 '명제 논리'\n들어봤니?",
+      "highlight": "“명란젓 제육볶음?!”",
+      "sub": "기승전 밥 반찬으로 해석하는 레전드 오독",
+      "start": 0.0,
+      "end": 6.88,
+      "highlightAt": 0.25
+    },
+    {
+      "type": "myth_truth",
+      "eyebrow": "CONCEPT CHECK",
+      "mythLabel": "미니미니의 상상",
+      "myth": "“명(명란젓) + 제(제육볶음) = 오늘 저녁 메뉴?!”",
+      "truthLabel": "명제(命題)의 진짜 뜻",
+      "truth": "참(T) 또는 거짓(F)을 명확히\n판별할 수 있는 문장!",
+      "start": 6.88,
+      "end": 15.25,
+      "truthAt": 10.56
+    },
+    {
+      "type": "step_flow",
+      "eyebrow": "FORMAL LOGIC",
+      "title": "형식논리학 2대 핵심 체계",
+      "steps": [
+        {
+          "num": "01",
+          "label": "명제 논리",
+          "desc": "문장 전체의 참·거짓 연결"
+        },
+        {
+          "num": "02",
+          "label": "술어 논리",
+          "desc": "문장 내부 주어·술어 구조 분석"
+        },
+        {
+          "num": "03",
+          "label": "수능 출제 포인트",
+          "desc": "타당성 vs 건전성 함정 판별"
+        }
+      ],
+      "start": 15.25,
+      "end": 20.65
+    },
+    {
+      "type": "cta_bridge",
+      "eyebrow": "FULL PODCAST",
+      "title": "논리가 치킨은 못 사줘도\n수능 국어 1등급은 만들어준다!",
+      "pill": "형식논리학 · 후설 풀버전",
+      "cta": "👇 아래 [관련 동영상] 본편에서 지금 확인!",
+      "start": 20.65,
+      "end": 24.89
+    }
+  ],
+  "hookStyle": "직격컷",
+  "jumpCut": {
+    "style": "smooth_natural",
+    "threshold": 0.45,
+    "sameGap": 0.22,
+    "switchGap": 0.3,
+    "spans": 8
+  }
+}

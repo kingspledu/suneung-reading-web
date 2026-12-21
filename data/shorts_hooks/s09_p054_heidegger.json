@@ -1,0 +1,675 @@
+{
+  "id": "s09_p054_heidegger",
+  "episodeTitle": "하이데거 · 떡볶이 마지막 한 입?!",
+  "audioSrc": "media/audio/shorts_hooks/s09_p054_heidegger.m4a",
+  "sourceRange": {
+    "start": 361.23,
+    "end": 408.17
+  },
+  "duration": 38.31,
+  "language": "ko",
+  "segments": [
+    {
+      "speaker": "minimini",
+      "start": 0.05,
+      "end": 2.67,
+      "text": "떡볶이 다 먹어갈 때 그 유한성",
+      "emotion": "surprised",
+      "fx": "🔥 드립폭발",
+      "words": [
+        {
+          "word": "떡볶이",
+          "start": 0.05,
+          "end": 1.23,
+          "speaker": "minimini"
+        },
+        {
+          "word": "다",
+          "start": 1.23,
+          "end": 1.41,
+          "speaker": "minimini"
+        },
+        {
+          "word": "먹어갈",
+          "start": 1.41,
+          "end": 1.73,
+          "speaker": "minimini"
+        },
+        {
+          "word": "때",
+          "start": 1.73,
+          "end": 1.85,
+          "speaker": "minimini"
+        },
+        {
+          "word": "그",
+          "start": 1.85,
+          "end": 2.05,
+          "speaker": "minimini"
+        },
+        {
+          "word": "유한성",
+          "start": 2.05,
+          "end": 2.67,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 2.67,
+      "end": 4.05,
+      "text": "떡볶이",
+      "emotion": "smug",
+      "fx": "😏 팩폭",
+      "words": [
+        {
+          "word": "떡볶이",
+          "start": 2.67,
+          "end": 4.05,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 4.05,
+      "end": 8.25,
+      "text": "어 철판에 떡볶이가 한 무더기 있을 때는 그냥 생각없이 막 퍼먹잖아",
+      "emotion": "surprised",
+      "fx": "🔥 드립폭발",
+      "words": [
+        {
+          "word": "어",
+          "start": 4.05,
+          "end": 4.35,
+          "speaker": "minimini"
+        },
+        {
+          "word": "철판에",
+          "start": 4.35,
+          "end": 5.29,
+          "speaker": "minimini"
+        },
+        {
+          "word": "떡볶이가",
+          "start": 5.29,
+          "end": 5.75,
+          "speaker": "minimini"
+        },
+        {
+          "word": "한 무더기",
+          "start": 5.75,
+          "end": 6.31,
+          "speaker": "minimini"
+        },
+        {
+          "word": "있을",
+          "start": 6.31,
+          "end": 6.45,
+          "speaker": "minimini"
+        },
+        {
+          "word": "때는",
+          "start": 6.45,
+          "end": 6.65,
+          "speaker": "minimini"
+        },
+        {
+          "word": "그냥",
+          "start": 6.65,
+          "end": 7.07,
+          "speaker": "minimini"
+        },
+        {
+          "word": "생각없이",
+          "start": 7.07,
+          "end": 7.43,
+          "speaker": "minimini"
+        },
+        {
+          "word": "막",
+          "start": 7.43,
+          "end": 7.77,
+          "speaker": "minimini"
+        },
+        {
+          "word": "퍼먹잖아",
+          "start": 7.77,
+          "end": 8.25,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 8.25,
+      "end": 10.69,
+      "text": "근데 딱 마지막 한입이 남았을 때",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "근데",
+          "start": 8.25,
+          "end": 8.73,
+          "speaker": "minimini"
+        },
+        {
+          "word": "딱",
+          "start": 8.73,
+          "end": 9.23,
+          "speaker": "minimini"
+        },
+        {
+          "word": "마지막",
+          "start": 9.23,
+          "end": 9.65,
+          "speaker": "minimini"
+        },
+        {
+          "word": "한입이",
+          "start": 9.65,
+          "end": 10.17,
+          "speaker": "minimini"
+        },
+        {
+          "word": "남았을",
+          "start": 10.17,
+          "end": 10.59,
+          "speaker": "minimini"
+        },
+        {
+          "word": "때",
+          "start": 10.59,
+          "end": 10.69,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 10.69,
+      "end": 13.75,
+      "text": "이게 곧 사라진다는 죽음의 인식을 하게 되거든",
+      "emotion": "frustrated",
+      "fx": "💢 멘붕!",
+      "words": [
+        {
+          "word": "이게",
+          "start": 10.69,
+          "end": 11.09,
+          "speaker": "minimini"
+        },
+        {
+          "word": "곧",
+          "start": 11.09,
+          "end": 11.33,
+          "speaker": "minimini"
+        },
+        {
+          "word": "사라진다는",
+          "start": 11.33,
+          "end": 11.91,
+          "speaker": "minimini"
+        },
+        {
+          "word": "죽음의",
+          "start": 11.91,
+          "end": 12.61,
+          "speaker": "minimini"
+        },
+        {
+          "word": "인식을",
+          "start": 12.61,
+          "end": 13.15,
+          "speaker": "minimini"
+        },
+        {
+          "word": "하게",
+          "start": 13.15,
+          "end": 13.29,
+          "speaker": "minimini"
+        },
+        {
+          "word": "되거든",
+          "start": 13.29,
+          "end": 13.75,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 13.75,
+      "end": 18.37,
+      "text": "그때 비로소 이 떡볶이 한입의 진정한 가치 즉 존재를 깨닫고",
+      "emotion": "surprised",
+      "fx": "🔥 드립폭발",
+      "words": [
+        {
+          "word": "그때",
+          "start": 13.75,
+          "end": 14.39,
+          "speaker": "minimini"
+        },
+        {
+          "word": "비로소",
+          "start": 14.39,
+          "end": 15.07,
+          "speaker": "minimini"
+        },
+        {
+          "word": "이",
+          "start": 15.07,
+          "end": 15.23,
+          "speaker": "minimini"
+        },
+        {
+          "word": "떡볶이",
+          "start": 15.23,
+          "end": 15.71,
+          "speaker": "minimini"
+        },
+        {
+          "word": "한입의",
+          "start": 15.71,
+          "end": 16.07,
+          "speaker": "minimini"
+        },
+        {
+          "word": "진정한",
+          "start": 16.07,
+          "end": 16.63,
+          "speaker": "minimini"
+        },
+        {
+          "word": "가치",
+          "start": 16.63,
+          "end": 16.97,
+          "speaker": "minimini"
+        },
+        {
+          "word": "즉",
+          "start": 16.97,
+          "end": 17.25,
+          "speaker": "minimini"
+        },
+        {
+          "word": "존재를",
+          "start": 17.25,
+          "end": 17.73,
+          "speaker": "minimini"
+        },
+        {
+          "word": "깨닫고",
+          "start": 17.73,
+          "end": 18.37,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 18.37,
+      "end": 20.67,
+      "text": "엄청 음미하면서 먹게 되는 거랑 똑같네",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "엄청",
+          "start": 18.37,
+          "end": 18.91,
+          "speaker": "minimini"
+        },
+        {
+          "word": "음미하면서",
+          "start": 18.91,
+          "end": 19.55,
+          "speaker": "minimini"
+        },
+        {
+          "word": "먹게",
+          "start": 19.55,
+          "end": 19.85,
+          "speaker": "minimini"
+        },
+        {
+          "word": "되는",
+          "start": 19.85,
+          "end": 20.01,
+          "speaker": "minimini"
+        },
+        {
+          "word": "거랑",
+          "start": 20.01,
+          "end": 20.23,
+          "speaker": "minimini"
+        },
+        {
+          "word": "똑같네",
+          "start": 20.23,
+          "end": 20.67,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 20.67,
+      "end": 23.07,
+      "text": "어 묘하게 논리적인데?",
+      "emotion": "curious",
+      "fx": "🤔 궁금",
+      "words": [
+        {
+          "word": "어",
+          "start": 20.67,
+          "end": 21.23,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "묘하게",
+          "start": 21.23,
+          "end": 22.33,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "논리적인데?",
+          "start": 22.33,
+          "end": 23.07,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 23.23,
+      "end": 24.81,
+      "text": "듣고 보니 진짜 그럴싸하네",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "듣고 보니",
+          "start": 23.23,
+          "end": 23.83,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "진짜",
+          "start": 23.83,
+          "end": 24.15,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "그럴싸하네",
+          "start": 24.15,
+          "end": 24.81,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 24.81,
+      "end": 30.09,
+      "text": "근데 수능시험장에서는 주관식 답안에 절대 떡볶이로 쓰면 안 된다?",
+      "emotion": "smug",
+      "fx": "😏 팩폭",
+      "words": [
+        {
+          "word": "근데",
+          "start": 24.81,
+          "end": 25.81,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "수능시험장에서는",
+          "start": 25.81,
+          "end": 27.43,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "주관식",
+          "start": 27.43,
+          "end": 28.01,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "답안에",
+          "start": 28.01,
+          "end": 28.39,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "절대",
+          "start": 28.39,
+          "end": 28.79,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "떡볶이로",
+          "start": 28.79,
+          "end": 29.35,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "쓰면",
+          "start": 29.35,
+          "end": 29.51,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "안",
+          "start": 29.51,
+          "end": 29.73,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "된다?",
+          "start": 29.73,
+          "end": 30.09,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 30.23,
+      "end": 33.21,
+      "text": "당연하지 나는 비유의 천재 미니미니니까?",
+      "emotion": "happy",
+      "fx": "✨ 대박!",
+      "words": [
+        {
+          "word": "당연하지",
+          "start": 30.23,
+          "end": 30.91,
+          "speaker": "minimini"
+        },
+        {
+          "word": "나는",
+          "start": 30.91,
+          "end": 31.53,
+          "speaker": "minimini"
+        },
+        {
+          "word": "비유의",
+          "start": 31.53,
+          "end": 32.11,
+          "speaker": "minimini"
+        },
+        {
+          "word": "천재",
+          "start": 32.11,
+          "end": 32.35,
+          "speaker": "minimini"
+        },
+        {
+          "word": "미니미니니까?",
+          "start": 32.35,
+          "end": 33.21,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 33.41,
+      "end": 34.49,
+      "text": "그래 천재 딸아",
+      "emotion": "happy",
+      "fx": "✨ 대박!",
+      "words": [
+        {
+          "word": "그래",
+          "start": 33.41,
+          "end": 33.99,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "천재 딸아",
+          "start": 33.99,
+          "end": 34.49,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 34.49,
+      "end": 38.09,
+      "text": "그럼 이제 4번 문항 완벽하게 해설을 할 수 있는",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "그럼",
+          "start": 34.49,
+          "end": 35.15,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "이제",
+          "start": 35.15,
+          "end": 35.39,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "4번 문항",
+          "start": 35.39,
+          "end": 36.55,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "완벽하게",
+          "start": 36.55,
+          "end": 37.29,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "해설을",
+          "start": 37.29,
+          "end": 37.49,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "할",
+          "start": 37.49,
+          "end": 37.65,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "수",
+          "start": 37.65,
+          "end": 37.77,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "있는",
+          "start": 37.77,
+          "end": 38.09,
+          "speaker": "dugongbooks"
+        }
+      ]
+    }
+  ],
+  "graphics": [
+    {
+      "type": "hook_title",
+      "eyebrow": "S-TIER #9 · 하이데거 존재론",
+      "headline": "하이데거 ‘죽음과 유한성’\n1초 만에 이해하기!",
+      "highlight": "“떡볶이 마지막 한 입!”",
+      "sub": "어려운 철학을 철판 떡볶이로 찰떡 번역한 고1 딸",
+      "start": 0.0,
+      "end": 10.72,
+      "highlightAt": 0.25
+    },
+    {
+      "type": "metric_bar",
+      "eyebrow": "EXISTENTIAL METER",
+      "title": "철판 떡볶이 잔량별 존재 인식도",
+      "bars": [
+        {
+          "label": "한 무더기 남았을 때 (일상적 망각)",
+          "value": 15,
+          "unit": "%",
+          "tone": "ink"
+        },
+        {
+          "label": "딱 마지막 1입 남았을 때 (유한성 자각!)",
+          "value": 100,
+          "unit": "%",
+          "tone": "coral",
+          "note": "곧 사라진다는 인식!"
+        }
+      ],
+      "caption": "끝이 있음을 자각할 때 비로소 '존재의 물음'이 시작된다",
+      "start": 10.72,
+      "end": 23.74
+    },
+    {
+      "type": "step_flow",
+      "eyebrow": "HEIDEGGER FLOW",
+      "title": "현존재(Dasein)의 본래적 각성",
+      "steps": [
+        {
+          "num": "01",
+          "label": "일상적 몰입",
+          "desc": "생각 없이 퍼먹듯 타성에 젖음"
+        },
+        {
+          "num": "02",
+          "label": "유한성 직면",
+          "desc": "죽음·끝의 가능성을 정면 응시"
+        },
+        {
+          "num": "03",
+          "label": "존재의 물음",
+          "desc": "진짜 나다운 본래적 삶 선택"
+        }
+      ],
+      "start": 23.74,
+      "end": 32.17
+    },
+    {
+      "type": "cta_bridge",
+      "eyebrow": "FULL PODCAST",
+      "title": "내 위장에 치킨이 존재하지 않는 문제까지!\n하이데거 완벽 해설",
+      "pill": "하이데거 존재론 · 풀버전",
+      "cta": "👇 아래 [관련 동영상] 본편에서 지금 확인!",
+      "start": 32.17,
+      "end": 38.61
+    }
+  ],
+  "hookStyle": "직격컷",
+  "jumpCut": {
+    "style": "smooth_natural",
+    "threshold": 0.45,
+    "sameGap": 0.22,
+    "switchGap": 0.3,
+    "spans": 1
+  }
+}

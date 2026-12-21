@@ -1,0 +1,752 @@
+{
+  "id": "s04_p088_speciesism",
+  "episodeTitle": "종차별주의 · 소돼지 켄타우로스?!",
+  "audioSrc": "media/audio/shorts_hooks/s04_p088_speciesism.m4a",
+  "sourceRange": {
+    "start": 908.54,
+    "end": 954.5
+  },
+  "duration": 47.465,
+  "language": "ko",
+  "segments": [
+    {
+      "speaker": "minimini",
+      "start": 0.05,
+      "end": 3.03,
+      "text": "하반신은 돼지인 소돼지 켄타우로스를 만든다는 거야?",
+      "emotion": "curious",
+      "fx": "⚡ 3초 훅!",
+      "words": [
+        {
+          "word": "하반신은",
+          "start": 0.05,
+          "end": 0.57,
+          "speaker": "minimini"
+        },
+        {
+          "word": "돼지인",
+          "start": 0.57,
+          "end": 1.05,
+          "speaker": "minimini"
+        },
+        {
+          "word": "소돼지",
+          "start": 1.05,
+          "end": 1.77,
+          "speaker": "minimini"
+        },
+        {
+          "word": "켄타우로스를",
+          "start": 1.77,
+          "end": 2.43,
+          "speaker": "minimini"
+        },
+        {
+          "word": "만든다는",
+          "start": 2.43,
+          "end": 2.83,
+          "speaker": "minimini"
+        },
+        {
+          "word": "거야?",
+          "start": 2.83,
+          "end": 3.03,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 3.205,
+      "end": 5.545,
+      "text": "종중첩 종을 겹친다고?",
+      "emotion": "curious",
+      "fx": "🤔 궁금",
+      "words": [
+        {
+          "word": "종중첩",
+          "start": 3.205,
+          "end": 4.145,
+          "speaker": "minimini"
+        },
+        {
+          "word": "종을",
+          "start": 4.145,
+          "end": 4.945,
+          "speaker": "minimini"
+        },
+        {
+          "word": "겹친다고?",
+          "start": 4.945,
+          "end": 5.545,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 5.74,
+      "end": 6.18,
+      "text": "헐 대박!",
+      "emotion": "happy",
+      "fx": "✨ 대박!",
+      "words": [
+        {
+          "word": "헐",
+          "start": 5.74,
+          "end": 5.92,
+          "speaker": "minimini"
+        },
+        {
+          "word": "대박!",
+          "start": 5.92,
+          "end": 6.18,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 6.415,
+      "end": 7.755,
+      "text": "응? 왜 그렇게 놀라?",
+      "emotion": "curious",
+      "fx": "🤔 궁금",
+      "words": [
+        {
+          "word": "응?",
+          "start": 6.415,
+          "end": 6.575,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "왜",
+          "start": 7.135,
+          "end": 7.295,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "그렇게",
+          "start": 7.295,
+          "end": 7.515,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "놀라?",
+          "start": 7.515,
+          "end": 7.755,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 8.075,
+      "end": 13.175,
+      "text": "설마 유전공학으로 소랑 돼지를 융합해서 상반신은 소고",
+      "emotion": "surprised",
+      "fx": "❓ 진짜?!",
+      "words": [
+        {
+          "word": "설마",
+          "start": 8.075,
+          "end": 8.495,
+          "speaker": "minimini"
+        },
+        {
+          "word": "유전공학으로",
+          "start": 8.495,
+          "end": 9.695,
+          "speaker": "minimini"
+        },
+        {
+          "word": "소랑",
+          "start": 9.695,
+          "end": 10.435,
+          "speaker": "minimini"
+        },
+        {
+          "word": "돼지를",
+          "start": 10.435,
+          "end": 10.835,
+          "speaker": "minimini"
+        },
+        {
+          "word": "융합해서",
+          "start": 10.835,
+          "end": 11.475,
+          "speaker": "minimini"
+        },
+        {
+          "word": "상반신은",
+          "start": 11.475,
+          "end": 12.515,
+          "speaker": "minimini"
+        },
+        {
+          "word": "소고",
+          "start": 12.515,
+          "end": 13.175,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 13.175,
+      "end": 16.155,
+      "text": "하반신은 돼지인 소돼지 켄타우로스를 만든다는 거야?",
+      "emotion": "curious",
+      "fx": "🤔 궁금",
+      "words": [
+        {
+          "word": "하반신은",
+          "start": 13.175,
+          "end": 13.695,
+          "speaker": "minimini"
+        },
+        {
+          "word": "돼지인",
+          "start": 13.695,
+          "end": 14.175,
+          "speaker": "minimini"
+        },
+        {
+          "word": "소돼지",
+          "start": 14.175,
+          "end": 14.895,
+          "speaker": "minimini"
+        },
+        {
+          "word": "켄타우로스를",
+          "start": 14.895,
+          "end": 15.555,
+          "speaker": "minimini"
+        },
+        {
+          "word": "만든다는",
+          "start": 15.555,
+          "end": 15.955,
+          "speaker": "minimini"
+        },
+        {
+          "word": "거야?",
+          "start": 15.955,
+          "end": 16.155,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 16.605,
+      "end": 18.305,
+      "text": "이 녀석 또 시작이네",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "이",
+          "start": 16.605,
+          "end": 17.225,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "녀석",
+          "start": 17.225,
+          "end": 17.485,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "또",
+          "start": 17.485,
+          "end": 17.725,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "시작이네",
+          "start": 17.725,
+          "end": 18.305,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 18.54,
+      "end": 23.49,
+      "text": "아니면 얇은 대패삼겹살을 여러 장 겹겹이 층층이 중첩해서",
+      "emotion": "surprised",
+      "fx": "🔥 드립폭발",
+      "words": [
+        {
+          "word": "아니면",
+          "start": 18.54,
+          "end": 19.05,
+          "speaker": "minimini"
+        },
+        {
+          "word": "얇은",
+          "start": 19.05,
+          "end": 20.01,
+          "speaker": "minimini"
+        },
+        {
+          "word": "대패삼겹살을",
+          "start": 20.01,
+          "end": 21.03,
+          "speaker": "minimini"
+        },
+        {
+          "word": "여러",
+          "start": 21.03,
+          "end": 21.41,
+          "speaker": "minimini"
+        },
+        {
+          "word": "장",
+          "start": 21.41,
+          "end": 21.63,
+          "speaker": "minimini"
+        },
+        {
+          "word": "겹겹이",
+          "start": 21.63,
+          "end": 22.31,
+          "speaker": "minimini"
+        },
+        {
+          "word": "층층이",
+          "start": 22.31,
+          "end": 22.87,
+          "speaker": "minimini"
+        },
+        {
+          "word": "중첩해서",
+          "start": 22.87,
+          "end": 23.49,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 23.49,
+      "end": 26.03,
+      "text": "밀푀유처럼 한 번에 구워먹는다는 건가?",
+      "emotion": "curious",
+      "fx": "🤔 궁금",
+      "words": [
+        {
+          "word": "밀푀유처럼",
+          "start": 23.49,
+          "end": 24.63,
+          "speaker": "minimini"
+        },
+        {
+          "word": "한",
+          "start": 24.63,
+          "end": 24.83,
+          "speaker": "minimini"
+        },
+        {
+          "word": "번에",
+          "start": 24.83,
+          "end": 25.09,
+          "speaker": "minimini"
+        },
+        {
+          "word": "구워먹는다는",
+          "start": 25.09,
+          "end": 25.69,
+          "speaker": "minimini"
+        },
+        {
+          "word": "건가?",
+          "start": 25.69,
+          "end": 26.03,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 26.31,
+      "end": 28.65,
+      "text": "와 아빠 그거 당장 구워먹어보자",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "와",
+          "start": 26.31,
+          "end": 26.73,
+          "speaker": "minimini"
+        },
+        {
+          "word": "아빠",
+          "start": 26.73,
+          "end": 27.21,
+          "speaker": "minimini"
+        },
+        {
+          "word": "그거",
+          "start": 27.21,
+          "end": 27.71,
+          "speaker": "minimini"
+        },
+        {
+          "word": "당장",
+          "start": 27.71,
+          "end": 28.05,
+          "speaker": "minimini"
+        },
+        {
+          "word": "구워먹어보자",
+          "start": 28.05,
+          "end": 28.65,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 28.845,
+      "end": 30.865,
+      "text": "물리적으로 고기를 중첩한다니",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "물리적으로",
+          "start": 28.845,
+          "end": 29.525,
+          "speaker": "minimini"
+        },
+        {
+          "word": "고기를",
+          "start": 29.525,
+          "end": 30.065,
+          "speaker": "minimini"
+        },
+        {
+          "word": "중첩한다니",
+          "start": 30.065,
+          "end": 30.865,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 30.865,
+      "end": 32.985,
+      "text": "완전 노벨 평화상급 발상이야",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "완전",
+          "start": 30.865,
+          "end": 31.405,
+          "speaker": "minimini"
+        },
+        {
+          "word": "노벨",
+          "start": 31.405,
+          "end": 31.985,
+          "speaker": "minimini"
+        },
+        {
+          "word": "평화상급",
+          "start": 31.985,
+          "end": 32.485,
+          "speaker": "minimini"
+        },
+        {
+          "word": "발상이야",
+          "start": 32.485,
+          "end": 32.985,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 32.985,
+      "end": 37.305,
+      "text": "아휴 제발 그 위장 중심적인 상상력 좀 어떻게 안 되겠니?",
+      "emotion": "curious",
+      "fx": "🤔 궁금",
+      "words": [
+        {
+          "word": "아휴",
+          "start": 32.985,
+          "end": 33.845,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "제발",
+          "start": 33.845,
+          "end": 34.225,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "그",
+          "start": 34.225,
+          "end": 34.365,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "위장",
+          "start": 34.365,
+          "end": 34.745,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "중심적인",
+          "start": 34.745,
+          "end": 35.345,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "상상력",
+          "start": 35.345,
+          "end": 35.845,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "좀",
+          "start": 35.845,
+          "end": 36.125,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "어떻게",
+          "start": 36.125,
+          "end": 36.685,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "안",
+          "start": 36.685,
+          "end": 36.885,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "되겠니?",
+          "start": 36.885,
+          "end": 37.305,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 37.605,
+      "end": 39.065,
+      "text": "에이 나 진짜 똑똑하지?",
+      "emotion": "curious",
+      "fx": "🤔 궁금",
+      "words": [
+        {
+          "word": "에이",
+          "start": 37.605,
+          "end": 38.085,
+          "speaker": "minimini"
+        },
+        {
+          "word": "나",
+          "start": 38.085,
+          "end": 38.225,
+          "speaker": "minimini"
+        },
+        {
+          "word": "진짜",
+          "start": 38.225,
+          "end": 38.525,
+          "speaker": "minimini"
+        },
+        {
+          "word": "똑똑하지?",
+          "start": 38.525,
+          "end": 39.065,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 39.345,
+      "end": 42.825,
+      "text": "중첩이라는 단어가 포개어지고 겹친다는 뜻은 맞는데",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "중첩이라는",
+          "start": 39.345,
+          "end": 39.985,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "단어가",
+          "start": 39.985,
+          "end": 40.505,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "포개어지고",
+          "start": 40.505,
+          "end": 41.565,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "겹친다는",
+          "start": 41.565,
+          "end": 42.085,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "뜻은",
+          "start": 42.085,
+          "end": 42.405,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "맞는데",
+          "start": 42.405,
+          "end": 42.825,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 43.265,
+      "end": 47.245,
+      "text": "니가 좋아하는 그 대패삼겹살을 물리적으로 겹친다는 뜻이 절대 아니야",
+      "emotion": "surprised",
+      "fx": "❓ 진짜?!",
+      "words": [
+        {
+          "word": "니가",
+          "start": 43.265,
+          "end": 43.765,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "좋아하는",
+          "start": 43.765,
+          "end": 44.085,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "그",
+          "start": 44.085,
+          "end": 44.265,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "대패삼겹살을",
+          "start": 44.265,
+          "end": 45.285,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "물리적으로",
+          "start": 45.285,
+          "end": 45.785,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "겹친다는",
+          "start": 45.785,
+          "end": 46.345,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "뜻이",
+          "start": 46.345,
+          "end": 46.625,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "절대",
+          "start": 46.625,
+          "end": 46.925,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "아니야",
+          "start": 46.925,
+          "end": 47.245,
+          "speaker": "dugongbooks"
+        }
+      ]
+    }
+  ],
+  "graphics": [
+    {
+      "type": "hook_title",
+      "eyebrow": "S-TIER #4 · 윤리·종차별주의",
+      "headline": "수능 지문에 나온\n‘종중첩’이 뭐야?!",
+      "highlight": "“소돼지 켄타우로스?!”",
+      "sub": "상반신은 소, 하반신은 돼지?! 역대급 상상력 폭발",
+      "start": 0.0,
+      "end": 13.29,
+      "highlightAt": 0.25
+    },
+    {
+      "type": "compare_split",
+      "eyebrow": "IMAGINATION vs REALITY",
+      "title": "미니미니 상상 vs 실제 개념",
+      "left": {
+        "tag": "미니미니 뇌피셜",
+        "heading": "소+돼지 융합 괴물",
+        "points": [
+          "상반신 소 · 하반신 돼지",
+          "대패삼겹살 겹겹이 중첩?!"
+        ]
+      },
+      "right": {
+        "tag": "실제 논증 · 종중첩",
+        "heading": "종 경계의 중첩",
+        "points": [
+          "인간·동물 능력의 스펙트럼",
+          "종만으로 차별 불가 논거"
+        ]
+      },
+      "start": 13.29,
+      "end": 29.43
+    },
+    {
+      "type": "myth_truth",
+      "eyebrow": "KEY ARGUMENT",
+      "mythLabel": "단순 구분의 함정",
+      "myth": "“인간과 동물은 도덕적 지위가 칼같이 나뉜다”",
+      "truthLabel": "종중첩 논증",
+      "truth": "지능·고통 감수 능력은\n종을 넘어 서로 겹쳐 존재한다!",
+      "start": 29.43,
+      "end": 39.88,
+      "truthAt": 34.03
+    },
+    {
+      "type": "cta_bridge",
+      "eyebrow": "FULL PODCAST",
+      "title": "소갈비 뜯다 뼈 맞은 미니미니!\n종차별주의 핵심 논쟁 총정리",
+      "pill": "종차별주의 · 풀버전",
+      "cta": "👇 아래 [관련 동영상] 본편에서 지금 확인!",
+      "start": 39.88,
+      "end": 47.77
+    }
+  ],
+  "hookStyle": "콜드오픈",
+  "jumpCut": {
+    "style": "smooth_natural",
+    "threshold": 0.45,
+    "sameGap": 0.22,
+    "switchGap": 0.3,
+    "spans": 6
+  }
+}

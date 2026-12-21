@@ -1,0 +1,774 @@
+{
+  "id": "s07_p062_natural_law",
+  "episodeTitle": "자연법 · 겨울 야구 스토브리그?!",
+  "audioSrc": "media/audio/shorts_hooks/s07_p062_natural_law.m4a",
+  "sourceRange": {
+    "start": 291.85,
+    "end": 334.86
+  },
+  "duration": 42.625,
+  "language": "ko",
+  "segments": [
+    {
+      "speaker": "minimini",
+      "start": 0.05,
+      "end": 0.73,
+      "text": "스토브리그",
+      "emotion": "surprised",
+      "fx": "🔥 드립폭발",
+      "words": [
+        {
+          "word": "스토브리그",
+          "start": 0.05,
+          "end": 0.73,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 0.73,
+      "end": 3.75,
+      "text": "아빠 나 야구 룰은 잘 모르는데",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "아빠",
+          "start": 0.73,
+          "end": 1.37,
+          "speaker": "minimini"
+        },
+        {
+          "word": "나",
+          "start": 1.37,
+          "end": 1.77,
+          "speaker": "minimini"
+        },
+        {
+          "word": "야구",
+          "start": 1.77,
+          "end": 2.25,
+          "speaker": "minimini"
+        },
+        {
+          "word": "룰은",
+          "start": 2.25,
+          "end": 2.97,
+          "speaker": "minimini"
+        },
+        {
+          "word": "잘",
+          "start": 2.97,
+          "end": 3.13,
+          "speaker": "minimini"
+        },
+        {
+          "word": "모르는데",
+          "start": 3.13,
+          "end": 3.75,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 3.75,
+      "end": 5.51,
+      "text": "겨울에 야구하는 아저씨들이야?",
+      "emotion": "curious",
+      "fx": "🤔 궁금",
+      "words": [
+        {
+          "word": "겨울에",
+          "start": 3.75,
+          "end": 4.39,
+          "speaker": "minimini"
+        },
+        {
+          "word": "야구하는",
+          "start": 4.39,
+          "end": 4.85,
+          "speaker": "minimini"
+        },
+        {
+          "word": "아저씨들이야?",
+          "start": 4.85,
+          "end": 5.51,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 5.87,
+      "end": 7.69,
+      "text": "하하하 그게 무슨 소리야",
+      "emotion": "happy",
+      "fx": "😂 빵터짐",
+      "words": [
+        {
+          "word": "하하하",
+          "start": 5.87,
+          "end": 6.39,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "그게",
+          "start": 6.39,
+          "end": 6.67,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "무슨",
+          "start": 6.67,
+          "end": 7.27,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "소리야",
+          "start": 7.27,
+          "end": 7.69,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 7.69,
+      "end": 9.79,
+      "text": "스토브리그가 아니라 스토아학파",
+      "emotion": "smug",
+      "fx": "😏 팩폭",
+      "words": [
+        {
+          "word": "스토브리그가",
+          "start": 7.69,
+          "end": 8.43,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "아니라",
+          "start": 8.43,
+          "end": 8.61,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "스토아학파",
+          "start": 8.61,
+          "end": 9.79,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 9.79,
+      "end": 12.21,
+      "text": "아 아니야 이름이 너무 비슷하잖아",
+      "emotion": "surprised",
+      "fx": "❓ 진짜?!",
+      "words": [
+        {
+          "word": "아",
+          "start": 9.79,
+          "end": 10.41,
+          "speaker": "minimini"
+        },
+        {
+          "word": "아니야",
+          "start": 10.41,
+          "end": 10.83,
+          "speaker": "minimini"
+        },
+        {
+          "word": "이름이",
+          "start": 10.83,
+          "end": 11.45,
+          "speaker": "minimini"
+        },
+        {
+          "word": "너무",
+          "start": 11.45,
+          "end": 11.59,
+          "speaker": "minimini"
+        },
+        {
+          "word": "비슷하잖아",
+          "start": 11.59,
+          "end": 12.21,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 12.21,
+      "end": 14.63,
+      "text": "그럼 그 아저씨들은 뭐라 그랬는데?",
+      "emotion": "curious",
+      "fx": "🤔 궁금",
+      "words": [
+        {
+          "word": "그럼",
+          "start": 12.21,
+          "end": 12.79,
+          "speaker": "minimini"
+        },
+        {
+          "word": "그",
+          "start": 12.79,
+          "end": 12.89,
+          "speaker": "minimini"
+        },
+        {
+          "word": "아저씨들은",
+          "start": 12.89,
+          "end": 13.39,
+          "speaker": "minimini"
+        },
+        {
+          "word": "뭐라",
+          "start": 13.39,
+          "end": 13.65,
+          "speaker": "minimini"
+        },
+        {
+          "word": "그랬는데?",
+          "start": 13.65,
+          "end": 14.63,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 14.63,
+      "end": 17.69,
+      "text": "그들은 인간이 우주의 이성적 질서에",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "그들은",
+          "start": 14.63,
+          "end": 15.13,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "인간이",
+          "start": 15.13,
+          "end": 16.13,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "우주의",
+          "start": 16.13,
+          "end": 16.67,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "이성적",
+          "start": 16.67,
+          "end": 17.17,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "질서에",
+          "start": 17.17,
+          "end": 17.69,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 17.69,
+      "end": 18.73,
+      "text": "순응해야 한다고 했어",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "순응해야",
+          "start": 17.69,
+          "end": 18.19,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "한다고",
+          "start": 18.19,
+          "end": 18.51,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "했어",
+          "start": 18.51,
+          "end": 18.73,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 18.925,
+      "end": 21.265,
+      "text": "따를 순 자에 응할 응 자를 써서",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "따를",
+          "start": 18.925,
+          "end": 19.425,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "순 자에",
+          "start": 19.425,
+          "end": 19.965,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "응할",
+          "start": 19.965,
+          "end": 20.265,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "응 자를",
+          "start": 20.265,
+          "end": 20.605,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "써서",
+          "start": 20.605,
+          "end": 21.265,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 21.265,
+      "end": 23.805,
+      "text": "거스르지 않고 자연의 흐름에 따른다는 거지",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "거스르지",
+          "start": 21.265,
+          "end": 21.765,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "않고",
+          "start": 21.765,
+          "end": 22.005,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "자연의",
+          "start": 22.005,
+          "end": 22.805,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "흐름에",
+          "start": 22.805,
+          "end": 23.105,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "따른다는",
+          "start": 23.105,
+          "end": 23.525,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "거지",
+          "start": 23.525,
+          "end": 23.805,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 23.805,
+      "end": 26.165,
+      "text": "아 순순히 따른다",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "아",
+          "start": 23.805,
+          "end": 24.525,
+          "speaker": "minimini"
+        },
+        {
+          "word": "순순히",
+          "start": 24.525,
+          "end": 25.445,
+          "speaker": "minimini"
+        },
+        {
+          "word": "따른다",
+          "start": 25.445,
+          "end": 26.165,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 26.565,
+      "end": 28.145,
+      "text": "야구 아저씨들이 아니었구만",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "야구",
+          "start": 26.565,
+          "end": 27.065,
+          "speaker": "minimini"
+        },
+        {
+          "word": "아저씨들이",
+          "start": 27.065,
+          "end": 27.545,
+          "speaker": "minimini"
+        },
+        {
+          "word": "아니었구만",
+          "start": 27.545,
+          "end": 28.145,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 28.145,
+      "end": 29.765,
+      "text": "그리고 중세시대로 가면",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "그리고",
+          "start": 28.145,
+          "end": 28.665,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "중세시대로",
+          "start": 28.665,
+          "end": 29.325,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "가면",
+          "start": 29.325,
+          "end": 29.765,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 29.765,
+      "end": 32.745,
+      "text": "토마스 아퀴나스라는 엄청난 철학자가 나와",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "토마스",
+          "start": 29.765,
+          "end": 30.565,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "아퀴나스라는",
+          "start": 30.565,
+          "end": 31.305,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "엄청난",
+          "start": 31.305,
+          "end": 32.125,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "철학자가",
+          "start": 32.125,
+          "end": 32.465,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "나와",
+          "start": 32.465,
+          "end": 32.745,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 32.745,
+      "end": 34.205,
+      "text": "아쿠아 나이스?",
+      "emotion": "curious",
+      "fx": "🤔 궁금",
+      "words": [
+        {
+          "word": "아쿠아",
+          "start": 32.745,
+          "end": 33.765,
+          "speaker": "minimini"
+        },
+        {
+          "word": "나이스?",
+          "start": 33.765,
+          "end": 34.205,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 34.525,
+      "end": 36.385,
+      "text": "헐 아빠 나 이번 주말에",
+      "emotion": "surprised",
+      "fx": "❓ 진짜?!",
+      "words": [
+        {
+          "word": "헐",
+          "start": 34.525,
+          "end": 35.085,
+          "speaker": "minimini"
+        },
+        {
+          "word": "아빠",
+          "start": 35.085,
+          "end": 35.425,
+          "speaker": "minimini"
+        },
+        {
+          "word": "나",
+          "start": 35.425,
+          "end": 35.705,
+          "speaker": "minimini"
+        },
+        {
+          "word": "이번",
+          "start": 35.705,
+          "end": 35.925,
+          "speaker": "minimini"
+        },
+        {
+          "word": "주말에",
+          "start": 35.925,
+          "end": 36.385,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 36.385,
+      "end": 38.225,
+      "text": "아쿠아 나이스 워터파크 데려가주는 거야?",
+      "emotion": "curious",
+      "fx": "🤔 궁금",
+      "words": [
+        {
+          "word": "아쿠아",
+          "start": 36.385,
+          "end": 36.805,
+          "speaker": "minimini"
+        },
+        {
+          "word": "나이스",
+          "start": 36.805,
+          "end": 37.065,
+          "speaker": "minimini"
+        },
+        {
+          "word": "워터파크",
+          "start": 37.065,
+          "end": 37.565,
+          "speaker": "minimini"
+        },
+        {
+          "word": "데려가주는",
+          "start": 37.565,
+          "end": 38.005,
+          "speaker": "minimini"
+        },
+        {
+          "word": "거야?",
+          "start": 38.005,
+          "end": 38.225,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 38.645,
+      "end": 41.045,
+      "text": "나 물 안경 어디 있지 당장 튜브 분다",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "나",
+          "start": 38.645,
+          "end": 39.145,
+          "speaker": "minimini"
+        },
+        {
+          "word": "물",
+          "start": 39.145,
+          "end": 39.305,
+          "speaker": "minimini"
+        },
+        {
+          "word": "안경",
+          "start": 39.305,
+          "end": 39.485,
+          "speaker": "minimini"
+        },
+        {
+          "word": "어디",
+          "start": 39.485,
+          "end": 39.685,
+          "speaker": "minimini"
+        },
+        {
+          "word": "있지",
+          "start": 39.685,
+          "end": 39.925,
+          "speaker": "minimini"
+        },
+        {
+          "word": "당장",
+          "start": 39.925,
+          "end": 40.285,
+          "speaker": "minimini"
+        },
+        {
+          "word": "튜브",
+          "start": 40.285,
+          "end": 40.505,
+          "speaker": "minimini"
+        },
+        {
+          "word": "분다",
+          "start": 40.505,
+          "end": 41.045,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 41.045,
+      "end": 42.405,
+      "text": "에휴 내가 진짜",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "에휴",
+          "start": 41.045,
+          "end": 41.645,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "내가",
+          "start": 41.645,
+          "end": 41.905,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "진짜",
+          "start": 41.905,
+          "end": 42.405,
+          "speaker": "dugongbooks"
+        }
+      ]
+    }
+  ],
+  "graphics": [
+    {
+      "type": "hook_title",
+      "eyebrow": "S-TIER #7 · 자연법 vs 실정법",
+      "headline": "고대 철학 ‘스토아학파’\n누구인지 알아?",
+      "highlight": "“겨울 야구 스토브리그?!”",
+      "sub": "이름이 너무 비슷해서 야구 아저씨들로 착각한 딸",
+      "start": 0.0,
+      "end": 11.94,
+      "highlightAt": 0.25
+    },
+    {
+      "type": "myth_truth",
+      "eyebrow": "CONCEPT CHECK",
+      "mythLabel": "야구덕후 오해",
+      "myth": "“겨울에 선수 영입하는 스토브리그 아저씨들?!”",
+      "truthLabel": "스토아학파 (Stoicism)",
+      "truth": "인간은 우주의 이성적 질서(자연법)에\n따라 살아야 한다는 고대 철학!",
+      "start": 11.94,
+      "end": 26.42,
+      "truthAt": 18.31
+    },
+    {
+      "type": "compare_split",
+      "eyebrow": "LAW COMPARISON",
+      "title": "자연법 vs 실정법 한눈에 보기",
+      "left": {
+        "tag": "자연법",
+        "heading": "보편적·불변의 이성법",
+        "points": [
+          "시대·국경을 초월한 정의",
+          "실정법의 정당성 기준"
+        ]
+      },
+      "right": {
+        "tag": "실정법",
+        "heading": "인간이 제정한 현실 법",
+        "points": [
+          "국회·국가 권력이 제정",
+          "시대·사회에 따라 변화"
+        ]
+      },
+      "start": 26.42,
+      "end": 35.81
+    },
+    {
+      "type": "cta_bridge",
+      "eyebrow": "FULL PODCAST",
+      "title": "악법도 법일까 아닐까?\n자연법 vs 법실증주의 완벽 정리",
+      "pill": "자연법 지문 · 풀버전",
+      "cta": "👇 아래 [관련 동영상] 본편에서 지금 확인!",
+      "start": 35.81,
+      "end": 42.92
+    }
+  ],
+  "hookStyle": "직격컷",
+  "jumpCut": {
+    "style": "smooth_natural",
+    "threshold": 0.45,
+    "sameGap": 0.22,
+    "switchGap": 0.3,
+    "spans": 2
+  }
+}

@@ -1,0 +1,782 @@
+{
+  "id": "s08_p075_frege_russell",
+  "episodeTitle": "프레게·러셀 · 왈왈 개밥바라기?!",
+  "audioSrc": "media/audio/shorts_hooks/s08_p075_frege_russell.m4a",
+  "sourceRange": {
+    "start": 137.78,
+    "end": 185.14
+  },
+  "duration": 40.865,
+  "language": "ko",
+  "segments": [
+    {
+      "speaker": "minimini",
+      "start": 0.05,
+      "end": 2.67,
+      "text": "개가 밥을 바라고 짖는다는 뜻이구나",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "개가",
+          "start": 0.05,
+          "end": 0.83,
+          "speaker": "minimini"
+        },
+        {
+          "word": "밥을",
+          "start": 0.83,
+          "end": 1.17,
+          "speaker": "minimini"
+        },
+        {
+          "word": "바라고",
+          "start": 1.17,
+          "end": 1.51,
+          "speaker": "minimini"
+        },
+        {
+          "word": "짖는다는",
+          "start": 1.51,
+          "end": 2.19,
+          "speaker": "minimini"
+        },
+        {
+          "word": "뜻이구나",
+          "start": 2.19,
+          "end": 2.67,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 2.67,
+      "end": 3.31,
+      "text": "뭐?",
+      "emotion": "curious",
+      "fx": "🤔 궁금",
+      "words": [
+        {
+          "word": "뭐?",
+          "start": 2.67,
+          "end": 3.31,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 3.69,
+      "end": 5.19,
+      "text": "나도 지금 엄청 배고픈데",
+      "emotion": "surprised",
+      "fx": "🔥 드립폭발",
+      "words": [
+        {
+          "word": "나도",
+          "start": 3.69,
+          "end": 4.03,
+          "speaker": "minimini"
+        },
+        {
+          "word": "지금",
+          "start": 4.03,
+          "end": 4.43,
+          "speaker": "minimini"
+        },
+        {
+          "word": "엄청",
+          "start": 4.43,
+          "end": 4.71,
+          "speaker": "minimini"
+        },
+        {
+          "word": "배고픈데",
+          "start": 4.71,
+          "end": 5.19,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 5.19,
+      "end": 8.15,
+      "text": "그럼 밥을 바라는 나도 완전 개밥 바라기 아니야",
+      "emotion": "surprised",
+      "fx": "❓ 진짜?!",
+      "words": [
+        {
+          "word": "그럼",
+          "start": 5.19,
+          "end": 5.73,
+          "speaker": "minimini"
+        },
+        {
+          "word": "밥을",
+          "start": 5.73,
+          "end": 6.25,
+          "speaker": "minimini"
+        },
+        {
+          "word": "바라는",
+          "start": 6.25,
+          "end": 6.57,
+          "speaker": "minimini"
+        },
+        {
+          "word": "나도",
+          "start": 6.57,
+          "end": 6.81,
+          "speaker": "minimini"
+        },
+        {
+          "word": "완전",
+          "start": 6.81,
+          "end": 7.21,
+          "speaker": "minimini"
+        },
+        {
+          "word": "개밥",
+          "start": 7.21,
+          "end": 7.65,
+          "speaker": "minimini"
+        },
+        {
+          "word": "바라기",
+          "start": 7.65,
+          "end": 7.99,
+          "speaker": "minimini"
+        },
+        {
+          "word": "아니야",
+          "start": 7.99,
+          "end": 8.15,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 8.15,
+      "end": 8.89,
+      "text": "왈, 왈",
+      "emotion": "surprised",
+      "fx": "🔥 드립폭발",
+      "words": [
+        {
+          "word": "왈,",
+          "start": 8.15,
+          "end": 8.61,
+          "speaker": "minimini"
+        },
+        {
+          "word": "왈",
+          "start": 8.73,
+          "end": 8.89,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 8.89,
+      "end": 10.61,
+      "text": "아, 우리 딸",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "아,",
+          "start": 8.89,
+          "end": 9.47,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "우리",
+          "start": 9.93,
+          "end": 10.07,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "딸",
+          "start": 10.07,
+          "end": 10.61,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 10.805,
+      "end": 12.745,
+      "text": "진짜 당당하게 오독을 하는구나",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "진짜",
+          "start": 10.805,
+          "end": 11.205,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "당당하게",
+          "start": 11.205,
+          "end": 11.925,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "오독을",
+          "start": 11.925,
+          "end": 12.345,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "하는구나",
+          "start": 12.345,
+          "end": 12.745,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 12.94,
+      "end": 16.5,
+      "text": "샛별이랑 개밥 바라기는 둘 다 금성을 가리키는 말이야",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "샛별이랑",
+          "start": 12.94,
+          "end": 13.74,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "개밥",
+          "start": 13.74,
+          "end": 14.06,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "바라기는",
+          "start": 14.06,
+          "end": 14.5,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "둘",
+          "start": 14.5,
+          "end": 15.02,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "다",
+          "start": 15.02,
+          "end": 15.18,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "금성을",
+          "start": 15.18,
+          "end": 15.64,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "가리키는",
+          "start": 15.64,
+          "end": 16.14,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "말이야",
+          "start": 16.14,
+          "end": 16.5,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 16.5,
+      "end": 17.96,
+      "text": "개가 밥을 바라는 게 아니고",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "개가",
+          "start": 16.5,
+          "end": 17.04,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "밥을",
+          "start": 17.04,
+          "end": 17.34,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "바라는",
+          "start": 17.34,
+          "end": 17.62,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "게",
+          "start": 17.62,
+          "end": 17.76,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "아니고",
+          "start": 17.76,
+          "end": 17.96,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 18.195,
+      "end": 21.435,
+      "text": "헐... 둘 다 우주에 있는 그 금성이었다고?",
+      "emotion": "surprised",
+      "fx": "❓ 진짜?!",
+      "words": [
+        {
+          "word": "헐...",
+          "start": 18.195,
+          "end": 19.075,
+          "speaker": "minimini"
+        },
+        {
+          "word": "둘",
+          "start": 19.075,
+          "end": 19.195,
+          "speaker": "minimini"
+        },
+        {
+          "word": "다",
+          "start": 19.195,
+          "end": 19.355,
+          "speaker": "minimini"
+        },
+        {
+          "word": "우주에",
+          "start": 19.355,
+          "end": 19.855,
+          "speaker": "minimini"
+        },
+        {
+          "word": "있는",
+          "start": 19.855,
+          "end": 20.115,
+          "speaker": "minimini"
+        },
+        {
+          "word": "그",
+          "start": 20.115,
+          "end": 20.355,
+          "speaker": "minimini"
+        },
+        {
+          "word": "금성이었다고?",
+          "start": 20.355,
+          "end": 21.435,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 21.63,
+      "end": 23.65,
+      "text": "난 또 멍멍이 이야기인 줄 알았네",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "난",
+          "start": 21.63,
+          "end": 22.07,
+          "speaker": "minimini"
+        },
+        {
+          "word": "또",
+          "start": 22.07,
+          "end": 22.25,
+          "speaker": "minimini"
+        },
+        {
+          "word": "멍멍이",
+          "start": 22.25,
+          "end": 22.77,
+          "speaker": "minimini"
+        },
+        {
+          "word": "이야기인",
+          "start": 22.77,
+          "end": 23.07,
+          "speaker": "minimini"
+        },
+        {
+          "word": "줄",
+          "start": 23.07,
+          "end": 23.17,
+          "speaker": "minimini"
+        },
+        {
+          "word": "알았네",
+          "start": 23.17,
+          "end": 23.65,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 23.65,
+      "end": 26.47,
+      "text": "에휴... 프레게는 여기서 대상이 같은데",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "에휴...",
+          "start": 23.65,
+          "end": 24.73,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "프레게는",
+          "start": 24.73,
+          "end": 25.05,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "여기서",
+          "start": 25.05,
+          "end": 25.39,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "대상이",
+          "start": 25.39,
+          "end": 26.07,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "같은데",
+          "start": 26.07,
+          "end": 26.47,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 26.47,
+      "end": 28.35,
+      "text": "정보량이 다른 모순을 풀기 위해",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "정보량이",
+          "start": 26.47,
+          "end": 27.23,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "다른",
+          "start": 27.23,
+          "end": 27.39,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "모순을",
+          "start": 27.39,
+          "end": 27.83,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "풀기",
+          "start": 27.83,
+          "end": 28.09,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "위해",
+          "start": 28.09,
+          "end": 28.35,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 28.35,
+      "end": 30.05,
+      "text": "두 가지 요소를 구별했어",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "두",
+          "start": 28.35,
+          "end": 29.03,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "가지",
+          "start": 29.03,
+          "end": 29.25,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "요소를",
+          "start": 29.25,
+          "end": 29.59,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "구별했어",
+          "start": 29.59,
+          "end": 30.05,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 30.05,
+      "end": 32.49,
+      "text": "바로 지시체와 뜻이야",
+      "emotion": "happy",
+      "fx": "💡 핵심!",
+      "words": [
+        {
+          "word": "바로",
+          "start": 30.05,
+          "end": 30.73,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "지시체와",
+          "start": 30.73,
+          "end": 31.95,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "뜻이야",
+          "start": 31.95,
+          "end": 32.49,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 32.49,
+      "end": 34.09,
+      "text": "지시체랑 뜻?",
+      "emotion": "curious",
+      "fx": "🤔 궁금",
+      "words": [
+        {
+          "word": "지시체랑",
+          "start": 32.49,
+          "end": 33.71,
+          "speaker": "minimini"
+        },
+        {
+          "word": "뜻?",
+          "start": 33.71,
+          "end": 34.09,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "minimini",
+      "start": 34.285,
+      "end": 36.325,
+      "text": "그냥 단어 의미 하나면 끝나는 거 아니야?",
+      "emotion": "surprised",
+      "fx": "❓ 진짜?!",
+      "words": [
+        {
+          "word": "그냥",
+          "start": 34.285,
+          "end": 34.585,
+          "speaker": "minimini"
+        },
+        {
+          "word": "단어",
+          "start": 34.585,
+          "end": 35.045,
+          "speaker": "minimini"
+        },
+        {
+          "word": "의미",
+          "start": 35.045,
+          "end": 35.225,
+          "speaker": "minimini"
+        },
+        {
+          "word": "하나면",
+          "start": 35.225,
+          "end": 35.585,
+          "speaker": "minimini"
+        },
+        {
+          "word": "끝나는",
+          "start": 35.585,
+          "end": 35.985,
+          "speaker": "minimini"
+        },
+        {
+          "word": "거",
+          "start": 35.985,
+          "end": 36.105,
+          "speaker": "minimini"
+        },
+        {
+          "word": "아니야?",
+          "start": 36.105,
+          "end": 36.325,
+          "speaker": "minimini"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 36.625,
+      "end": 37.485,
+      "text": "아니지",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "아니지",
+          "start": 36.625,
+          "end": 37.485,
+          "speaker": "dugongbooks"
+        }
+      ]
+    },
+    {
+      "speaker": "dugongbooks",
+      "start": 37.485,
+      "end": 40.645,
+      "text": "일단 지시체는 우주에 존재하는 객관적 실체",
+      "emotion": "neutral",
+      "fx": "",
+      "words": [
+        {
+          "word": "일단",
+          "start": 37.485,
+          "end": 38.005,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "지시체는",
+          "start": 38.005,
+          "end": 38.625,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "우주에",
+          "start": 38.625,
+          "end": 39.265,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "존재하는",
+          "start": 39.265,
+          "end": 39.725,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "객관적",
+          "start": 39.725,
+          "end": 40.265,
+          "speaker": "dugongbooks"
+        },
+        {
+          "word": "실체",
+          "start": 40.265,
+          "end": 40.645,
+          "speaker": "dugongbooks"
+        }
+      ]
+    }
+  ],
+  "graphics": [
+    {
+      "type": "hook_title",
+      "eyebrow": "S-TIER #8 · 언어철학 프레게",
+      "headline": "샛별 = 개밥바라기?\n무슨 뜻이냐면…",
+      "highlight": "“개가 밥 바라고 왈왈!”",
+      "sub": "너무 당당하게 멍멍 짖으며 오독하는 미니미니",
+      "start": 0.0,
+      "end": 11.44,
+      "highlightAt": 0.25
+    },
+    {
+      "type": "myth_truth",
+      "eyebrow": "PHILOSOPHY CHECK",
+      "mythLabel": "당당한 오독",
+      "myth": "“배고픈 강아지가 밥 달라고 짖는 소리 = 개밥바라기?!”",
+      "truthLabel": "프레게의 뜻(Sense) vs 지시체",
+      "truth": "샛별(아침)과 개밥바라기(저녁)는\n뜻은 다르지만 지시체(금성)는 같다!",
+      "start": 11.44,
+      "end": 25.33,
+      "truthAt": 17.55
+    },
+    {
+      "type": "compare_split",
+      "eyebrow": "FREGE'S PUZZLE",
+      "title": "같은 별, 다른 이름의 비밀",
+      "left": {
+        "tag": "지시체 (Reference)",
+        "heading": "동일한 대상 = 금성 🪐",
+        "points": [
+          "샛별 = 금성",
+          "개밥바라기 = 금성"
+        ]
+      },
+      "right": {
+        "tag": "뜻 (Sense)",
+        "heading": "대상을 제시하는 방식",
+        "points": [
+          "새벽 동쪽 하늘의 별",
+          "저녁 서쪽 하늘의 별"
+        ]
+      },
+      "start": 25.33,
+      "end": 34.32
+    },
+    {
+      "type": "cta_bridge",
+      "eyebrow": "FULL PODCAST",
+      "title": "붕어빵 먹다 터진 언어철학 난제!\n프레게·러셀 킬러 지문 정복",
+      "pill": "프레게·러셀 · 풀버전",
+      "cta": "👇 아래 [관련 동영상] 본편에서 지금 확인!",
+      "start": 34.32,
+      "end": 41.16
+    }
+  ],
+  "hookStyle": "직격컷",
+  "jumpCut": {
+    "style": "smooth_natural",
+    "threshold": 0.45,
+    "sameGap": 0.22,
+    "switchGap": 0.3,
+    "spans": 6
+  }
+}
