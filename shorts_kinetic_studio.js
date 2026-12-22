@@ -783,13 +783,24 @@
       });
     }
 
+    function updateObsScale() {
+      if (!document.body.classList.contains('obs-mode')) {
+        stage.style.removeProperty('--obs-scale');
+        return;
+      }
+      const scale = Math.min(window.innerWidth / 480, window.innerHeight / 853.3333);
+      stage.style.setProperty('--obs-scale', scale.toFixed(6));
+    }
+
     function enterObsMode() {
       document.body.classList.add('obs-mode');
-      if (obsToast) {
+      updateObsScale();
+      if (obsToast && params.get('obs') !== '1') {
         obsToast.classList.add('show');
         setTimeout(() => obsToast.classList.remove('show'), 2500);
       }
     }
+    window.addEventListener('resize', updateObsScale);
     const obsBtn = document.getElementById('obsModeBtn');
     if (obsBtn) obsBtn.addEventListener('click', enterObsMode);
 
@@ -859,9 +870,18 @@
     if (params.get('mode')) lipsyncMode = params.get('mode');
     if (params.get('obs') === '1') enterObsMode();
     if (params.get('autoplay') === '1') {
-      isPlaying = true;
-      if (hasAudio) audioEl.play().catch(() => {});
-      updatePlayBtn();
+      const delayMs = parseInt(params.get('delay') || '0', 10);
+      const startNow = () => {
+        virtualTime = 0;
+        isPlaying = true;
+        if (hasAudio) {
+          audioEl.currentTime = 0;
+          audioEl.play().catch(() => {});
+        }
+        updatePlayBtn();
+      };
+      if (delayMs > 0) setTimeout(startNow, delayMs);
+      else startNow();
     }
 
     requestAnimationFrame(loop);

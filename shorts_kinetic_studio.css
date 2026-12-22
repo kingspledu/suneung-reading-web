@@ -1013,16 +1013,21 @@ input[type="range"] {
   .shorts-stage { height: min(72vh, 660px); }
 }
 
-body.obs-mode .app-shell { display: block; width: 100vw; height: 100vh; }
+body.obs-mode .app-shell { display: block; width: 100vw; height: 100vh; overflow: hidden; }
 body.obs-mode .sidebar { display: none !important; }
-body.obs-mode .stage-viewport { width: 100vw; height: 100vh; padding: 0; background: transparent !important; }
+body.obs-mode .stage-viewport { width: 100vw; height: 100vh; padding: 0; background: transparent !important; display: block; }
 body.obs-mode .shorts-stage {
-  width: 100vw;
-  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 480px;
+  height: 853.3333px;
   max-width: none;
   aspect-ratio: auto;
   border-radius: 0;
   box-shadow: none;
+  transform-origin: top left;
+  transform: scale(var(--obs-scale, 1));
 }
 
 .obs-exit-toast { display: none; }
