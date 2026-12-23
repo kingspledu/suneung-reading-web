@@ -12,6 +12,8 @@
   - 코믹 300 전용: https://kingspledu.github.io/suneung-reading-web/comic300.html
   - 컷·자막 검수/편집창: https://kingspledu.github.io/suneung-reading-web/stage_preview.html
   - 무료 A4 한자 워크시트 자료실: https://kingspledu.github.io/suneung-reading-web/hanja_worksheets.html
+  - 공식 캐릭터 시트: https://kingspledu.github.io/suneung-reading-web/characters.html
+  - 전체 작업물 & 재현 리소스 공개 아카이브: https://kingspledu.github.io/suneung-reading-web/archive.html
 
 ---
 

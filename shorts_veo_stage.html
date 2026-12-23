@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>DugongMini Shorts 60fps GPU Stage (Dynamic)</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 100%; height: 100%; overflow: hidden;
+    background: #05070E;
+    font-family: "Malgun Gothic", "Noto Sans KR", sans-serif;
+  }
+  #stage { position: relative; overflow: hidden; background: #05070E; }
+  #stage.mode-9x16 { width: 1080px; height: 1920px; }
+  #stage.mode-1x1  { width: 1080px; height: 1080px; }
+
+  #viewport {
+    position: absolute; left: 0; width: 1080px; height: 1080px;
+    overflow: hidden; background: #0A0F1E;
+  }
+  .mode-9x16 #viewport { top: 410px; }
+  .mode-1x1  #viewport { top: 0; }
+
+  .veo-vid, .act-img {
+    position: absolute; top: 0; left: 0;
+    height: 1080px; width: auto;
+    display: none;
+    will-change: transform;
+    transform: translate3d(0, 0, 0);
+  }
+  .veo-vid.active, .act-img.active { display: block; }
+
+  #slide-card {
+    position: absolute; inset: 0; display: none;
+    background-position: center; background-size: cover; background-repeat: no-repeat;
+  }
+  #slide-card.active { display: block; }
+  #slide-img-wrap {
+    position: absolute; left: 0; top: 236px; width: 1080px; height: 608px;
+    overflow: hidden; background: #05070E;
+  }
+  #slide-img {
+    width: 100%; height: 100%; object-fit: cover;
+    will-change: transform; transform-origin: center center;
+  }
+
+  #sub-wrap {
+    position: absolute; left: 36px; right: 36px; bottom: 34px;
+    display: flex; justify-content: center; pointer-events: none; z-index: 20;
+  }
+  #sub-box {
+    background: rgba(5, 7, 14, 0.88);
+    border: 2px solid rgba(255, 238, 0, 0.55);
+    border-radius: 18px; padding: 12px 24px;
+    font-size: 40px; font-weight: 900; line-height: 1.32;
+    text-align: center; color: #FFFFFF;
+    text-shadow: 0 3px 10px rgba(0, 0, 0, 0.95);
+    max-width: 1008px; opacity: 0; transition: opacity 0.08s linear;
+  }
+  #sub-box.show { opacity: 1; }
+  .kw { display: inline; color: #FFFFFF; }
+  .kw.on { color: #FFEE00; }
+
+  #overlay-img {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    pointer-events: none; z-index: 30;
+  }
+</style>
+</head>
+<body>
+<div id="stage" class="mode-9x16">
+  <div id="viewport">
+    <div id="media-layer"></div>
+    <div id="slide-card">
+      <div id="slide-img-wrap"><img id="slide-img" alt=""></div>
+    </div>
+    <div id="sub-wrap"><div id="sub-box"></div></div>
+  </div>
+  <img id="overlay-img" alt="">
+</div>
+<audio id="bgm" preload="auto"></audio>
+
+<script>
+const params = new URLSearchParams(location.search);
+const sid = params.get('id') || 'S02_ep02_comic_duck';
+const mode = params.get('mode') || '9x16';
+const delayMs = parseInt(params.get('delay') || '1500', 10);
+
+const stage = document.getElementById('stage');
+const mediaLayer = document.getElementById('media-layer');
+const slideCard = document.getElementById('slide-card');
+const slideImg = document.getElementById('slide-img');
+const ovImg = document.getElementById('overlay-img');
+const subWrap = document.getElementById('sub-wrap');
+const subBox = document.getElementById('sub-box');
+const audio = document.getElementById('bgm');
+
+stage.className = (mode === '1x1') ? 'mode-1x1' : 'mode-9x16';
+
+const S = 1080 / 693;
+let cfg = null;
+let segs = [];
+let beatEls = [];
+let activeBeatIdx = -1;
+let lastSubIdx = -1;
+
+function easeInOut(u) {
+  u = Math.max(0, Math.min(1, u));
+  return u * u * (3 - 2 * u);
+}
+
+function renderSub(absT, isSlide) {
+  let idx = -1;
+  for (let i = 0; i < segs.length; i++) {
+    if (absT >= segs[i].start && absT <= segs[i].end) { idx = i; break; }
+  }
+  if (idx === -1) {
+    subBox.classList.remove('show');
+    lastSubIdx = -1;
+    return;
+  }
+  const seg = segs[idx];
+  const words = seg.words || [];
+  if (idx !== lastSubIdx) {
+    lastSubIdx = idx;
+    if (words.length) {
+      subBox.innerHTML = words.map((w, wi) => `<span class="kw" data-wi="${wi}">${(w.w || w.word || w.text || '').trim()} </span>`).join('');
+    } else {
+      subBox.textContent = seg.text || '';
+    }
+  }
+  if (words.length) {
+    const spans = subBox.querySelectorAll('.kw');
+    for (let wi = 0; wi < words.length; wi++) {
+      const ws = (words[wi].s !== undefined) ? words[wi].s : words[wi].start;
+      if (absT >= ws) spans[wi].classList.add('on');
+      else spans[wi].classList.remove('on');
+    }
+  }
+  subWrap.style.bottom = isSlide ? '248px' : '34px';
+  subBox.classList.add('show');
+}
+
+function activateBeat(idx) {
+  if (activeBeatIdx === idx) return;
+  // Hide & pause previous
+  beatEls.forEach((el) => {
+    if (!el) return;
+    el.classList.remove('active');
+    if (el.tagName === 'VIDEO') el.pause();
+  });
+  slideCard.classList.remove('active');
+  activeBeatIdx = idx;
+
+  const b = cfg.beats[idx];
+  if (b.type === 'slide') {
+    slideImg.src = b.src;
+    slideCard.classList.add('active');
+  } else if (b.type === 'veo') {
+    const v = beatEls[idx];
+    v.classList.add('active');
+    v.playbackRate = b.rate || 1.0;
+    v.currentTime = 0;
+    v.play().catch(() => {});
+  } else if (b.type === 'img') {
+    beatEls[idx].classList.add('active');
+  }
+}
+
+function tick() {
+  const absT = audio.currentTime;
+  const relT = absT - cfg.start;
+  if (relT >= 0 && relT <= cfg.dur + 0.3) {
+    let bIdx = cfg.beats.length - 1;
+    let bStart = 0;
+    for (let i = 0; i < cfg.beats.length; i++) {
+      if (relT < cfg.beats[i].end) {
+        bIdx = i;
+        bStart = (i === 0) ? 0 : cfg.beats[i - 1].end;
+        break;
+      }
+    }
+    const b = cfg.beats[bIdx];
+    const bDur = Math.max(0.5, b.end - bStart);
+    const u = easeInOut((relT - bStart) / bDur);
+    activateBeat(bIdx);
+
+    if (b.type === 'veo' || b.type === 'img') {
+      const el = beatEls[bIdx];
+      const x = (b.x0 ?? 260) + ((b.x1 ?? 260) - (b.x0 ?? 260)) * u;
+      const sc = (b.x0 === b.x1) ? (1.0 + 0.05 * u) : 1.0;
+      el.style.transform = `translate3d(${(-x * S).toFixed(3)}px, 0, 0) scale(${sc.toFixed(4)})`;
+    } else if (b.type === 'slide') {
+      const sc = 1.0 + 0.04 * u;
+      slideImg.style.transform = `scale(${sc.toFixed(4)})`;
+    }
+    renderSub(absT, b.type === 'slide');
+  }
+  if (relT >= cfg.dur) {
+    audio.pause();
+    beatEls.forEach(el => { if (el && el.tagName === 'VIDEO') el.pause(); });
+    return;
+  }
+  requestAnimationFrame(tick);
+}
+
+async function init() {
+  const allCfg = await (await fetch('work/veo_batch/shorts_config.json')).json();
+  cfg = allCfg[sid];
+  if (!cfg) throw new Error('Unknown Short ID: ' + sid);
+
+  ovImg.src = (mode === '1x1')
+    ? `work/veo_batch/ov/${sid}_pure_1x1.png`
+    : `work/veo_batch/ov/${sid}_9x16_sq.png`;
+  slideCard.style.backgroundImage = `url('work/veo_batch/ov/${sid}_slide_card.png')`;
+  audio.src = `media/audio/${cfg.pid}_c300.ogg`;
+
+  const subData = await (await fetch(`data/subtitles/${cfg.pid}_c300.json`)).json();
+  segs = (subData.segments || subData).filter(s => s.end >= cfg.start - 1 && s.start <= cfg.start + cfg.dur + 1);
+
+  // Preload all beat media elements
+  beatEls = cfg.beats.map((b) => {
+    if (b.type === 'veo') {
+      const v = document.createElement('video');
+      v.className = 'veo-vid';
+      v.src = b.src;
+      v.muted = true;
+      v.loop = true;
+      v.playsInline = true;
+      v.preload = 'auto';
+      mediaLayer.appendChild(v);
+      return v;
+    } else if (b.type === 'img') {
+      const im = document.createElement('img');
+      im.className = 'act-img';
+      im.src = b.src;
+      mediaLayer.appendChild(im);
+      return im;
+    }
+    return null;
+  });
+
+  // Pre-show first beat cleanly
+  activateBeat(0);
+  if (cfg.beats[0].type === 'veo') {
+    beatEls[0].pause();
+    beatEls[0].style.transform = `translate3d(${(-(cfg.beats[0].x0 ?? 260) * S).toFixed(3)}px, 0, 0)`;
+  }
+  audio.currentTime = cfg.start;
+
+  setTimeout(async () => {
+    activeBeatIdx = -1;
+    audio.currentTime = cfg.start;
+    await audio.play().catch(() => {});
+    requestAnimationFrame(tick);
+  }, delayMs);
+}
+
+init();
+</script>
+</body>
+</html>

@@ -10,3 +10,7 @@ Thumbs.db
 media/audio/p009_sq3r.m4a
 media/audio/p009_sq3r_fd.m4a
 media/audio/signature_intro.m4a
+
+# Large rendered MP4 videos (hosted on YouTube; exceed GitHub 100MB file limit)
+media/youtube/*.mp4
+media/youtube/**/*.mp4

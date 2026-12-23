@@ -1,0 +1,104 @@
+{
+  "channel": "듀공북스 미니미니",
+  "playlist": "수능특강 뽀개기",
+  "longform": [
+    {
+      "ep": 2,
+      "id": "p011_logic_husserl",
+      "scheduleKST": "2026-12-18 19:00",
+      "mp4": "media/youtube/p011_logic_husserl_youtube_1080p60.mp4",
+      "thumb": "media/youtube/ep02_thumbnail_1280x720.png",
+      "srt": "media/youtube/p011_logic_husserl_ko.srt",
+      "title": "AI도 틀리는 논리 함정! '형식 논리학'의 치명적 한계를 깬 한 사람 | 예비고3·고등학생 EBS 수능특강 독서 뽀개기 (2화)",
+      "pinnedComment": "Q. '미니미니는 우주 최고 미녀다 → 그러므로 차은우는 미니미니와 결혼해야 타당하다!' 이 문장은 형식 논리학에서 타당할까요? 댓글로 맞춰보세요! 예비고3 친구·자녀에게 공유해서 같이 풀어봐요 👇"
+    },
+    {
+      "ep": 5,
+      "id": "p017_current_density",
+      "scheduleKST": "2026-12-19 11:00",
+      "mp4": "media/youtube/p017_current_density_youtube_1080p60.mp4",
+      "thumb": "media/youtube/ep05_thumbnail_1280x720.png",
+      "srt": "media/youtube/p017_current_density_ko.srt",
+      "title": "스마트폰 배터리가 갑자기 뜨거워지는 진짜 이유 — 물리학이 숨긴 '전류 밀도'의 비밀 | 예비고3·고등학생 EBS 수능특강 독서 (5화)",
+      "pinnedComment": "Q. 9호선 출근길 급행열차 문 앞처럼 전류가 전선 겉면으로만 몰리는 현상은 직류(DC)에서도 일어날까요? 댓글로 O/X 남겨주세요! 예비고3 자녀·친구에게 공유 추천 👇"
+    },
+    {
+      "ep": 3,
+      "id": "p013_fiction_walton",
+      "scheduleKST": "2026-12-20 11:00",
+      "mp4": "media/youtube/p013_fiction_walton_youtube_1080p60.mp4",
+      "thumb": "media/youtube/ep03_thumbnail_1280x720.png",
+      "srt": "media/youtube/p013_fiction_walton_ko.srt",
+      "title": "넷플릭스·웹툰에 중독되는 진짜 이유 — 셜록 홈즈를 진짜처럼 믿는 뇌의 착각 | 예비고3·고등학생 EBS 수능특강 독서 (3화)",
+      "pinnedComment": "Q. 여러분은 소설·웹툰 속 최애 캐릭터 때문에 울어본 적 있나요? 월턴은 그 눈물을 '준감정'이라고 불렀는데, 동의하시나요? 댓글로 이야기 나눠봐요 👇"
+    },
+    {
+      "ep": 4,
+      "id": "l001_theater",
+      "scheduleKST": "2026-12-21 19:00",
+      "mp4": "media/youtube/l001_theater_youtube_1080p60.mp4",
+      "thumb": "media/youtube/ep04_thumbnail_1280x720.png",
+      "srt": "media/youtube/l001_theater_ko.srt",
+      "title": "넷플릭스 시대에 연극이 절대 망하지 않는 이유 — '현장성'이 만드는 소름 돋는 마법 | 예비고3·고등학생 EBS 수능특강 독서 (4화)",
+      "pinnedComment": "Q. 완벽한 3D AI 홀로그램이 살아 숨 쉬는 인간 배우를 100% 대체할 수 있을까요? 여러분의 생각을 댓글로 남겨주세요! 예비고3 자녀·친구에게도 공유 추천 👇"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "S01_ep02_parent_logic",
+      "relatedEp": "p011_logic_husserl",
+      "scheduleKST": "2026-12-18 17:00",
+      "mp4": "media/youtube/shorts/S01_ep02_parent_logic.mp4",
+      "title": "예비고3 학부모가 자녀에게 추천하는 쇼츠🔥 차은우랑 결혼해야 타당하다?! #수능특강 #예비고3 #수능국어"
+    },
+    {
+      "id": "S02_ep02_comic_duck",
+      "relatedEp": "p011_logic_husserl",
+      "scheduleKST": "2026-12-19 16:30",
+      "mp4": "media/youtube/shorts/S02_ep02_comic_duck.mp4",
+      "title": "오류 = 오리고기+우유?!😂 예비고3 넘기 힘든 EBS 수능특강 독서 1분 컷 #수능특강 #예비고3 #고등학생"
+    },
+    {
+      "id": "S03_ep05_parent_line9",
+      "relatedEp": "p017_current_density",
+      "scheduleKST": "2026-12-19 09:30",
+      "mp4": "media/youtube/shorts/S03_ep05_parent_line9.mp4",
+      "title": "예비고3 학부모가 자녀에게 추천하는 쇼츠🔥 스마트폰 발열 = 9호선 지옥철?! #수능특강 #예비고3 #수능국어"
+    },
+    {
+      "id": "S04_ep05_comic_jeonha",
+      "relatedEp": "p017_current_density",
+      "scheduleKST": "2026-12-20 16:30",
+      "mp4": "media/youtube/shorts/S04_ep05_comic_jeonha.mp4",
+      "title": "전하 통촉하여 주시옵소서😂 사극 찍다 끝내는 EBS 수능특강 과학 지문 #수능특강 #예비고3 #고등학생"
+    },
+    {
+      "id": "S05_ep03_parent_tears",
+      "relatedEp": "p013_fiction_walton",
+      "scheduleKST": "2026-12-20 09:30",
+      "mp4": "media/youtube/shorts/S05_ep03_parent_tears.mp4",
+      "title": "예비고3 학부모가 자녀에게 추천하는 쇼츠🔥 가짜 인물 죽음에 왜 오열할까? #수능특강 #예비고3 #수능국어"
+    },
+    {
+      "id": "S06_ep03_comic_tiger",
+      "relatedEp": "p013_fiction_walton",
+      "scheduleKST": "2026-12-21 16:30",
+      "mp4": "media/youtube/shorts/S06_ep03_comic_tiger.mp4",
+      "title": "호랑이 빤스 = 넷플릭스 중독 비밀?!😂 넘기 힘든 EBS 수능특강 철학 1분 컷 #수능특강 #예비고3"
+    },
+    {
+      "id": "S07_ep04_parent_welcome",
+      "relatedEp": "l001_theater",
+      "scheduleKST": "2026-12-21 17:00",
+      "mp4": "media/youtube/shorts/S07_ep04_parent_welcome.mp4",
+      "title": "예비고3 학부모가 자녀에게 추천하는 쇼츠🔥 환영(幻影)이 마트 웰컴이 아니라고?! #수능특강 #예비고3"
+    },
+    {
+      "id": "S08_ep04_comic_hologram",
+      "relatedEp": "l001_theater",
+      "scheduleKST": "2026-12-22 16:30",
+      "mp4": "media/youtube/shorts/S08_ep04_comic_hologram.mp4",
+      "title": "3D 홀로그램 불곰이 배우 대체?!😂 EBS 수능특강 엮어읽기 1분 돌파 #수능특강 #예비고3 #수능국어"
+    }
+  ]
+}

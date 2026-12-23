@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>듀공북스 미니미니 · 전체 작업물 &amp; 재현 리소스 공개 아카이브</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --line: #e2e8f0;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+      --warm: #ea580c;
+      --warm-soft: #fff7ed;
+      --green: #059669;
+      --green-soft: #ecfdf5;
+      --purple: #7c3aed;
+      --purple-soft: #f5f3ff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    header.hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 55%, #1d4ed8 100%);
+      color: #fff;
+      padding: 40px 20px 32px;
+      border-bottom: 4px solid #38bdf8;
+    }
+    .wrap {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.14);
+      color: #e0f2fe;
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(24px, 3.2vw, 36px);
+      font-weight: 900;
+      letter-spacing: -0.02em;
+    }
+    .hero-sub {
+      margin: 0 0 22px;
+      color: #cbd5e1;
+      font-size: 15px;
+      max-width: 820px;
+    }
+    .nav-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .nav-pills a {
+      text-decoration: none;
+      color: #fff;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.22);
+      padding: 7px 13px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      transition: all 0.15s ease;
+    }
+    .nav-pills a:hover {
+      background: #38bdf8;
+      color: #0f172a;
+      border-color: #38bdf8;
+    }
+    main {
+      padding: 28px 0 64px;
+    }
+    .clone-box {
+      background: #0f172a;
+      color: #e2e8f0;
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin-bottom: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      box-shadow: 0 8px 24px rgba(15,23,42,0.12);
+    }
+    .clone-box code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      background: rgba(255,255,255,0.08);
+      padding: 8px 12px;
+      border-radius: 8px;
+      color: #7dd3fc;
+      font-size: 13px;
+      display: inline-block;
+      word-break: break-all;
+    }
+    section.block {
+      margin-bottom: 38px;
+    }
+    .sec-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--line);
+    }
+    .sec-head h2 {
+      margin: 0;
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+    .sec-head .cnt {
+      font-size: 13px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      gap: 14px;
+    }
+    .grid-sm {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 12px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      transition: transform 0.14s ease, box-shadow 0.14s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(15,23,42,0.07);
+    }
+    .card-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 6px;
+      width: fit-content;
+    }
+    .tag-blue { background: var(--accent-soft); color: var(--accent); }
+    .tag-warm { background: var(--warm-soft); color: var(--warm); }
+    .tag-green { background: var(--green-soft); color: var(--green); }
+    .tag-purple { background: var(--purple-soft); color: var(--purple); }
+    .card h3 {
+      margin: 4px 0 0;
+      font-size: 15.5px;
+      font-weight: 800;
+    }
+    .card p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 4px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 6px 11px;
+      border-radius: 8px;
+      text-decoration: none;
+      border: 1px solid var(--line);
+      background: #f8fafc;
+      color: var(--ink);
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+    .btn:hover { background: #e2e8f0; }
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .btn-primary:hover { background: #1d4ed8; }
+    .btn-warm {
+      background: var(--warm);
+      color: #fff;
+      border-color: var(--warm);
+    }
+    .btn-warm:hover { background: #c2410c; }
+    .thumb-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .thumb-card img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      background: #f1f5f9;
+      display: block;
+      cursor: pointer;
+    }
+    .thumb-card.square img { aspect-ratio: 1 / 1; }
+    .thumb-card.contain img { object-fit: contain; padding: 6px; }
+    .thumb-cap {
+      padding: 9px 11px;
+      font-size: 12px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      border-top: 1px solid var(--line);
+    }
+    .thumb-cap a {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 11.5px;
+      white-space: nowrap;
+    }
+    .list-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      overflow: hidden;
+      font-size: 13.5px;
+    }
+    .list-table th, .list-table td {
+      padding: 10px 13px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: middle;
+    }
+    .list-table th {
+      background: #f1f5f9;
+      font-weight: 800;
+      font-size: 12.5px;
+      color: #334155;
+    }
+    .list-table tr:last-child td { border-bottom: none; }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.5px;
+      color: #1e40af;
+    }
+    /* Modal viewer for Markdown / Python / JSON */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.72);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 9999;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-box {
+      background: #fff;
+      width: min(980px, 100%);
+      max-height: 88vh;
+      border-radius: 16px;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.35);
+    }
+    .modal-head {
+      padding: 14px 18px;
+      background: #0f172a;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .modal-head strong { font-size: 14px; font-family: ui-monospace, monospace; }
+    .modal-body {
+      padding: 18px 20px;
+      overflow: auto;
+      background: #f8fafc;
+      flex: 1;
+    }
+    .modal-body pre {
+      margin: 0;
+      white-space: pre-wrap;
+      word-break: break-word;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.8px;
+      line-height: 1.55;
+      color: #0f172a;
+    }
+    .modal-body img {
+      max-width: 100%;
+      max-height: 75vh;
+      display: block;
+      margin: 0 auto;
+      border-radius: 10px;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      padding: 24px 16px 40px;
+      border-top: 1px solid var(--line);
+      background: #fff;
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="badge-row">
+        <span class="badge">📦 PUBLIC REPRODUCTION ARCHIVE</span>
+        <span class="badge">🎨 듀공북스 미니미니 공식 리소스</span>
+        <span class="badge">📘 2027 EBS 수능특강 독서</span>
+      </div>
+      <h1>듀공북스 미니미니 · 전체 작업물 &amp; 재현 리소스 공개 아카이브</h1>
+      <p class="hero-sub">
+        웹 학습실·코믹 300 톤 가이드·공식 한국 웹툰 캐릭터 시트·A4 한자 워크시트 PDF·OBS/Veo 쇼츠 자동화 파이썬 스크립트·검증 자막(.srt)·SNS 브랜딩 에셋까지, 다른 PC나 새 AI 세션에서 100% 그대로 재현할 수 있는 모든 공개 자산을 한곳에 정리했습니다.
+      </p>
+      <nav class="nav-pills" aria-label="아카이브 섹션 이동">
+        <a href="#sec-apps">🌐 웹 앱 &amp; 스튜디오</a>
+        <a href="#sec-docs">📘 마스터 가이드(.md)</a>
+        <a href="#sec-chars">🎨 공식 캐릭터 시트</a>
+        <a href="#sec-branding">🖼️ 브랜딩·썸네일·카드뉴스</a>
+        <a href="#sec-worksheets">📄 한자 PDF &amp; 자막(.srt)</a>
+        <a href="#sec-scripts">⚙️ 재현 파이썬 스크립트</a>
+        <a href="#sec-configs">🧬 바이블 &amp; JSON 설정</a>
+        <a href="#sec-channels">📺 유튜브 &amp; 멀티 SNS</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="clone-box">
+      <div>
+        <div style="font-size:13px;font-weight:800;color:#38bdf8;margin-bottom:4px;">⚡ 새 PC / 새 AI 채팅창 100% 원클릭 복원 명령어</div>
+        <code>git clone https://github.com/kingspledu/suneung-reading-web.git</code>
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-primary" onclick="copyText('git clone https://github.com/kingspledu/suneung-reading-web.git', this)">📋 Clone 명령 복사</button>
+        <a class="btn" href="https://github.com/kingspledu/suneung-reading-web" target="_blank" rel="noopener">🐙 GitHub 저장소 열기</a>
+        <button class="btn btn-warm" onclick="openViewer('HANDOFF_MASTER.md')">📖 인수인계 마스터 바로 보기</button>
+      </div>
+    </div>
+
+    <!-- 1. Live Web Apps & Studios -->
+    <section class="block" id="sec-apps">
+      <div class="sec-head">
+        <h2>🌐 1. 라이브 웹 앱 &amp; 제작 스튜디오 (14종)</h2>
+        <span class="cnt">GitHub Pages 즉시 실행</span>
+      </div>
+      <div class="grid" id="appsGrid"></div>
+    </section>
+
+    <!-- 2. Master Guides & Markdown Docs -->
+    <section class="block" id="sec-docs">
+      <div class="sec-head">
+        <h2>📘 2. 핵심 마스터 가이드 &amp; 재현 문서 (.md)</h2>
+        <span class="cnt">브라우저 즉시 열람 + 원문 다운로드</span>
+      </div>
+      <div class="grid" id="docsGrid"></div>
+    </section>
+
+    <!-- 3. Official Character Sheets -->
+    <section class="block" id="sec-chars">
+      <div class="sec-head">
+        <h2>🎨 3. 공식 한국 웹툰 캐릭터 시트 (최종 확정 21장)</h2>
+        <span class="cnt">듀공북스(+10kg 벌크업·검정 뿔테·팔자주름·수염 0%) × 미니미니 × 소파 친구(정체 비밀)</span>
+      </div>
+      <div style="margin-bottom:12px;">
+        <a class="btn btn-primary" href="characters.html" target="_blank" rel="noopener">🎨 공식 캐릭터 시트 전용 페이지 열기</a>
+        <button class="btn" onclick="openViewer('data/character_bible.json')">🧬 character_bible.json 보기</button>
+      </div>
+      <div class="grid-sm" id="charsGrid"></div>
+    </section>
+
+    <!-- 4. Branding, Thumbnails & Promo Card News -->
+    <section class="block" id="sec-branding">
+      <div class="sec-head">
+        <h2>🖼️ 4. 멀티 SNS 브랜딩 · 유튜브 1~5화 CTR 썸네일 · 한자 카드뉴스</h2>
+        <span class="cnt">워터마크 0% 고화질 원본</span>
+      </div>
+      <div class="grid-sm" id="brandingGrid"></div>
+    </section>
+
+    <!-- 5. Hanja Worksheets PDF & Verified SRT Subtitles -->
+    <section class="block" id="sec-worksheets">
+      <div class="sec-head">
+        <h2>📄 5. 무료 A4 한자 워크시트 PDF &amp; 검수 완료 한국어 자막 (.srt)</h2>
+        <span class="cnt">300 DPI 인쇄용 PDF + 8개 에피소드 검증 SRT</span>
+      </div>
+      <div class="grid" id="worksheetsGrid"></div>
+    </section>
+
+    <!-- 6. Reproduction Python Scripts -->
+    <section class="block" id="sec-scripts">
+      <div class="sec-head">
+        <h2>⚙️ 6. 100% 재현용 파이썬 자동화 스크립트 (17종)</h2>
+        <span class="cnt">docs/reproduction/scripts/ &amp; docs/shorts_studio/scripts/</span>
+      </div>
+      <table class="list-table">
+        <thead>
+          <tr>
+            <th style="width:28%;">스크립트 파일</th>
+            <th>역할 및 재현 파이프라인 단계</th>
+            <th style="width:22%;">보기 / 다운로드</th>
+          </tr>
+        </thead>
+        <tbody id="scriptsBody"></tbody>
+      </table>
+    </section>
+
+    <!-- 7. Character Bible & JSON Configs -->
+    <section class="block" id="sec-configs">
+      <div class="sec-head">
+        <h2>🧬 7. 데이터 바이블 · 유튜브 메타 · 큐 설정 (.json)</h2>
+        <span class="cnt">data/ &amp; docs/reproduction/configs/</span>
+      </div>
+      <table class="list-table">
+        <thead>
+          <tr>
+            <th style="width:30%;">JSON 파일</th>
+            <th>설명</th>
+            <th style="width:22%;">보기 / 다운로드</th>
+          </tr>
+        </thead>
+        <tbody id="configsBody"></tbody>
+      </table>
+    </section>
+
+    <!-- 8. Live YouTube & Multi-SNS Channels -->
+    <section class="block" id="sec-channels">
+      <div class="sec-head">
+        <h2>📺 8. 유튜브 본편·쇼츠 &amp; 공식 멀티 SNS 채널</h2>
+        <span class="cnt">대용량 MP4 본편·쇼츠는 유튜브 공식 채널에서 1080p60 스트리밍</span>
+      </div>
+      <div class="grid" id="channelsGrid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <strong>듀공북스 미니미니 · 2027 EBS 수능특강 독서 프로젝트 공개 아카이브</strong><br />
+    GitHub Pages: <a href="https://kingspledu.github.io/suneung-reading-web/" target="_blank" rel="noopener">kingspledu.github.io/suneung-reading-web</a> ·
+    Repository: <a href="https://github.com/kingspledu/suneung-reading-web" target="_blank" rel="noopener">github.com/kingspledu/suneung-reading-web</a>
+  </footer>
+
+  <!-- Universal Viewer Modal -->
+  <div class="modal-backdrop" id="viewerModal" onclick="if(event.target===this) closeViewer()">
+    <div class="modal-box">
+      <div class="modal-head">
+        <strong id="viewerTitle">파일 미리보기</strong>
+        <div class="btn-row" style="margin:0;">
+          <button class="btn" id="viewerCopyBtn" onclick="copyViewerContent()">📋 전체 복사</button>
+          <a class="btn btn-primary" id="viewerDownloadBtn" download>⬇️ 원본 다운로드</a>
+          <button class="btn" onclick="closeViewer()">✕ 닫기</button>
+        </div>
+      </div>
+      <div class="modal-body" id="viewerBody">불러오는 중...</div>
+    </div>
+  </div>
+
+  <script>
+    const APPS = [
+      { tag: '메인 포털', cls: 'tag-blue', title: '2027 수능특강 독서 정독 학습실', desc: '전체 지문 본문 Q&A·배경지식·만점 구조도·문항 해설·AI 오디오 팟캐스트 통합 웹 앱', href: 'index.html' },
+      { tag: '코믹 300', cls: 'tag-warm', title: '코믹 300 전용 웹툰·오디오 뷰어', desc: '듀공북스 × 미니미니 코믹 300 초폭주 에피소드 전용 플레이어', href: 'comic300.html' },
+      { tag: '캐릭터 바이블', cls: 'tag-purple', title: '공식 한국 웹툰 캐릭터 시트', desc: '최종 확정 듀공북스(+10kg·검정 뿔테·팔자주름·수염 0%)·미니미니·소파 친구 21장 시트', href: 'characters.html' },
+      { tag: '무료 자료실', cls: 'tag-green', title: '구몬식 A4 한자 워크시트 자료실', desc: '1화 SQ3R과 CSQ3R 26쪽 300 DPI 벡터 PDF 열람 및 무료 다운로드', href: 'hanja_worksheets.html' },
+      { tag: '검수·편집', cls: 'tag-warm', title: '컷·자막 검수 및 레이아웃 편집창', desc: '에피소드 드롭다운 선택·우측 자막/컷 실시간 검수·고정 타임라인 스튜디오', href: 'stage_preview.html' },
+      { tag: 'OBS 본편 무대', cls: 'tag-blue', title: '유튜브 본편 OBS 1080p60 녹화 무대', desc: '켄번스 모션 + NLM 슬라이드 + 하단 자막 동기화 본편 캡처 무대', href: 'youtube_stage.html' },
+      { tag: 'Veo 쇼츠 무대', cls: 'tag-warm', title: 'Veo 60fps 1:1 쇼츠 OBS 녹화 무대', desc: '9:16 캔버스 중앙 1080×1080 1:1 Veo 창 + 21:1 초고대비 노래방 자막 무대', href: 'shorts_veo_stage.html' },
+      { tag: '키네틱 스튜디오', cls: 'tag-purple', title: '쇼츠 키네틱 타이포그래피 스튜디오', desc: '3초 훅·치비 립싱크·키네틱 자막 인터랙티브 쇼츠 제작 엔진', href: 'shorts_kinetic_studio.html' },
+      { tag: '스튜디오 문서', cls: 'tag-purple', title: '쇼츠 스튜디오 공식 기술 문서', desc: '키네틱 스튜디오·3초 훅·OBS 녹화 파이프라인 가이드 웹 뷰어', href: 'shorts_studio_docs.html' },
+      { tag: '음성 녹음', cls: 'tag-green', title: 'RVC 음성 학습용 녹음 대본 가이드', desc: '듀공북스·미니미니 RVC 보이스 클로닝용 발성·감정 대본 웹 가이드', href: 'rvc_recording_guide.html' },
+      { tag: '웹툰 뷰어', cls: 'tag-blue', title: '웹툰 대사 연동 뷰어', desc: '대사 구간별 웹툰 삽화·자막 연동 뷰어', href: 'webtoon.html' },
+      { tag: 'NLM 코믹', cls: 'tag-blue', title: '노트북LM 슬라이드 × 코믹 뷰어', desc: '노트북LM 발표 슬라이드와 웹툰 컷 하이브리드 뷰어', href: 'nlm_comic.html' },
+      { tag: '치비 립싱크', cls: 'tag-purple', title: '치비 3D 립싱크 테스트 (2/4/6단계)', desc: '모음 음소별 입모양·눈표정 6단계 립싱크 엔진 데모', href: 'chibi_lipsync_6step.html', extra: [{ label: '2단계', href: 'chibi_lipsync_2step.html' }, { label: '4단계', href: 'chibi_lipsync_4step.html' }] }
+    ];
+
+    const DOCS = [
+      { tag: '필독 1순위', cls: 'tag-warm', title: 'HANDOFF_MASTER.md', desc: '새 PC·새 AI 채팅창 완벽 인수인계 마스터 문서 (캐릭터 원칙·계정·자산·로드맵)', path: 'HANDOFF_MASTER.md' },
+      { tag: '톤 재현 바이블', cls: 'tag-purple', title: 'COMIC_300_TONE_GUIDE.md', desc: '코믹 300% 시트콤 초폭주 대본·연기·리액션·자막 스타일 완전 재현 가이드', path: 'COMIC_300_TONE_GUIDE.md' },
+      { tag: 'SNS 홍보 키트', cls: 'tag-green', title: 'sns_promo_kit.md', desc: '인스타·쓰레드·X·틱톡·유튜브 커뮤니티 카피 및 댓글 자동 DM 키워드 설계', path: 'docs/reproduction/sns_promo_kit.md' },
+      { tag: '쇼츠 마스터', cls: 'tag-blue', title: 'SHORTS_STUDIO_MASTER_GUIDE.md', desc: '키네틱 쇼츠·치비 립싱크·OBS 녹화 마스터 기술 문서', path: 'docs/shorts_studio/SHORTS_STUDIO_MASTER_GUIDE.md' },
+      { tag: '코미디 훅 DB', cls: 'tag-warm', title: 'COMIC300_COMEDY_HOOKS_MASTER.md', desc: '에피소드별 코믹 폭발 구간 및 학부모·고등학생 타깃 훅 대본 마스터', path: 'docs/shorts_studio/COMIC300_COMEDY_HOOKS_MASTER.md' },
+      { tag: '3초 훅 설계', cls: 'tag-blue', title: 'PLAN_3SEC_HOOK.md', desc: '유튜브 쇼츠 알고리즘 3초 이탈 방지 오프닝 구조 설계서', path: 'docs/shorts_studio/PLAN_3SEC_HOOK.md' },
+      { tag: '키네틱 설계', cls: 'tag-blue', title: 'PLAN_SHORTS_KINETIC_STUDIO.md', desc: '쇼츠 키네틱 스튜디오 아키텍처 및 렌더링 사양서', path: 'docs/shorts_studio/PLAN_SHORTS_KINETIC_STUDIO.md' }
+    ];
+
+    const CHARS = [
+      { src: 'media/webtoon/chars/dugong_1.png', cap: '듀공북스 ① 정면 전신 마스터' },
+      { src: 'media/webtoon/chars/dugong_2.png', cap: '듀공북스 ② 반측면' },
+      { src: 'media/webtoon/chars/dugong_3.png', cap: '듀공북스 ③ 검정 후드티 강의' },
+      { src: 'media/webtoon/chars/dugong_4.png', cap: '듀공북스 ④ 시트콤 이마짚' },
+      { src: 'media/webtoon/chars/dugong_5.png', cap: '듀공북스 ⑤ 클로즈업 미소' },
+      { src: 'media/webtoon/chars/minimini_1.png', cap: '미니미니 ① 정면 전신' },
+      { src: 'media/webtoon/chars/minimini_2.png', cap: '미니미니 ② 왈가닥 폭소' },
+      { src: 'media/webtoon/chars/minimini_3.png', cap: '미니미니 ③ 멍때림 리액션' },
+      { src: 'media/webtoon/chars/minimini_4.png', cap: '미니미니 ④ 수능특강 코믹' },
+      { src: 'media/webtoon/chars/friend_1.png', cap: '소파 친구 ① 정면 전신 (비밀)' },
+      { src: 'media/webtoon/chars/friend_2.png', cap: '소파 친구 ② 소파 독서' },
+      { src: 'media/webtoon/chars/friend_3.png', cap: '소파 친구 ③ 클로즈업 미소' },
+      { src: 'media/webtoon/chars/friend_4.png', cap: '소파 친구 ④ 쿨한 리액션' },
+      { src: 'media/webtoon/chars/trio_1.png', cap: '3인 합동 ① 키·체격 비교' },
+      { src: 'media/webtoon/chars/trio_2.png', cap: '3인 합동 ② 소파 공부 타임' },
+      { src: 'media/webtoon/chars/trio_3.png', cap: '3인 합동 ③ 시트콤 오답 폭발' },
+      { src: 'media/webtoon/chars/trio_4.png', cap: '3인 합동 ④ 치킨 브이 엔딩' },
+      { src: 'media/webtoon/chars/lineup_1.png', cap: '부녀 라인업 ① 177 vs 163' },
+      { src: 'media/webtoon/chars/lineup_2.png', cap: '부녀 라인업 ② 거실 대담' },
+      { src: 'media/webtoon/chars/lineup_3.png', cap: '부녀 라인업 ③ 닭다리 핑계' },
+      { src: 'media/webtoon/chars/lineup_4.png', cap: '부녀 라인업 ④ 피스트범프' }
+    ];
+
+    const BRANDING = [
+      { src: 'media/branding/sns/avatar_sns_1080x1080.jpg', cap: '공식 SNS 아바타 (1080×1080)', cls: 'square' },
+      { src: 'media/branding/sns/banner_x_1500x500.jpg', cap: 'X(트위터) 헤더 배너 (1500×500)' },
+      { src: 'media/branding/sns/banner_fb_1640x624.jpg', cap: '페이스북 커버 배너 (1640×624)' },
+      { src: 'media/branding/sns/banner_linkedin_1584x396.jpg', cap: '링크드인 배너 (1584×396)' },
+      { src: 'media/branding/sns/banner_naver_1920x480.jpg', cap: '네이버 블로그 배너 (1920×480)' },
+      { src: 'media/youtube/ep01_thumbnail_1280x720.png', cap: '유튜브 1화 CTR 썸네일 (SQ3R)' },
+      { src: 'media/youtube/ep02_thumbnail_1280x720.png', cap: '유튜브 2화 CTR 썸네일 (후설)' },
+      { src: 'media/youtube/ep03_thumbnail_1280x720.png', cap: '유튜브 3화 CTR 썸네일 (허구)' },
+      { src: 'media/youtube/ep04_thumbnail_1280x720.png', cap: '유튜브 4화 CTR 썸네일 (연극)' },
+      { src: 'media/youtube/ep05_thumbnail_1280x720.png', cap: '유튜브 5화 CTR 썸네일 (전류밀도)' },
+      { src: 'media/branding/worksheet_promo/card_01_hook.jpg', cap: '한자 워크시트 카드뉴스 ① 훅', cls: 'square' },
+      { src: 'media/branding/worksheet_promo/card_02_stroke.jpg', cap: '한자 워크시트 카드뉴스 ② 획순', cls: 'square' },
+      { src: 'media/branding/worksheet_promo/card_03_cover.jpg', cap: '한자 워크시트 카드뉴스 ③ 표지', cls: 'square' },
+      { src: 'media/branding/worksheet_promo/card_04_cta.jpg', cap: '한자 워크시트 카드뉴스 ④ CTA', cls: 'square' }
+    ];
+
+    const WORKSHEETS = [
+      { tag: '300 DPI PDF', cls: 'tag-green', title: '1화 SQ3R과 CSQ3R 한자 워크시트 (26쪽)', desc: '구몬식 100% 충실형 · 표지 + 필수 한자어 24어 + 정답지 · A4 인쇄 최적화 벡터 PDF', href: 'media/worksheets/ep01_p009_sq3r_hanja_worksheet.pdf', download: true },
+      { tag: 'SRT 자막', cls: 'tag-blue', title: '1화 p009_sq3r_ko.srt', desc: '1화 SQ3R과 CSQ3R 음성 검수 완료 한국어 자막', path: 'media/youtube/p009_sq3r_ko.srt' },
+      { tag: 'SRT 자막', cls: 'tag-blue', title: '2화 p011_logic_husserl_ko.srt', desc: '2화 형식 논리학과 후설의 선험적 논리학 검수 완료 자막', path: 'media/youtube/p011_logic_husserl_ko.srt' },
+      { tag: 'SRT 자막', cls: 'tag-blue', title: '3화 p013_fiction_walton_ko.srt', desc: '3화 허구 이야기와 믿는 체하기 놀이 검수 완료 자막', path: 'media/youtube/p013_fiction_walton_ko.srt' },
+      { tag: 'SRT 자막', cls: 'tag-blue', title: '4화 l001_theater_ko.srt', desc: '4화 만남의 예술로서 연극이 지닌 특성 검수 완료 자막', path: 'media/youtube/l001_theater_ko.srt' },
+      { tag: 'SRT 자막', cls: 'tag-blue', title: '5화 p017_current_density_ko.srt', desc: '5화 전류 밀도의 개념과 특징 검수 완료 자막', path: 'media/youtube/p017_current_density_ko.srt' },
+      { tag: 'SRT 자막', cls: 'tag-purple', title: '6~8화 사전 검수 SRT (3종)', desc: 'p021 소비 이론 · l002 소득/대체 효과 · p025 롤스와 매킨타이어', path: 'media/youtube/p021_consumption_theory_ko.srt', extra: [{ label: 'l002', path: 'media/youtube/l002_income_sub_effect_ko.srt' }, { label: 'p025', path: 'media/youtube/p025_rawls_macintyre_ko.srt' }] }
+    ];
+
+    const SCRIPTS = [
+      { path: 'docs/reproduction/scripts/build_hanja_worksheet.py', desc: '구몬식 100% 충실형 A4 한자 워크시트 300 DPI 벡터 PDF 자동 출판 엔진 (SVG 획순 렌더링)' },
+      { path: 'docs/reproduction/scripts/create_ep01_hanja_data.py', desc: '1화 SQ3R과 CSQ3R 24개 필수 한자어·예문·문제 데이터 생성기' },
+      { path: 'docs/reproduction/scripts/build_worksheet_promo.py', desc: '한자 워크시트 4장 SNS 카드뉴스 및 9:16 / 1:1 홍보 쇼츠 자동 렌더링 스크립트' },
+      { path: 'docs/reproduction/scripts/obs_record_youtube.py', desc: 'OBS WebSocket 1080p60 QSV 15Mbps 본편 무인 녹화 엔진 (reroute_audio 격리)' },
+      { path: 'docs/reproduction/scripts/obs_record_shorts_batch.py', desc: 'Veo 60fps 1:1 쇼츠 8편(S01~S08) OBS 무인 배치 녹화 엔진' },
+      { path: 'docs/reproduction/scripts/assemble_pilot_veo_1x1.py', desc: 'Veo 생성 클립 minterpolate 60fps 보간 + 원본 팟캐스트 오디오 정밀 합성 스크립트' },
+      { path: 'docs/reproduction/scripts/prep_veo_shorts_assets.py', desc: '에피소드별 코믹 폭발 구간 오디오·자막·프레임 추출 및 Veo 쇼츠 자산 준비기' },
+      { path: 'docs/reproduction/scripts/verify_episode_sync.py', desc: '6~33화 제로드리프트(자막-컷 원자 바인딩) 자동 무결성 검증기' },
+      { path: 'docs/reproduction/scripts/transcribe_and_audit.py', desc: 'Whisper 음성인식·단어 타임스탬프 추출 및 자막 오인식 감사 스크립트' },
+      { path: 'docs/reproduction/scripts/split_2x2.py', desc: 'Nano Banana 16:9 2×2 워터마크 격리 시트 자동 4분할·여백 절단 엔진' },
+      { path: 'docs/reproduction/scripts/build_webtoon_branding_v3.py', desc: '멀티 SNS 플랫폼 규격별 웹툰 아바타·배너 자동 크롭·생성 스크립트' },
+      { path: 'docs/reproduction/scripts/range_server.py', desc: '로컬 OBS Browser Source 오디오 탐색용 HTTP Range 지원 서버' },
+      { path: 'docs/shorts_studio/scripts/obs_record_kinetic_short.py', desc: '키네틱 쇼츠 스튜디오 OBS 자동 녹화 스크립트' },
+      { path: 'docs/shorts_studio/scripts/build_smooth_jumpcut_shorts.py', desc: '부드러운 점프컷 쇼츠 자동 편집 스크립트' },
+      { path: 'docs/shorts_studio/scripts/extract_chibi_sprites.py', desc: '3D 치비 립싱크 입모양·눈표정 스프라이트 자동 추출 스크립트' },
+      { path: 'docs/shorts_studio/scripts/whisperx_to_lipsync.py', desc: 'WhisperX 음소 타임라인 → 치비 6단계 립싱크 JSON 변환기' },
+      { path: 'docs/shorts_studio/scripts/render_short_mp4.py', desc: '키네틱 쇼츠 최종 MP4 인코딩 유틸리티' }
+    ];
+
+    const CONFIGS = [
+      { path: 'data/character_bible.json', desc: '듀공북스(+10kg 벌크업·검정 뿔테·팔자주름·수염 0%)·미니미니·소파 친구 공식 프롬프트 바이블' },
+      { path: 'data/index.json', desc: '2027 EBS 수능특강 독서 전체 수록 지문 목차 및 메타데이터' },
+      { path: 'data/rvc_recording_scripts.json', desc: 'RVC 음성 학습용 캐릭터별 녹음 대본 데이터' },
+      { path: 'docs/reproduction/configs/youtube_schedule_package.json', desc: '유튜브 본편 2~5화 및 Veo 쇼츠 S01~S08 제목·설명·태그·예약 업로드 스케줄 패키지' },
+      { path: 'docs/reproduction/configs/passage_queue.json', desc: '전체 33화 제작 대기열 및 진행 트래커 설정' },
+      { path: 'docs/reproduction/configs/ep01_youtube_meta.json', desc: '1화 SQ3R과 CSQ3R 유튜브 SEO 메타데이터' },
+      { path: 'docs/reproduction/configs/p011_logic_husserl_youtube_meta.json', desc: '2화 형식 논리학과 후설 유튜브 SEO 메타데이터' },
+      { path: 'docs/reproduction/configs/p013_fiction_walton_youtube_meta.json', desc: '3화 허구 이야기와 믿는 체하기 놀이 유튜브 SEO 메타데이터' },
+      { path: 'docs/reproduction/configs/l001_theater_youtube_meta.json', desc: '4화 만남의 예술로서 연극 유튜브 SEO 메타데이터' },
+      { path: 'docs/reproduction/configs/p017_current_density_youtube_meta.json', desc: '5화 전류 밀도의 개념과 특징 유튜브 SEO 메타데이터' }
+    ];
+
+    const CHANNELS = [
+      { tag: '유튜브 공식', cls: 'tag-warm', title: '듀공북스 미니미니 (@dugongminimini)', desc: '수능특강 뽀개기 본편 1~5화 & Veo 60fps 애니메이션 쇼츠 S01~S08 스트리밍', href: 'https://www.youtube.com/@dugongminimini' },
+      { tag: '유튜브 본편', cls: 'tag-warm', title: '본편 2~5화 바로가기', desc: 'OBS 1080p60 풀버전 본편 강의', href: 'https://youtu.be/9IoqIhODX1Y', extra: [
+        { label: '3화', href: 'https://youtu.be/C0Nw63ajGD4' },
+        { label: '4화', href: 'https://youtu.be/pGg4rYd_qvU' },
+        { label: '5화', href: 'https://youtu.be/m75ul04XtKg' }
+      ]},
+      { tag: 'Veo 쇼츠', cls: 'tag-purple', title: 'Veo 60fps 애니메이션 쇼츠 (S01~S08)', desc: '1:1 센터 뷰포트 + 초고대비 노래방 자막 쇼츠 8편', href: 'https://youtube.com/shorts/hy5uo4OXhJw', extra: [
+        { label: 'S02', href: 'https://youtube.com/shorts/XWDVfHqCMFg' },
+        { label: 'S03', href: 'https://youtube.com/shorts/dKJVfxnL1Nk' },
+        { label: 'S04', href: 'https://youtube.com/shorts/72H-pCo_eEs' },
+        { label: 'S05', href: 'https://youtube.com/shorts/b3LQLVFKgTM' },
+        { label: 'S06', href: 'https://youtube.com/shorts/UATB59_zuIA' },
+        { label: 'S07', href: 'https://youtube.com/shorts/evavXt18wAA' },
+        { label: 'S08', href: 'https://youtube.com/shorts/qdZ9K0s1ZA8' }
+      ]},
+      { tag: '멀티 SNS', cls: 'tag-blue', title: '인스타그램 · 틱톡 · X · 쓰레드', desc: '사이버 인플루언서 세계관 & 한자 카드뉴스 배포 채널', href: 'https://www.instagram.com/dugongminimini/', extra: [
+        { label: '틱톡', href: 'https://www.tiktok.com/@dugongminimini' },
+        { label: 'X', href: 'https://x.com/dugongminimini' },
+        { label: '쓰레드', href: 'https://www.threads.com/@page2edu.official' }
+      ]},
+      { tag: 'SNS 페이지', cls: 'tag-green', title: '페이스북 · 링크드인', desc: '학부모·교육자 타깃 홍보 및 워크시트 유입 채널', href: 'https://www.facebook.com/profile.php?id=61597459032445', extra: [
+        { label: '링크드인', href: 'https://www.linkedin.com/in/soojung-oh-b63304457/' }
+      ]}
+    ];
+
+    function renderAll() {
+      document.getElementById('appsGrid').innerHTML = APPS.map(a => `
+        <div class="card">
+          <div>
+            <span class="card-tag ${a.cls}">${a.tag}</span>
+            <h3>${a.title}</h3>
+            <p>${a.desc}</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="${a.href}" target="_blank" rel="noopener">열기 ↗</a>
+            ${(a.extra || []).map(e => `<a class="btn" href="${e.href}" target="_blank" rel="noopener">${e.label} ↗</a>`).join('')}
+          </div>
+        </div>
+      `).join('');
+
+      document.getElementById('docsGrid').innerHTML = DOCS.map(d => `
+        <div class="card">
+          <div>
+            <span class="card-tag ${d.cls}">${d.tag}</span>
+            <h3>${d.title}</h3>
+            <p>${d.desc}</p>
+          </div>
+          <div class="btn-row">
+            <button class="btn btn-primary" onclick="openViewer('${d.path}')">📖 바로 보기</button>
+            <a class="btn" href="${d.path}" download>⬇️ 다운로드</a>
+          </div>
+        </div>
+      `).join('');
+
+      document.getElementById('charsGrid').innerHTML = CHARS.map(c => `
+        <div class="thumb-card contain">
+          <img src="${c.src}" alt="${c.cap}" loading="lazy" onclick="openImage('${c.src}', '${c.cap}')" />
+          <div class="thumb-cap">
+            <span>${c.cap}</span>
+            <a href="${c.src}" download>원본</a>
+          </div>
+        </div>
+      `).join('');
+
+      document.getElementById('brandingGrid').innerHTML = BRANDING.map(b => `
+        <div class="thumb-card ${b.cls || ''}">
+          <img src="${b.src}" alt="${b.cap}" loading="lazy" onclick="openImage('${b.src}', '${b.cap}')" />
+          <div class="thumb-cap">
+            <span>${b.cap}</span>
+            <a href="${b.src}" download>원본</a>
+          </div>
+        </div>
+      `).join('');
+
+      document.getElementById('worksheetsGrid').innerHTML = WORKSHEETS.map(w => `
+        <div class="card">
+          <div>
+            <span class="card-tag ${w.cls}">${w.tag}</span>
+            <h3>${w.title}</h3>
+            <p>${w.desc}</p>
+          </div>
+          <div class="btn-row">
+            ${w.href ? `<a class="btn btn-primary" href="${w.href}" target="_blank" rel="noopener">📄 PDF 열기</a><a class="btn" href="${w.href}" download>⬇️ 다운로드</a>` :
+              `<button class="btn btn-primary" onclick="openViewer('${w.path}')">📖 자막 보기</button><a class="btn" href="${w.path}" download>⬇️ SRT</a>`}
+            ${(w.extra || []).map(e => `<button class="btn" onclick="openViewer('${e.path}')">${e.label} 보기</button>`).join('')}
+          </div>
+        </div>
+      `).join('');
+
+      document.getElementById('scriptsBody').innerHTML = SCRIPTS.map(s => `
+        <tr>
+          <td class="mono">${s.path.split('/').pop()}</td>
+          <td>${s.desc}</td>
+          <td>
+            <div class="btn-row" style="margin:0;">
+              <button class="btn btn-primary" onclick="openViewer('${s.path}')">코드 보기</button>
+              <a class="btn" href="${s.path}" download>다운로드</a>
+            </div>
+          </td>
+        </tr>
+      `).join('');
+
+      document.getElementById('configsBody').innerHTML = CONFIGS.map(c => `
+        <tr>
+          <td class="mono">${c.path}</td>
+          <td>${c.desc}</td>
+          <td>
+            <div class="btn-row" style="margin:0;">
+              <button class="btn btn-primary" onclick="openViewer('${c.path}')">JSON 보기</button>
+              <a class="btn" href="${c.path}" download>다운로드</a>
+            </div>
+          </td>
+        </tr>
+      `).join('');
+
+      document.getElementById('channelsGrid').innerHTML = CHANNELS.map(ch => `
+        <div class="card">
+          <div>
+            <span class="card-tag ${ch.cls}">${ch.tag}</span>
+            <h3>${ch.title}</h3>
+            <p>${ch.desc}</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="${ch.href}" target="_blank" rel="noopener">바로가기 ↗</a>
+            ${(ch.extra || []).map(e => `<a class="btn" href="${e.href}" target="_blank" rel="noopener">${e.label} ↗</a>`).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    let currentViewerText = '';
+    async function openViewer(path) {
+      const modal = document.getElementById('viewerModal');
+      document.getElementById('viewerTitle').textContent = path;
+      document.getElementById('viewerDownloadBtn').href = path;
+      document.getElementById('viewerCopyBtn').style.display = 'inline-flex';
+      document.getElementById('viewerBody').innerHTML = '<pre>불러오는 중...</pre>';
+      modal.classList.add('open');
+      try {
+        const res = await fetch(path);
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const text = await res.text();
+        currentViewerText = text;
+        const pre = document.createElement('pre');
+        pre.textContent = text;
+        const body = document.getElementById('viewerBody');
+        body.innerHTML = '';
+        body.appendChild(pre);
+      } catch (err) {
+        currentViewerText = '';
+        document.getElementById('viewerBody').innerHTML = `<pre>파일을 불러오지 못했습니다: ${err.message}</pre>`;
+      }
+    }
+
+    function openImage(src, cap) {
+      const modal = document.getElementById('viewerModal');
+      document.getElementById('viewerTitle').textContent = cap + ' (' + src + ')';
+      document.getElementById('viewerDownloadBtn').href = src;
+      document.getElementById('viewerCopyBtn').style.display = 'none';
+      document.getElementById('viewerBody').innerHTML = `<img src="${src}" alt="${cap}" />`;
+      modal.classList.add('open');
+    }
+
+    function closeViewer() {
+      document.getElementById('viewerModal').classList.remove('open');
+    }
+
+    async function copyText(text, btn) {
+      try {
+        await navigator.clipboard.writeText(text);
+        const orig = btn.textContent;
+        btn.textContent = '✅ 복사됨!';
+        setTimeout(() => btn.textContent = orig, 1500);
+      } catch {}
+    }
+
+    function copyViewerContent() {
+      if (currentViewerText) copyText(currentViewerText, document.getElementById('viewerCopyBtn'));
+    }
+
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeViewer(); });
+    renderAll();
+  </script>
+</body>
+</html>
